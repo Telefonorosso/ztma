@@ -1,0 +1,6502 @@
+[
+  {
+    "id": 1,
+    "category": "Cultura generale",
+    "question": "Fra quali Stati è ripartito il Lago Titicaca?",
+    "options": [
+      "Bolivia e Argentina",
+      "Perù e Cile",
+      "Perù ed Ecuador",
+      "Perù e Bolivia"
+    ],
+    "correct": 3,
+    "page": 1
+  },
+  {
+    "id": 2,
+    "category": "Cultura generale",
+    "question": "In quale gruppo tutti e tre gli Stati sono associati correttamente alle rispettive capitali?",
+    "options": [
+      "Macedonia del Nord – Podgorica; Montenegro – Skopje; Etiopia – Addis Abeba",
+      "Macedonia del Nord – Addis Abeba; Montenegro – Podgorica; Etiopia – Skopje",
+      "Macedonia del Nord – Skopje; Montenegro – Podgorica; Etiopia – Addis Abeba",
+      "Macedonia del Nord – Skopje; Montenegro – Addis Abeba; Etiopia – Podgorica"
+    ],
+    "correct": 2,
+    "page": 1
+  },
+  {
+    "id": 3,
+    "category": "Cultura generale",
+    "question": "Quale personaggio dei Promessi sposi esercita la professione di avvocato ed è consultato da Renzo?",
+    "options": [
+      "Antonio Ferrer",
+      "L’Azzecca-garbugli",
+      "Il conte zio",
+      "Don Abbondio"
+    ],
+    "correct": 1,
+    "page": 1
+  },
+  {
+    "id": 4,
+    "category": "Cultura generale",
+    "question": "Chi dipinse nel 1496 la nuova Adorazione dei Magi per la chiesa di San Donato a Scopeto, dopo che Leonardo da Vinci lasciò incompiuta la sua tavola?",
+    "options": [
+      "Domenico Ghirlandaio",
+      "Lorenzo di Credi",
+      "Sandro Botticelli",
+      "Filippino Lippi"
+    ],
+    "correct": 3,
+    "page": 1
+  },
+  {
+    "id": 5,
+    "category": "Cultura generale",
+    "question": "Quale unità del Sistema internazionale misura l’illuminamento, pari a un lumen per metro quadrato?",
+    "options": [
+      "La candela al metro quadrato",
+      "Il lux",
+      "Il lumen",
+      "La candela"
+    ],
+    "correct": 1,
+    "page": 1
+  },
+  {
+    "id": 6,
+    "category": "Cultura generale",
+    "question": "Quale cognome porta don Fabrizio, principe di Salina nel Gattopardo?",
+    "options": [
+      "Falconeri",
+      "Corbera",
+      "Màlvica",
+      "Sedàra"
+    ],
+    "correct": 1,
+    "page": 1
+  },
+  {
+    "id": 7,
+    "category": "Cultura generale",
+    "question": "Secondo l’articolo 15 della Costituzione, con quale atto si può limitare la libertà e la segretezza della corrispondenza?",
+    "options": [
+      "Con decreto ministeriale previo parere delle Camere",
+      "Con ordinanza motivata del sindaco e previo parere del prefetto",
+      "Con provvedimento motivato del Garante per la protezione dei dati personali",
+      "Con atto motivato dell’autorità giudiziaria e con le garanzie stabilite dalla legge"
+    ],
+    "correct": 3,
+    "page": 1
+  },
+  {
+    "id": 8,
+    "category": "Cultura generale",
+    "question": "Quale unità del Sistema internazionale misura l’induzione magnetica?",
+    "options": [
+      "Il gauss",
+      "Il tesla",
+      "L’henry",
+      "Il weber"
+    ],
+    "correct": 1,
+    "page": 2
+  },
+  {
+    "id": 9,
+    "category": "Cultura generale",
+    "question": "Quale opera degli Uffizi è nota anche come Maestà di Ognissanti?",
+    "options": [
+      "La Maestà di Duccio di Buoninsegna",
+      "La Madonna in trono col Bambino di Giotto",
+      "La Maestà di Santa Trinita di Cimabue",
+      "La Madonna Rucellai di Duccio"
+    ],
+    "correct": 1,
+    "page": 2
+  },
+  {
+    "id": 10,
+    "category": "Cultura generale",
+    "question": "Quale sequenza di eventi storici rispetta l’ordine cronologico dal più remoto al più recente?",
+    "options": [
+      "Battaglia di Lepanto – Pace di Augusta – Patti Lateranensi",
+      "Pace di Augusta – Battaglia di Lepanto – Patti Lateranensi",
+      "Battaglia di Lepanto – Patti Lateranensi – Pace di Augusta",
+      "Pace di Augusta – Patti Lateranensi – Battaglia di Lepanto"
+    ],
+    "correct": 1,
+    "page": 2
+  },
+  {
+    "id": 11,
+    "category": "Cultura generale",
+    "question": "Quale lirica leopardiana si apre con il verso «Sempre caro mi fu quest’ermo colle»?",
+    "options": [
+      "L’infinito",
+      "Alla luna",
+      "Il passero solitario",
+      "La sera del dì di festa"
+    ],
+    "correct": 0,
+    "page": 2
+  },
+  {
+    "id": 12,
+    "category": "Cultura generale",
+    "question": "Quale opera dei Musei Capitolini raffigura un giovane intento a togliersi una spina dal piede?",
+    "options": [
+      "La Lupa capitolina",
+      "Il Camillo",
+      "Il Galata morente",
+      "Lo Spinario"
+    ],
+    "correct": 3,
+    "page": 2
+  },
+  {
+    "id": 13,
+    "category": "Cultura generale",
+    "question": "Quale quota dei giudici della Corte costituzionale è nominata dal Parlamento in seduta comune?",
+    "options": [
+      "Un quinto",
+      "La metà",
+      "Due terzi",
+      "Un terzo"
+    ],
+    "correct": 3,
+    "page": 2
+  },
+  {
+    "id": 14,
+    "category": "Cultura generale",
+    "question": "In quale gruppo tutte e tre le opere letterarie sono associate correttamente ai rispettivi autori?",
+    "options": [
+      "Niccolò Machiavelli – Mandragola; Giovanni Verga – Mastro-don Gesualdo; Luigi Pirandello – Sei personaggi in cerca d’autore",
+      "Niccolò Machiavelli – Sei personaggi in cerca d’autore; Giovanni Verga – Mastro-don Gesualdo; Luigi Pirandello – Mandragola",
+      "Niccolò Machiavelli – Mandragola; Giovanni Verga – Sei personaggi in cerca d’autore; Luigi Pirandello – Mastro-don Gesualdo",
+      "Niccolò Machiavelli – Mastro-don Gesualdo; Giovanni Verga – Mandragola; Luigi Pirandello – Sei personaggi in cerca d’autore"
+    ],
+    "correct": 0,
+    "page": 2
+  },
+  {
+    "id": 15,
+    "category": "Cultura generale",
+    "question": "Quale unità del Sistema internazionale misura la carica elettrica e corrisponde al prodotto di un ampere per un secondo (A × s)?",
+    "options": [
+      "Il weber",
+      "L’ohm",
+      "Il coulomb",
+      "Il volt"
+    ],
+    "correct": 2,
+    "page": 2
+  },
+  {
+    "id": 16,
+    "category": "Cultura generale",
+    "question": "Tra quali due mari si trova lo stretto attraversato dai traghetti diretti da Villa San Giovanni a Messina?",
+    "options": [
+      "Fra il Mar Ligure e il Tirreno",
+      "Fra il Tirreno e l’Adriatico",
+      "Fra lo Ionio e l’Adriatico",
+      "Fra il Tirreno e lo Ionio"
+    ],
+    "correct": 3,
+    "page": 3
+  },
+  {
+    "id": 17,
+    "category": "Cultura generale",
+    "question": "Con quale nome è oggi nota la statua dei Musei Capitolini un tempo interpretata come un gladiatore morente?",
+    "options": [
+      "Gladiatore Borghese",
+      "Galata morente",
+      "Ercole capitolino",
+      "Fauno ebbro"
+    ],
+    "correct": 1,
+    "page": 3
+  },
+  {
+    "id": 18,
+    "category": "Cultura generale",
+    "question": "Quali autorità conclusero il Concordato di Worms del 1122?",
+    "options": [
+      "Papa Callisto II e l’imperatore Enrico V",
+      "Papa Gregorio VII e l’imperatore Enrico IV",
+      "Papa Innocenzo III e l’imperatore Federico II",
+      "Papa Alessandro III e l’imperatore Federico I"
+    ],
+    "correct": 0,
+    "page": 3
+  },
+  {
+    "id": 19,
+    "category": "Cultura generale",
+    "question": "In quale gruppo tutti e tre gli Stati sono associati correttamente alle rispettive capitali?",
+    "options": [
+      "Bhutan – Budapest; Ungheria – Thimphu; Zambia – Lusaka",
+      "Bhutan – Lusaka; Ungheria – Budapest; Zambia – Thimphu",
+      "Bhutan – Thimphu; Ungheria – Budapest; Zambia – Lusaka",
+      "Bhutan – Thimphu; Ungheria – Lusaka; Zambia – Budapest"
+    ],
+    "correct": 2,
+    "page": 3
+  },
+  {
+    "id": 20,
+    "category": "Cultura generale",
+    "question": "Quale cavaliere sale sulla Luna per recuperare il senno di Orlando nell’Orlando furioso?",
+    "options": [
+      "Bradamante",
+      "Ruggiero",
+      "Rinaldo",
+      "Astolfo"
+    ],
+    "correct": 3,
+    "page": 3
+  },
+  {
+    "id": 21,
+    "category": "Cultura generale",
+    "question": "Chi nomina i ministri ai sensi dell’articolo 92 della Costituzione italiana?",
+    "options": [
+      "Il Presidente della Camera, su proposta del Presidente della Repubblica",
+      "Il Presidente del Consiglio, su proposta delle Camere",
+      "Il Presidente della Repubblica, su proposta delle Camere",
+      "Il Presidente della Repubblica, su proposta del Presidente del Consiglio"
+    ],
+    "correct": 3,
+    "page": 3
+  },
+  {
+    "id": 22,
+    "category": "Cultura generale",
+    "question": "Quale caratteristica definisce il verso endecasillabo italiano?",
+    "options": [
+      "L’ultimo accento ritmico obbligatorio cade sull’undicesima sillaba.",
+      "Tutte le sillabe in posizione pari devono essere accentate.",
+      "L’ultimo accento ritmico obbligatorio cade sulla decima sillaba.",
+      "L’ultimo accento ritmico obbligatorio cade sulla nona sillaba."
+    ],
+    "correct": 2,
+    "page": 3
+  },
+  {
+    "id": 23,
+    "category": "Cultura generale",
+    "question": "Quale dei seguenti satelliti naturali ha il diametro maggiore?",
+    "options": [
+      "Titano",
+      "Io",
+      "Callisto",
+      "Ganimede"
+    ],
+    "correct": 3,
+    "page": 3
+  },
+  {
+    "id": 24,
+    "category": "Cultura generale",
+    "question": "Chi guida l’esercito crociato nella Gerusalemme liberata di Torquato Tasso?",
+    "options": [
+      "Goffredo di Buglione",
+      "Tancredi",
+      "Rinaldo",
+      "Argante"
+    ],
+    "correct": 0,
+    "page": 3
+  },
+  {
+    "id": 25,
+    "category": "Cultura generale",
+    "question": "Quale pittore è l’autore della tavola degli Uffizi nota come Madonna del Cardellino?",
+    "options": [
+      "Andrea del Sarto",
+      "Fra Bartolomeo",
+      "Raffaello Sanzio",
+      "Pietro Perugino"
+    ],
+    "correct": 2,
+    "page": 4
+  },
+  {
+    "id": 26,
+    "category": "Cultura generale",
+    "question": "Qual è l’espressione del watt in altre unità del Sistema internazionale?",
+    "options": [
+      "Joule al secondo",
+      "Newton al secondo",
+      "Pascal al metro quadrato",
+      "Newton per metro"
+    ],
+    "correct": 0,
+    "page": 4
+  },
+  {
+    "id": 27,
+    "category": "Cultura generale",
+    "question": "Quale artista ha dipinto la Venere di Urbino conservata agli Uffizi?",
+    "options": [
+      "Giorgione",
+      "Tiziano Vecellio",
+      "Jacopo Tintoretto",
+      "Paolo Veronese"
+    ],
+    "correct": 1,
+    "page": 4
+  },
+  {
+    "id": 28,
+    "category": "Cultura generale",
+    "question": "Quale unità derivata del Sistema internazionale è equivalente a un newton per metro quadrato?",
+    "options": [
+      "Il watt",
+      "Il joule",
+      "Il pascal",
+      "Il newton"
+    ],
+    "correct": 2,
+    "page": 4
+  },
+  {
+    "id": 29,
+    "category": "Cultura generale",
+    "question": "Qual è la prima persona singolare dell’indicativo passato remoto del verbo «stringere»?",
+    "options": [
+      "strinsi",
+      "stringessi",
+      "strinse",
+      "stringei"
+    ],
+    "correct": 0,
+    "page": 4
+  },
+  {
+    "id": 30,
+    "category": "Cultura generale",
+    "question": "Chi esercita le funzioni del Presidente della Repubblica quando questi non può adempierle?",
+    "options": [
+      "Il Presidente del Consiglio dei ministri",
+      "Il Presidente del Senato",
+      "Il Presidente della Corte costituzionale",
+      "Il Presidente della Camera dei deputati"
+    ],
+    "correct": 1,
+    "page": 4
+  },
+  {
+    "id": 31,
+    "category": "Cultura generale",
+    "question": "Quali filosofi occupano il centro della Scuola di Atene di Raffaello?",
+    "options": [
+      "Diogene ed Euclide",
+      "Socrate e Pitagora",
+      "Eraclito e Parmenide",
+      "Platone e Aristotele"
+    ],
+    "correct": 3,
+    "page": 4
+  },
+  {
+    "id": 32,
+    "category": "Cultura generale",
+    "question": "In quale regione italiana si trova il Parco nazionale dell’Asinara?",
+    "options": [
+      "Toscana",
+      "Campania",
+      "Sardegna",
+      "Sicilia"
+    ],
+    "correct": 2,
+    "page": 4
+  },
+  {
+    "id": 33,
+    "category": "Cultura generale",
+    "question": "Come si chiama l’ufficiale protagonista del Deserto dei Tartari di Dino Buzzati?",
+    "options": [
+      "Fabrizio del Dongo",
+      "Giovanni Drogo",
+      "Anguilla",
+      "Il maggiore Ortiz"
+    ],
+    "correct": 1,
+    "page": 4
+  },
+  {
+    "id": 34,
+    "category": "Cultura generale",
+    "question": "Quale soggetto è raffigurato al centro del Tondo Doni di Michelangelo?",
+    "options": [
+      "L’Annunciazione",
+      "La Deposizione",
+      "La Sacra Famiglia",
+      "La Visitazione"
+    ],
+    "correct": 2,
+    "page": 5
+  },
+  {
+    "id": 35,
+    "category": "Cultura generale",
+    "question": "In «Ho letto due pagine di Calvino», se «Calvino» indica l’opera dell’autore, quale figura retorica è impiegata?",
+    "options": [
+      "Iperbole",
+      "Metonimia",
+      "Sineddoche",
+      "Ossimoro"
+    ],
+    "correct": 1,
+    "page": 5
+  },
+  {
+    "id": 36,
+    "category": "Cultura generale",
+    "question": "Quale autorità può convalidare, nei termini previsti dall’articolo 13 della Costituzione, i provvedimenti provvisori restrittivi della libertà personale adottati dall’autorità di pubblica sicurezza?",
+    "options": [
+      "L’autorità giudiziaria",
+      "Il prefetto",
+      "Il questore",
+      "Il ministro dell’Interno"
+    ],
+    "correct": 0,
+    "page": 5
+  },
+  {
+    "id": 37,
+    "category": "Cultura generale",
+    "question": "Quale insieme di caratteristiche è attribuito al voto dall’articolo 48 della Costituzione italiana?",
+    "options": [
+      "Personale, palese, libero e obbligatorio",
+      "Personale, eguale, libero e segreto",
+      "Delegabile, eguale, libero e segreto",
+      "Personale, eguale, libero e obbligatorio"
+    ],
+    "correct": 1,
+    "page": 5
+  },
+  {
+    "id": 38,
+    "category": "Cultura generale",
+    "question": "Quale sequenza di eventi storici rispetta l’ordine cronologico dal più remoto al più recente?",
+    "options": [
+      "Battaglia di Waterloo – Proclamazione del Regno d’Italia – Patti Lateranensi",
+      "Proclamazione del Regno d’Italia – Battaglia di Waterloo – Patti Lateranensi",
+      "Battaglia di Waterloo – Patti Lateranensi – Proclamazione del Regno d’Italia",
+      "Proclamazione del Regno d’Italia – Patti Lateranensi – Battaglia di Waterloo"
+    ],
+    "correct": 0,
+    "page": 5
+  },
+  {
+    "id": 39,
+    "category": "Cultura generale",
+    "question": "Quale dei seguenti monumenti sorge tra il Colosseo e il Palatino ed è dedicato alla vittoria di Costantino su Massenzio?",
+    "options": [
+      "L’Arco di Costantino",
+      "L’Arco di Settimio Severo",
+      "L’Arco di Tito",
+      "L’Arco di Giano"
+    ],
+    "correct": 0,
+    "page": 5
+  },
+  {
+    "id": 40,
+    "category": "Cultura generale",
+    "question": "Qual è la prima persona singolare dell’indicativo passato remoto del verbo «porre»?",
+    "options": [
+      "pose",
+      "posi",
+      "ponessi",
+      "ponei"
+    ],
+    "correct": 1,
+    "page": 5
+  },
+  {
+    "id": 41,
+    "category": "Cultura generale",
+    "question": "Secondo l’articolo 27 della Costituzione, fino a quale momento l’imputato non è considerato colpevole?",
+    "options": [
+      "Fino alla sentenza di primo grado",
+      "Fino alla condanna definitiva",
+      "Fino alla sentenza di appello",
+      "Fino al rinvio a giudizio"
+    ],
+    "correct": 1,
+    "page": 5
+  },
+  {
+    "id": 42,
+    "category": "Cultura generale",
+    "question": "In quale gruppo tutte e tre le opere letterarie sono associate correttamente ai rispettivi autori?",
+    "options": [
+      "Sibilla Aleramo – Una donna; Antonio Tabucchi – Sostiene Pereira; Giovanni Boccaccio – Decameron",
+      "Sibilla Aleramo – Sostiene Pereira; Antonio Tabucchi – Una donna; Giovanni Boccaccio – Decameron",
+      "Sibilla Aleramo – Una donna; Antonio Tabucchi – Decameron; Giovanni Boccaccio – Sostiene Pereira",
+      "Sibilla Aleramo – Decameron; Antonio Tabucchi – Sostiene Pereira; Giovanni Boccaccio – Una donna"
+    ],
+    "correct": 0,
+    "page": 6
+  },
+  {
+    "id": 43,
+    "category": "Cultura generale",
+    "question": "Quale unità del Sistema internazionale misura la conduttanza elettrica?",
+    "options": [
+      "L’henry",
+      "Il farad",
+      "L’ohm",
+      "Il siemens"
+    ],
+    "correct": 3,
+    "page": 6
+  },
+  {
+    "id": 44,
+    "category": "Cultura generale",
+    "question": "Quando può il Presidente della Repubblica chiedere alle Camere una nuova deliberazione su una legge con messaggio motivato?",
+    "options": [
+      "Prima di promulgarla",
+      "Solo dopo che è stata pubblicata in Gazzetta Ufficiale",
+      "Solo su richiesta di un quinto dei componenti di una Camera",
+      "Solo durante la votazione finale alla Camera"
+    ],
+    "correct": 0,
+    "page": 6
+  },
+  {
+    "id": 45,
+    "category": "Cultura generale",
+    "question": "Chi presiedette l’Assemblea costituente italiana dalla successione a Giuseppe Saragat fino all’approvazione della Costituzione?",
+    "options": [
+      "Meuccio Ruini",
+      "Umberto Terracini",
+      "Ivanoe Bonomi",
+      "Enrico De Nicola"
+    ],
+    "correct": 1,
+    "page": 6
+  },
+  {
+    "id": 46,
+    "category": "Cultura generale",
+    "question": "In quale cantica della Commedia di Dante compare il personaggio di Manfredi, figlio di Federico II?",
+    "options": [
+      "In tutte e tre le cantiche",
+      "Nell’Inferno",
+      "Nel Purgatorio",
+      "Nel Paradiso"
+    ],
+    "correct": 2,
+    "page": 6
+  },
+  {
+    "id": 47,
+    "category": "Cultura generale",
+    "question": "Quale intervallo minimo deve intercorrere fra le due deliberazioni di ciascuna Camera per una legge di revisione costituzionale?",
+    "options": [
+      "Tre mesi",
+      "Un mese",
+      "Due mesi",
+      "Sei mesi"
+    ],
+    "correct": 0,
+    "page": 6
+  },
+  {
+    "id": 48,
+    "category": "Cultura generale",
+    "question": "Chi era il pontefice quando le truppe italiane entrarono a Roma attraverso la breccia di Porta Pia nel 1870?",
+    "options": [
+      "Pio IX",
+      "Leone XIII",
+      "Pio X",
+      "Gregorio XVI"
+    ],
+    "correct": 0,
+    "page": 6
+  },
+  {
+    "id": 49,
+    "category": "Cultura generale",
+    "question": "Quale papa era in carica al momento della firma dei Patti Lateranensi nel 1929?",
+    "options": [
+      "Pio X",
+      "Pio XII",
+      "Benedetto XV",
+      "Pio XI"
+    ],
+    "correct": 3,
+    "page": 6
+  },
+  {
+    "id": 50,
+    "category": "Cultura generale",
+    "question": "Quale pontefice donò al popolo romano nel 1471 il nucleo di bronzi antichi all’origine delle collezioni capitoline?",
+    "options": [
+      "Paolo III",
+      "Sisto IV",
+      "Giulio II",
+      "Innocenzo VIII"
+    ],
+    "correct": 1,
+    "page": 7
+  },
+  {
+    "id": 51,
+    "category": "Cultura generale",
+    "question": "Quale personaggio è il signore del castello in cui Lucia viene condotta dopo il rapimento nei Promessi sposi?",
+    "options": [
+      "Il Nibbio",
+      "L’Innominato",
+      "Don Rodrigo",
+      "Il conte Attilio"
+    ],
+    "correct": 1,
+    "page": 7
+  },
+  {
+    "id": 52,
+    "category": "Cultura generale",
+    "question": "Fra quali terre si trova lo Stretto di Malacca?",
+    "options": [
+      "La penisola malese e Sumatra",
+      "Il Borneo e Sulawesi",
+      "Sumatra e Giava",
+      "La penisola malese e il Borneo"
+    ],
+    "correct": 0,
+    "page": 7
+  },
+  {
+    "id": 53,
+    "category": "Cultura generale",
+    "question": "Quale autore hanno in comune La Primavera e la Nascita di Venere degli Uffizi?",
+    "options": [
+      "Sandro Botticelli",
+      "Filippino Lippi",
+      "Pietro Perugino",
+      "Domenico Ghirlandaio"
+    ],
+    "correct": 0,
+    "page": 7
+  },
+  {
+    "id": 54,
+    "category": "Cultura generale",
+    "question": "Quale coppia di istituzioni nacque dagli accordi raggiunti alla conferenza di Bretton Woods del 1944?",
+    "options": [
+      "Fondo monetario internazionale e Organizzazione mondiale del commercio",
+      "Banca internazionale per la ricostruzione e lo sviluppo e Banca centrale europea",
+      "Fondo monetario internazionale e Banca internazionale per la ricostruzione e lo sviluppo",
+      "Organizzazione mondiale del commercio e Banca dei regolamenti internazionali"
+    ],
+    "correct": 2,
+    "page": 7
+  },
+  {
+    "id": 55,
+    "category": "Cultura generale",
+    "question": "Quale principio sancisce l’articolo 25, secondo comma, della Costituzione italiana?",
+    "options": [
+      "La legge penale può essere applicata per analogia a casi simili",
+      "La responsabilità penale può essere trasferita al rappresentante dell’imputato",
+      "La legge penale successiva più severa si applica ai processi ancora in corso",
+      "Nessuno può essere punito in forza di una legge entrata in vigore dopo il fatto commesso"
+    ],
+    "correct": 3,
+    "page": 7
+  },
+  {
+    "id": 56,
+    "category": "Cultura generale",
+    "question": "Quale stretto collega il Mar Nero al Mar di Marmara?",
+    "options": [
+      "Lo Stretto di Kerč’",
+      "I Dardanelli",
+      "Il Canale di Corinto",
+      "Il Bosforo"
+    ],
+    "correct": 3,
+    "page": 7
+  },
+  {
+    "id": 57,
+    "category": "Cultura generale",
+    "question": "In quale stanza dei Musei Vaticani si trova la Scuola di Atene di Raffaello?",
+    "options": [
+      "Nella Stanza di Eliodoro",
+      "Nella Stanza della Segnatura",
+      "Nella Stanza dell’Incendio di Borgo",
+      "Nella Sala di Costantino"
+    ],
+    "correct": 1,
+    "page": 7
+  },
+  {
+    "id": 58,
+    "category": "Cultura generale",
+    "question": "Quale maggioranza è richiesta al quarto scrutinio per eleggere il Presidente della Repubblica?",
+    "options": [
+      "La maggioranza dei tre quinti dell’assemblea",
+      "La maggioranza relativa dei voti espressi",
+      "La maggioranza assoluta dell’assemblea",
+      "La maggioranza dei due terzi dell’assemblea"
+    ],
+    "correct": 2,
+    "page": 7
+  },
+  {
+    "id": 59,
+    "category": "Cultura generale",
+    "question": "Quale genere poetico utilizza tradizionalmente una struttura di due quartine e due terzine?",
+    "options": [
+      "La terzina dantesca",
+      "Il sonetto",
+      "L’ottava rima",
+      "La canzone"
+    ],
+    "correct": 1,
+    "page": 8
+  },
+  {
+    "id": 60,
+    "category": "Cultura generale",
+    "question": "In quale ordine si succedono gli elementi sodio, magnesio e alluminio per numero atomico crescente?",
+    "options": [
+      "Sodio, magnesio, alluminio",
+      "Alluminio, magnesio, sodio",
+      "Sodio, alluminio, magnesio",
+      "Magnesio, sodio, alluminio"
+    ],
+    "correct": 0,
+    "page": 8
+  },
+  {
+    "id": 61,
+    "category": "Cultura generale",
+    "question": "Quale coppia associa correttamente l’unità alla grandezza radiologica misurata?",
+    "options": [
+      "Gray – attività di un radionuclide",
+      "Gray – dose assorbita",
+      "Sievert – attività di un radionuclide",
+      "Becquerel – dose assorbita"
+    ],
+    "correct": 1,
+    "page": 8
+  },
+  {
+    "id": 62,
+    "category": "Cultura generale",
+    "question": "Quale sequenza di eventi storici rispetta l’ordine cronologico dal più remoto al più recente?",
+    "options": [
+      "Firma del trattato di pace di Versailles con la Germania – Entrata in vigore della Costituzione italiana – Battaglia di Waterloo",
+      "Battaglia di Waterloo – Entrata in vigore della Costituzione italiana – Firma del trattato di pace di Versailles con la Germania",
+      "Firma del trattato di pace di Versailles con la Germania – Battaglia di Waterloo – Entrata in vigore della Costituzione italiana",
+      "Battaglia di Waterloo – Firma del trattato di pace di Versailles con la Germania – Entrata in vigore della Costituzione italiana"
+    ],
+    "correct": 3,
+    "page": 8
+  },
+  {
+    "id": 63,
+    "category": "Cultura generale",
+    "question": "A quale figlio di Ludovico il Pio spettò il regno franco occidentale con la spartizione di Verdun dell’843?",
+    "options": [
+      "Lotario I",
+      "Carlo il Calvo",
+      "Ludovico il Germanico",
+      "Carlo il Grosso"
+    ],
+    "correct": 1,
+    "page": 8
+  },
+  {
+    "id": 64,
+    "category": "Cultura generale",
+    "question": "Quale elemento strutturale è tipico dell’architettura gotica e scarica verso l’esterno la spinta delle volte alte?",
+    "options": [
+      "La lesena",
+      "La trabeazione",
+      "L’arco rampante",
+      "Il frontone triangolare"
+    ],
+    "correct": 2,
+    "page": 8
+  },
+  {
+    "id": 65,
+    "category": "Cultura generale",
+    "question": "Quale tecnica consiste nell’applicare i pigmenti su intonaco ancora umido?",
+    "options": [
+      "Encausto",
+      "Affresco",
+      "Olio su tela",
+      "Tempera su tavola"
+    ],
+    "correct": 1,
+    "page": 8
+  },
+  {
+    "id": 66,
+    "category": "Cultura generale",
+    "question": "Quale personaggio guida Dante negli ultimi canti del Paradiso dopo Beatrice?",
+    "options": [
+      "Matelda",
+      "San Bonaventura",
+      "Virgilio",
+      "San Bernardo"
+    ],
+    "correct": 3,
+    "page": 8
+  },
+  {
+    "id": 67,
+    "category": "Cultura generale",
+    "question": "Quale terna comprende esclusivamente capitali attraversate dal Danubio?",
+    "options": [
+      "Vienna, Bratislava e Budapest",
+      "Bratislava, Bucarest e Budapest",
+      "Vienna, Praga e Budapest",
+      "Belgrado, Bucarest e Sofia"
+    ],
+    "correct": 0,
+    "page": 9
+  },
+  {
+    "id": 68,
+    "category": "Cultura generale",
+    "question": "A quale artista si deve il doppio ritratto di Federico da Montefeltro e Battista Sforza conservato agli Uffizi?",
+    "options": [
+      "Piero della Francesca",
+      "Andrea Mantegna",
+      "Melozzo da Forlì",
+      "Giovanni Bellini"
+    ],
+    "correct": 0,
+    "page": 9
+  },
+  {
+    "id": 69,
+    "category": "Cultura generale",
+    "question": "In quale caso l’articolo 60 della Costituzione permette la proroga della durata delle Camere mediante legge?",
+    "options": [
+      "In caso di guerra",
+      "In caso di mancata fiducia al nuovo Governo",
+      "In caso di dichiarazione dello stato di emergenza nazionale",
+      "In caso di scioglimento anticipato di una sola Camera"
+    ],
+    "correct": 0,
+    "page": 9
+  },
+  {
+    "id": 70,
+    "category": "Cultura generale",
+    "question": "Come si chiama la barca della famiglia Toscano nei Malavoglia di Giovanni Verga?",
+    "options": [
+      "Santa Agata",
+      "Provvidenza",
+      "Speranza",
+      "Stella Maris"
+    ],
+    "correct": 1,
+    "page": 9
+  },
+  {
+    "id": 71,
+    "category": "Cultura generale",
+    "question": "Chi sconfisse il re anglosassone Aroldo II a Hastings nel 1066?",
+    "options": [
+      "Canuto il Grande",
+      "Stefano di Blois",
+      "Aroldo III di Norvegia",
+      "Guglielmo, duca di Normandia"
+    ],
+    "correct": 3,
+    "page": 9
+  },
+  {
+    "id": 72,
+    "category": "Cultura generale",
+    "question": "Quale affresco di Raffaello raffigura Apollo circondato da muse e poeti?",
+    "options": [
+      "L’Incendio di Borgo",
+      "La Liberazione di san Pietro",
+      "Il Parnaso",
+      "La Disputa del Sacramento"
+    ],
+    "correct": 2,
+    "page": 9
+  },
+  {
+    "id": 73,
+    "category": "Cultura generale",
+    "question": "Quale unità del Sistema internazionale misura la capacità elettrica?",
+    "options": [
+      "L’ohm",
+      "L’henry",
+      "Il farad",
+      "Il siemens"
+    ],
+    "correct": 2,
+    "page": 9
+  },
+  {
+    "id": 74,
+    "category": "Cultura generale",
+    "question": "Quale confessione ottenne riconoscimento accanto al cattolicesimo con la Pace di Augusta del 1555?",
+    "options": [
+      "Il luteranesimo",
+      "Il calvinismo",
+      "L’anabattismo",
+      "L’anglicanesimo"
+    ],
+    "correct": 0,
+    "page": 9
+  },
+  {
+    "id": 75,
+    "category": "Cultura generale",
+    "question": "Un tratto di DNA contiene, su uno dei filamenti, la sequenza A-C-G-T in direzione 5′→3′. Qual è la sequenza del filamento complementare se letta in direzione opposta, 3′→5′?",
+    "options": [
+      "U-G-C-A",
+      "A-C-G-U",
+      "A-C-G-T",
+      "T-G-C-A"
+    ],
+    "correct": 3,
+    "page": 9
+  },
+  {
+    "id": 76,
+    "category": "Cultura generale",
+    "question": "In quale gruppo tutte e tre le opere letterarie sono associate correttamente ai rispettivi autori?",
+    "options": [
+      "Giacomo Leopardi – Sei personaggi in cerca d’autore; Luigi Pirandello – Operette morali; Elsa Morante – L’isola di Arturo",
+      "Giacomo Leopardi – L’isola di Arturo; Luigi Pirandello – Sei personaggi in cerca d’autore; Elsa Morante – Operette morali",
+      "Giacomo Leopardi – Operette morali; Luigi Pirandello – L’isola di Arturo; Elsa Morante – Sei personaggi in cerca d’autore",
+      "Giacomo Leopardi – Operette morali; Luigi Pirandello – Sei personaggi in cerca d’autore; Elsa Morante – L’isola di Arturo"
+    ],
+    "correct": 3,
+    "page": 10
+  },
+  {
+    "id": 77,
+    "category": "Cultura generale",
+    "question": "Quale sovrano francese emanò l’Editto di Nantes nel 1598?",
+    "options": [
+      "Luigi XIII",
+      "Francesco I",
+      "Luigi XIV",
+      "Enrico IV"
+    ],
+    "correct": 3,
+    "page": 10
+  },
+  {
+    "id": 78,
+    "category": "Cultura generale",
+    "question": "Quale re portoghese concluse il Trattato di Tordesillas del 1494 con Isabella di Castiglia e Ferdinando d’Aragona?",
+    "options": [
+      "Alfonso V",
+      "Manuele I",
+      "Giovanni II",
+      "Sebastiano I"
+    ],
+    "correct": 2,
+    "page": 10
+  },
+  {
+    "id": 79,
+    "category": "Cultura generale",
+    "question": "Che cosa stabilisce l’articolo 21 della Costituzione italiana in materia di autorizzazione e censura della stampa?",
+    "options": [
+      "I periodici sono soggetti ad autorizzazione e i quotidiani a censura.",
+      "La stampa è soggetta ad autorizzazione per le sole pubblicazioni politiche.",
+      "La stampa è soggetta ad autorizzazione preventiva del prefetto nei casi di urgenza.",
+      "La stampa non può essere soggetta ad autorizzazioni o censure."
+    ],
+    "correct": 3,
+    "page": 10
+  },
+  {
+    "id": 80,
+    "category": "Cultura generale",
+    "question": "Che cosa distingue una xilografia da un’incisione a bulino su rame?",
+    "options": [
+      "L’inchiostro si deposita nei solchi di una lastra di rame.",
+      "L’immagine si stampa da una lastra liscia per affinità chimica, senza incisione.",
+      "La matrice è di linoleum e l’inchiostro si deposita nei solchi incisi.",
+      "La matrice è di legno e l’inchiostro si deposita sulle parti in rilievo."
+    ],
+    "correct": 3,
+    "page": 10
+  },
+  {
+    "id": 81,
+    "category": "Cultura generale",
+    "question": "Quale delle seguenti è un’unità di base del Sistema internazionale?",
+    "options": [
+      "Il lux",
+      "Il becquerel",
+      "La candela",
+      "Il lumen"
+    ],
+    "correct": 2,
+    "page": 10
+  },
+  {
+    "id": 82,
+    "category": "Cultura generale",
+    "question": "Quale sovrano concesse lo Statuto Albertino nel 1848?",
+    "options": [
+      "Vittorio Emanuele II",
+      "Umberto I",
+      "Carlo Felice",
+      "Carlo Alberto"
+    ],
+    "correct": 3,
+    "page": 10
+  },
+  {
+    "id": 83,
+    "category": "Cultura generale",
+    "question": "Secondo l’articolo 64 della Costituzione, con quale maggioranza ciascuna Camera adotta il proprio regolamento?",
+    "options": [
+      "Maggioranza assoluta dei suoi componenti",
+      "Maggioranza dei due terzi dei suoi componenti",
+      "Maggioranza semplice dei votanti in ogni caso",
+      "Maggioranza dei tre quinti dei suoi componenti"
+    ],
+    "correct": 0,
+    "page": 10
+  },
+  {
+    "id": 84,
+    "category": "Cultura generale",
+    "question": "Quale Comunità europea fu istituita con il Trattato di Parigi del 1951 per creare un mercato comune in due settori industriali?",
+    "options": [
+      "Comunità europea dell’energia atomica",
+      "Comunità economica europea",
+      "Comunità europea del carbone e dell’acciaio",
+      "Unione europea occidentale"
+    ],
+    "correct": 2,
+    "page": 11
+  },
+  {
+    "id": 85,
+    "category": "Cultura generale",
+    "question": "In «Se il museo avesse prolungato l’orario, avremmo visitato la mostra», come si presenta il fatto espresso nella proposizione introdotta da «se»?",
+    "options": [
+      "Come una condizione certamente realizzabile nel futuro",
+      "Come una condizione ancora realizzabile nel presente",
+      "Come una condizione irrealizzata nel passato",
+      "Come una conseguenza accertata nel passato"
+    ],
+    "correct": 2,
+    "page": 11
+  },
+  {
+    "id": 86,
+    "category": "Cultura generale",
+    "question": "Come si chiama il protagonista del Barone rampante di Italo Calvino?",
+    "options": [
+      "Marcovaldo",
+      "Cosimo Piovasco di Rondò",
+      "Medardo di Terralba",
+      "Agilulfo"
+    ],
+    "correct": 1,
+    "page": 11
+  },
+  {
+    "id": 87,
+    "category": "Cultura generale",
+    "question": "Entro quanti giorni dalla sua formazione il Governo deve presentarsi alle Camere per ottenerne la fiducia?",
+    "options": [
+      "Trenta giorni",
+      "Dieci giorni",
+      "Quindici giorni",
+      "Venti giorni"
+    ],
+    "correct": 1,
+    "page": 11
+  },
+  {
+    "id": 88,
+    "category": "Cultura generale",
+    "question": "Quale funzione ha il dottor S. nella cornice narrativa della Coscienza di Zeno?",
+    "options": [
+      "È il medico curante del padre del protagonista",
+      "È il suocero del protagonista",
+      "È il socio d’affari del protagonista",
+      "È lo psicoanalista che pubblica le memorie del protagonista"
+    ],
+    "correct": 3,
+    "page": 11
+  },
+  {
+    "id": 89,
+    "category": "Cultura generale",
+    "question": "Quale scultore ha realizzato il gruppo marmoreo Apollo e Dafne conservato alla Galleria Borghese di Roma?",
+    "options": [
+      "Antonio Canova",
+      "Alessandro Algardi",
+      "Gian Lorenzo Bernini",
+      "Francesco Borromini"
+    ],
+    "correct": 2,
+    "page": 11
+  },
+  {
+    "id": 90,
+    "category": "Cultura generale",
+    "question": "Su quale parete della Cappella Sistina è dipinto il Giudizio Universale di Michelangelo?",
+    "options": [
+      "Sulla parete del lato nord",
+      "Sulla volta, al centro del soffitto",
+      "Sulla parete dell’altare",
+      "Sulla parete d’ingresso"
+    ],
+    "correct": 2,
+    "page": 11
+  },
+  {
+    "id": 91,
+    "category": "Cultura generale",
+    "question": "Quale articolo della Costituzione italiana affida alla Repubblica la tutela dell’ambiente, della biodiversità e degli ecosistemi, anche nell’interesse delle future generazioni?",
+    "options": [
+      "L’articolo 41",
+      "L’articolo 32",
+      "L’articolo 117",
+      "L’articolo 9"
+    ],
+    "correct": 3,
+    "page": 11
+  },
+  {
+    "id": 92,
+    "category": "Cultura generale",
+    "question": "Quale terna comprende soltanto elementi del gruppo 18 della tavola periodica IUPAC?",
+    "options": [
+      "Cloro, kripton e xeno",
+      "Neon, fluoro e argon",
+      "Argon, kripton e xeno",
+      "Argon, bromo e xeno"
+    ],
+    "correct": 2,
+    "page": 12
+  },
+  {
+    "id": 93,
+    "category": "Cultura generale",
+    "question": "Quale frase contiene un pronome relativo con funzione di complemento di termine?",
+    "options": [
+      "Il collega a cui ho scritto è in ufficio.",
+      "Il collega con cui ho parlato è in ufficio.",
+      "Il collega di cui ti ho parlato è in ufficio.",
+      "Il collega che ho incontrato è in ufficio."
+    ],
+    "correct": 0,
+    "page": 12
+  },
+  {
+    "id": 94,
+    "category": "Cultura generale",
+    "question": "Quale dei seguenti pianeti impiega più tempo a compiere una rotazione su sé stesso, misurata rispetto alle stelle lontane, che a completare un’orbita intorno al Sole?",
+    "options": [
+      "Venere",
+      "Mercurio",
+      "Marte",
+      "Giove"
+    ],
+    "correct": 0,
+    "page": 12
+  },
+  {
+    "id": 95,
+    "category": "Cultura generale",
+    "question": "A quale architetto si deve la Tribuna degli Uffizi commissionata da Francesco I de’ Medici?",
+    "options": [
+      "Giorgio Vasari",
+      "Michelozzo",
+      "Bernardo Buontalenti",
+      "Bartolomeo Ammannati"
+    ],
+    "correct": 2,
+    "page": 12
+  },
+  {
+    "id": 96,
+    "category": "Cultura generale",
+    "question": "Quale imperatore è raffigurato nell’originale bronzeo della statua equestre oggi conservata nei Musei Capitolini, di cui una copia è in Piazza del Campidoglio?",
+    "options": [
+      "Marco Aurelio",
+      "Costantino",
+      "Commodo",
+      "Traiano"
+    ],
+    "correct": 0,
+    "page": 12
+  },
+  {
+    "id": 97,
+    "category": "Cultura generale",
+    "question": "Quale organo giudica sui conflitti di attribuzione fra i poteri dello Stato?",
+    "options": [
+      "Il Consiglio di Stato",
+      "La Corte di cassazione",
+      "La Corte costituzionale",
+      "Il Consiglio superiore della magistratura"
+    ],
+    "correct": 2,
+    "page": 12
+  },
+  {
+    "id": 98,
+    "category": "Cultura generale",
+    "question": "Chi ha dipinto la Cena in Emmaus conservata agli Uffizi e datata 1525 nella scheda del museo?",
+    "options": [
+      "Andrea del Sarto",
+      "Rosso Fiorentino",
+      "Pontormo",
+      "Agnolo Bronzino"
+    ],
+    "correct": 2,
+    "page": 12
+  },
+  {
+    "id": 99,
+    "category": "Cultura generale",
+    "question": "Quale accertamento prescrive espressamente l’articolo 33 della Costituzione per l’abilitazione all’esercizio professionale?",
+    "options": [
+      "Un provvedimento della Giunta regionale",
+      "Un referendum degli iscritti all’ordine",
+      "Un concorso pubblico per soli titoli",
+      "Un esame di Stato"
+    ],
+    "correct": 3,
+    "page": 12
+  },
+  {
+    "id": 100,
+    "category": "Cultura generale",
+    "question": "Chi presiede il Consiglio superiore della magistratura secondo la Costituzione italiana?",
+    "options": [
+      "Il ministro della Giustizia",
+      "Il Presidente della Repubblica",
+      "Il primo presidente della Corte di cassazione",
+      "Il Presidente del Senato"
+    ],
+    "correct": 1,
+    "page": 13
+  },
+  {
+    "id": 101,
+    "category": "Cultura generale",
+    "question": "Qual è la prima persona singolare dell’indicativo passato remoto del verbo «condurre»?",
+    "options": [
+      "condussi",
+      "conducessi",
+      "condusse",
+      "conducei"
+    ],
+    "correct": 0,
+    "page": 13
+  },
+  {
+    "id": 102,
+    "category": "Cultura generale",
+    "question": "Due soluzioni acquose, alla stessa temperatura, hanno rispettivamente pH 3 e pH 6. Quale relazione c’è tra le attività degli ioni idrogeno nelle due soluzioni?",
+    "options": [
+      "L’attività degli ioni idrogeno è doppia a pH 3.",
+      "L’attività degli ioni idrogeno è mille volte minore a pH 3.",
+      "L’attività degli ioni idrogeno è mille volte maggiore a pH 3.",
+      "L’attività degli ioni idrogeno è tre volte maggiore a pH 3."
+    ],
+    "correct": 2,
+    "page": 13
+  },
+  {
+    "id": 103,
+    "category": "Cultura generale",
+    "question": "Attorno a quale pianeta orbitano i due satelliti naturali Fobos e Deimos?",
+    "options": [
+      "Marte",
+      "Urano",
+      "Nettuno",
+      "Giove"
+    ],
+    "correct": 0,
+    "page": 13
+  },
+  {
+    "id": 104,
+    "category": "Cultura generale",
+    "question": "Quale stretto collega il Mar Rosso al Golfo di Aden?",
+    "options": [
+      "Hormuz",
+      "Il Canale di Suez",
+      "Bab el-Mandeb",
+      "Tiran"
+    ],
+    "correct": 2,
+    "page": 13
+  },
+  {
+    "id": 105,
+    "category": "Cultura generale",
+    "question": "Qual è la prima persona singolare dell’indicativo passato remoto del verbo «trarre»?",
+    "options": [
+      "trassi",
+      "trasse",
+      "traessi",
+      "traei"
+    ],
+    "correct": 0,
+    "page": 13
+  },
+  {
+    "id": 106,
+    "category": "Cultura generale",
+    "question": "Quale sequenza di eventi storici rispetta l’ordine cronologico dal più remoto al più recente?",
+    "options": [
+      "Battaglia di Crécy – Promulgazione dello Statuto Albertino – Proclamazione del Regno d’Italia",
+      "Promulgazione dello Statuto Albertino – Battaglia di Crécy – Proclamazione del Regno d’Italia",
+      "Promulgazione dello Statuto Albertino – Proclamazione del Regno d’Italia – Battaglia di Crécy",
+      "Battaglia di Crécy – Proclamazione del Regno d’Italia – Promulgazione dello Statuto Albertino"
+    ],
+    "correct": 0,
+    "page": 13
+  },
+  {
+    "id": 107,
+    "category": "Cultura generale",
+    "question": "In quale gruppo montuoso dell’Appennino si trova il Corno Grande?",
+    "options": [
+      "La Maiella",
+      "I Monti Sibillini",
+      "Il Terminillo",
+      "Il Gran Sasso d’Italia"
+    ],
+    "correct": 3,
+    "page": 13
+  },
+  {
+    "id": 108,
+    "category": "Cultura generale",
+    "question": "Quale dei seguenti Stati dell’Asia centrale si affaccia sul Mar Caspio?",
+    "options": [
+      "Il Tagikistan",
+      "Il Kirghizistan",
+      "Il Turkmenistan",
+      "L’Uzbekistan"
+    ],
+    "correct": 2,
+    "page": 14
+  },
+  {
+    "id": 109,
+    "category": "Cultura generale",
+    "question": "Quale coppia di città fu sede dei negoziati per i trattati della Pace di Vestfalia del 1648?",
+    "options": [
+      "Ratisbona e Augusta",
+      "Aquisgrana e Utrecht",
+      "Vienna e Praga",
+      "Münster e Osnabrück"
+    ],
+    "correct": 3,
+    "page": 14
+  },
+  {
+    "id": 110,
+    "category": "Cultura generale",
+    "question": "Quale dei seguenti pianeti nani si trova nella fascia principale degli asteroidi, fra Marte e Giove?",
+    "options": [
+      "Plutone",
+      "Eris",
+      "Cerere",
+      "Makemake"
+    ],
+    "correct": 2,
+    "page": 14
+  },
+  {
+    "id": 111,
+    "category": "Cultura generale",
+    "question": "A chi attribuisce l’articolo 59 della Costituzione il potere di nominare senatori a vita per altissimi meriti?",
+    "options": [
+      "Al Parlamento in seduta comune",
+      "Al Presidente della Repubblica",
+      "Al Presidente del Senato",
+      "Al Presidente del Consiglio dei ministri"
+    ],
+    "correct": 1,
+    "page": 14
+  },
+  {
+    "id": 112,
+    "category": "Cultura generale",
+    "question": "In quale gruppo tutte e tre le opere letterarie sono associate correttamente ai rispettivi autori?",
+    "options": [
+      "Giovanni Boccaccio – Decameron; Francesco Petrarca – Rerum vulgarium fragmenta; Carlo Emilio Gadda – Quer pasticciaccio brutto de via Merulana",
+      "Giovanni Boccaccio – Rerum vulgarium fragmenta; Francesco Petrarca – Decameron; Carlo Emilio Gadda – Quer pasticciaccio brutto de via Merulana",
+      "Giovanni Boccaccio – Decameron; Francesco Petrarca – Quer pasticciaccio brutto de via Merulana; Carlo Emilio Gadda – Rerum vulgarium fragmenta",
+      "Giovanni Boccaccio – Quer pasticciaccio brutto de via Merulana; Francesco Petrarca – Decameron; Carlo Emilio Gadda – Rerum vulgarium fragmenta"
+    ],
+    "correct": 0,
+    "page": 14
+  },
+  {
+    "id": 113,
+    "category": "Cultura generale",
+    "question": "Quale lago italiano è attraversato dal confine fra Lombardia e Veneto?",
+    "options": [
+      "Il lago d’Iseo",
+      "Il lago di Garda",
+      "Il Lago Maggiore",
+      "Il lago di Como"
+    ],
+    "correct": 1,
+    "page": 14
+  },
+  {
+    "id": 114,
+    "category": "Cultura generale",
+    "question": "Quale fiume attraversa Verona prima di raggiungere il Mare Adriatico?",
+    "options": [
+      "Il Brenta",
+      "L’Adige",
+      "Il Bacchiglione",
+      "Il Piave"
+    ],
+    "correct": 1,
+    "page": 14
+  },
+  {
+    "id": 115,
+    "category": "Cultura generale",
+    "question": "Per quale pianeta del Sistema solare l’obliquità dell’asse di rotazione è di circa 98 gradi?",
+    "options": [
+      "Urano",
+      "Saturno",
+      "Nettuno",
+      "Marte"
+    ],
+    "correct": 0,
+    "page": 14
+  },
+  {
+    "id": 116,
+    "category": "Cultura generale",
+    "question": "Quale unità del Sistema internazionale misura il flusso magnetico?",
+    "options": [
+      "Il volt",
+      "Il maxwell",
+      "Il weber",
+      "Il tesla"
+    ],
+    "correct": 2,
+    "page": 15
+  },
+  {
+    "id": 117,
+    "category": "Cultura generale",
+    "question": "Qual è il numero minimo di elettori necessario per presentare alle Camere un progetto di legge di iniziativa popolare?",
+    "options": [
+      "150.000",
+      "100.000",
+      "50.000",
+      "500.000"
+    ],
+    "correct": 2,
+    "page": 15
+  },
+  {
+    "id": 118,
+    "category": "Cultura generale",
+    "question": "Come si definisce il passaggio in cui una narrazione torna a un evento anteriore al punto raggiunto dalla storia?",
+    "options": [
+      "Analessi",
+      "Prolessi",
+      "Pausa",
+      "Ellissi"
+    ],
+    "correct": 0,
+    "page": 15
+  },
+  {
+    "id": 119,
+    "category": "Cultura generale",
+    "question": "Quale delle seguenti categorie di leggi è esclusa dal referendum abrogativo ai sensi dell’articolo 75 della Costituzione?",
+    "options": [
+      "Le leggi ordinarie sull’ordinamento degli enti locali",
+      "Le leggi tributarie e di bilancio",
+      "Le leggi ordinarie sulla tutela del paesaggio",
+      "Le leggi ordinarie in materia di istruzione"
+    ],
+    "correct": 1,
+    "page": 15
+  },
+  {
+    "id": 120,
+    "category": "Cultura generale",
+    "question": "Su quale tipo di supporto è dipinta la Medusa di Caravaggio appartenente alle Gallerie degli Uffizi?",
+    "options": [
+      "Uno scudo convesso sul quale è applicata una tela",
+      "Una lastra circolare di rame",
+      "Una tela rettangolare montata su telaio",
+      "Una tavola rettangolare di pioppo"
+    ],
+    "correct": 0,
+    "page": 15
+  },
+  {
+    "id": 121,
+    "category": "Cultura generale",
+    "question": "Quale famiglia aristocratica è al centro dei Viceré di Federico De Roberto?",
+    "options": [
+      "I Falconeri",
+      "Gli Uzeda",
+      "I Toscano",
+      "I Salina"
+    ],
+    "correct": 1,
+    "page": 15
+  },
+  {
+    "id": 122,
+    "category": "Cultura generale",
+    "question": "Entro quanti giorni dalla pubblicazione un decreto-legge deve essere convertito per evitare di perdere efficacia sin dall’inizio?",
+    "options": [
+      "120 giorni",
+      "90 giorni",
+      "30 giorni",
+      "60 giorni"
+    ],
+    "correct": 3,
+    "page": 15
+  },
+  {
+    "id": 123,
+    "category": "Cultura generale",
+    "question": "A quale esponente della famiglia Medici è dedicato il Principe di Machiavelli nella redazione tramandata?",
+    "options": [
+      "Giuliano di Lorenzo de’ Medici",
+      "Lorenzo il Magnifico",
+      "Cosimo I de’ Medici",
+      "Lorenzo di Piero de’ Medici"
+    ],
+    "correct": 3,
+    "page": 15
+  },
+  {
+    "id": 124,
+    "category": "Cultura generale",
+    "question": "Quale nome assume il protagonista del Fu Mattia Pascal quando decide di costruirsi una nuova identità?",
+    "options": [
+      "Anselmo Paleari",
+      "Vitangelo Moscarda",
+      "Serafino Gubbio",
+      "Adriano Meis"
+    ],
+    "correct": 3,
+    "page": 16
+  },
+  {
+    "id": 125,
+    "category": "Cultura generale",
+    "question": "Quale comandante guidava la flotta della Lega Santa nella battaglia di Lepanto del 1571?",
+    "options": [
+      "Sebastiano Venier",
+      "Andrea Doria",
+      "Don Giovanni d’Austria",
+      "Marcantonio Colonna"
+    ],
+    "correct": 2,
+    "page": 16
+  },
+  {
+    "id": 126,
+    "category": "Attualità",
+    "question": "Quali due studiosi hanno ricevuto il Nobel per la fisica del 2024 per risultati fondamentali alla base dell’apprendimento automatico con reti neurali?",
+    "options": [
+      "John Hopfield e Geoffrey Hinton",
+      "Alain Aspect e Anton Zeilinger",
+      "David Baker e John Jumper",
+      "Roger Penrose e Reinhard Genzel"
+    ],
+    "correct": 0,
+    "page": 16
+  },
+  {
+    "id": 127,
+    "category": "Attualità",
+    "question": "In quale anno Ivrea, città industriale del XX secolo, è stata iscritta nella Lista del patrimonio mondiale UNESCO?",
+    "options": [
+      "2019",
+      "2016",
+      "2017",
+      "2018"
+    ],
+    "correct": 3,
+    "page": 16
+  },
+  {
+    "id": 128,
+    "category": "Attualità",
+    "question": "In quale stadio, secondo la denominazione usata dalla FIFA per il torneo, si è disputata la finale del Mondiale maschile 2026?",
+    "options": [
+      "Dallas Stadium",
+      "Mexico City Stadium",
+      "New York New Jersey Stadium",
+      "Los Angeles Stadium"
+    ],
+    "correct": 2,
+    "page": 16
+  },
+  {
+    "id": 129,
+    "category": "Attualità",
+    "question": "Quale regolamento europeo stabilisce obblighi per i gatekeeper al fine di rendere contendibili ed equi i mercati digitali?",
+    "options": [
+      "Il Digital Services Act",
+      "Il Data Act",
+      "L’AI Act",
+      "Il Digital Markets Act"
+    ],
+    "correct": 3,
+    "page": 16
+  },
+  {
+    "id": 130,
+    "category": "Attualità",
+    "question": "Quale coppia di Paesi è indicata, nell’ordine, per il primo e il secondo semestre del 2027 nel calendario delle presidenze di turno del Consiglio dell’UE?",
+    "options": [
+      "Grecia e Lituania",
+      "Irlanda e Cipro",
+      "Lituania e Grecia",
+      "Cipro e Irlanda"
+    ],
+    "correct": 2,
+    "page": 16
+  },
+  {
+    "id": 131,
+    "category": "Attualità",
+    "question": "In quale Stato si è tenuta l’Esposizione universale aperta al pubblico dal 13 aprile al 13 ottobre 2025?",
+    "options": [
+      "Arabia Saudita",
+      "Giappone",
+      "Emirati Arabi Uniti",
+      "Corea del Sud"
+    ],
+    "correct": 1,
+    "page": 17
+  },
+  {
+    "id": 132,
+    "category": "Attualità",
+    "question": "Quante nazionali classificate al terzo posto nei gironi sono passate alla fase a eliminazione diretta del Mondiale FIFA maschile 2026?",
+    "options": [
+      "Dodici",
+      "Otto",
+      "Quattro",
+      "Sedici"
+    ],
+    "correct": 1,
+    "page": 17
+  },
+  {
+    "id": 133,
+    "category": "Attualità",
+    "question": "Quale obiettivo dell’Agenda ONU 2030 riguarda pace, giustizia e istituzioni efficaci?",
+    "options": [
+      "L’obiettivo 17",
+      "L’obiettivo 10",
+      "L’obiettivo 5",
+      "L’obiettivo 16"
+    ],
+    "correct": 3,
+    "page": 17
+  },
+  {
+    "id": 134,
+    "category": "Attualità",
+    "question": "Che cosa indica la sigla NDC usata nell’Accordo di Parigi?",
+    "options": [
+      "Nuclei di decarbonizzazione certificata",
+      "Dichiarazioni nazionali di conformità industriale",
+      "Norme comuni per i dazi sul carbonio",
+      "Contributi determinati a livello nazionale"
+    ],
+    "correct": 3,
+    "page": 17
+  },
+  {
+    "id": 135,
+    "category": "Attualità",
+    "question": "In quale città si è svolta la terza Conferenza delle Nazioni Unite sugli oceani nel giugno 2025?",
+    "options": [
+      "Marsiglia",
+      "Lisbona",
+      "Nizza",
+      "New York"
+    ],
+    "correct": 2,
+    "page": 17
+  },
+  {
+    "id": 136,
+    "category": "Attualità",
+    "question": "Quale pratica, iscritta dall’UNESCO nel 2021, lega l’impiego di cani addestrati alla conoscenza dei territori rurali italiani?",
+    "options": [
+      "La falconeria",
+      "La transumanza",
+      "La conduzione del bestiame con cani pastore",
+      "La cerca e cavatura del tartufo"
+    ],
+    "correct": 3,
+    "page": 17
+  },
+  {
+    "id": 137,
+    "category": "Attualità",
+    "question": "Nel maggio 2024 il Consiglio dell’UE ha approvato la direttiva sul diritto alla riparazione. Quale misura promuove il ricorso ai servizi di riparazione?",
+    "options": [
+      "Un portale europeo riservato alle procedure di richiamo dei prodotti",
+      "Un registro europeo delle sole vendite di beni nuovi",
+      "Una piattaforma europea per trovare servizi di riparazione",
+      "Un fondo europeo per incentivare l’acquisto di beni nuovi"
+    ],
+    "correct": 2,
+    "page": 17
+  },
+  {
+    "id": 138,
+    "category": "Attualità",
+    "question": "Per quali contributi sono stati premiati con il Nobel per la chimica 2024 David Baker, Demis Hassabis e John Jumper, considerati complessivamente?",
+    "options": [
+      "Lo sviluppo delle batterie agli ioni di litio",
+      "La progettazione computazionale di proteine e la previsione della loro struttura",
+      "La caratterizzazione di nuovi isotopi dell’idrogeno",
+      "L’elaborazione di tecniche di microscopia crioelettronica"
+    ],
+    "correct": 1,
+    "page": 17
+  },
+  {
+    "id": 139,
+    "category": "Attualità",
+    "question": "In quale regione italiana si è svolto il vertice dei leader del G7 del giugno 2024?",
+    "options": [
+      "Sicilia",
+      "Puglia",
+      "Campania",
+      "Veneto"
+    ],
+    "correct": 1,
+    "page": 18
+  },
+  {
+    "id": 140,
+    "category": "Attualità",
+    "question": "Quale terna ha ricevuto il Nobel per la fisica nel 2025 per ricerche sui fenomeni quantistici macroscopici nei circuiti elettrici?",
+    "options": [
+      "Alain Aspect, John F. Clauser e Anton Zeilinger",
+      "Pierre Agostini, Ferenc Krausz e Anne L’Huillier",
+      "Serge Haroche, David J. Wineland e Peter W. Shor",
+      "John Clarke, Michel H. Devoret e John M. Martinis"
+    ],
+    "correct": 3,
+    "page": 18
+  },
+  {
+    "id": 141,
+    "category": "Attualità",
+    "question": "Quale anno le Nazioni Unite hanno proclamato Anno internazionale dei volontari per lo sviluppo sostenibile?",
+    "options": [
+      "Il 2022",
+      "Il 2024",
+      "Il 2025",
+      "Il 2026"
+    ],
+    "correct": 3,
+    "page": 18
+  },
+  {
+    "id": 142,
+    "category": "Attualità",
+    "question": "Quali tre studiosi hanno ricevuto il Nobel per la chimica del 2022 per la chimica click e la chimica bioortogonale?",
+    "options": [
+      "Carolyn Bertozzi, Morten Meldal e K. Barry Sharpless",
+      "John Goodenough, Stanley Whittingham e Akira Yoshino",
+      "David Baker, Demis Hassabis e John Jumper",
+      "Moungi Bawendi, Louis Brus e Alexei Ekimov"
+    ],
+    "correct": 0,
+    "page": 18
+  },
+  {
+    "id": 143,
+    "category": "Attualità",
+    "question": "Quale soglia media mensile di destinatari attivi nell’Unione europea è indicata nell’articolo 33, paragrafo 1, del Digital Services Act per le piattaforme online di dimensioni molto grandi?",
+    "options": [
+      "100 milioni",
+      "65 milioni",
+      "20 milioni",
+      "45 milioni"
+    ],
+    "correct": 3,
+    "page": 18
+  },
+  {
+    "id": 144,
+    "category": "Attualità",
+    "question": "In quale anno il Programma alimentare mondiale dell’ONU ha ottenuto il Nobel per la pace?",
+    "options": [
+      "2018",
+      "2020",
+      "2021",
+      "2019"
+    ],
+    "correct": 1,
+    "page": 18
+  },
+  {
+    "id": 145,
+    "category": "Attualità",
+    "question": "Quale vertice NATO del 2022 adottò il Concetto strategico che sostituì quello approvato a Lisbona nel 2010?",
+    "options": [
+      "Il vertice di Vilnius",
+      "Il vertice di Madrid",
+      "Il vertice di Bruxelles",
+      "Il vertice di Washington"
+    ],
+    "correct": 1,
+    "page": 18
+  },
+  {
+    "id": 146,
+    "category": "Attualità",
+    "question": "Quale città ha ricevuto la designazione per ospitare l’Esposizione universale del 2030?",
+    "options": [
+      "Roma",
+      "Belgrado",
+      "Riad",
+      "Busan"
+    ],
+    "correct": 2,
+    "page": 18
+  },
+  {
+    "id": 147,
+    "category": "Attualità",
+    "question": "Quale anno è stato proclamato dalle Nazioni Unite Anno internazionale della scienza e della tecnologia quantistica?",
+    "options": [
+      "2025",
+      "2022",
+      "2024",
+      "2023"
+    ],
+    "correct": 0,
+    "page": 19
+  },
+  {
+    "id": 148,
+    "category": "Attualità",
+    "question": "In quali anni il GDPR è entrato in vigore ed è divenuto generalmente applicabile, rispettivamente?",
+    "options": [
+      "Nel 2018 e nel 2020.",
+      "Nel 2016 e nel 2018.",
+      "Nel 2015 e nel 2019.",
+      "Nel 2017 e nel 2018."
+    ],
+    "correct": 1,
+    "page": 19
+  },
+  {
+    "id": 149,
+    "category": "Attualità",
+    "question": "Quale ruolo ha svolto Victor Glover nell’equipaggio della missione Artemis II del 2026?",
+    "options": [
+      "Direttore di volo",
+      "Pilota",
+      "Specialista di missione",
+      "Comandante"
+    ],
+    "correct": 1,
+    "page": 19
+  },
+  {
+    "id": 150,
+    "category": "Attualità",
+    "question": "In quale cratere marziano è atterrato Perseverance nel febbraio 2021?",
+    "options": [
+      "Gale",
+      "Jezero",
+      "Gusev",
+      "Holden"
+    ],
+    "correct": 1,
+    "page": 19
+  },
+  {
+    "id": 151,
+    "category": "Attualità",
+    "question": "Quale sistema di asteroidi esamina la missione ESA Hera lanciata nel 2024?",
+    "options": [
+      "Ida–Dactyl",
+      "Didymos–Dimorphos",
+      "Bennu–Ryugu",
+      "Apophis"
+    ],
+    "correct": 1,
+    "page": 19
+  },
+  {
+    "id": 152,
+    "category": "Attualità",
+    "question": "Quale organizzazione regionale è stata ammessa come membro permanente del G20 al vertice di Nuova Delhi del 2023?",
+    "options": [
+      "Mercosur",
+      "ASEAN",
+      "Lega araba",
+      "Unione africana"
+    ],
+    "correct": 3,
+    "page": 19
+  },
+  {
+    "id": 153,
+    "category": "Attualità",
+    "question": "In quale anno Han Kang ha ottenuto il Nobel per la letteratura?",
+    "options": [
+      "2024",
+      "2026",
+      "2025",
+      "2023"
+    ],
+    "correct": 0,
+    "page": 19
+  },
+  {
+    "id": 154,
+    "category": "Attualità",
+    "question": "Intorno a quale punto del sistema Sole–Terra opera il telescopio spaziale Euclid, lanciato nel 2023?",
+    "options": [
+      "Il punto lagrangiano L1 del sistema Terra–Luna",
+      "Il punto lagrangiano L4 del sistema Sole–Giove",
+      "Il punto lagrangiano L2 del sistema Sole–Terra",
+      "Il punto lagrangiano L1 del sistema Sole–Terra"
+    ],
+    "correct": 2,
+    "page": 19
+  },
+  {
+    "id": 155,
+    "category": "Attualità",
+    "question": "Nel luglio 2026 quale Paese è subentrato a Cipro alla presidenza di turno del Consiglio dell’Unione europea?",
+    "options": [
+      "Danimarca",
+      "Irlanda",
+      "Grecia",
+      "Lituania"
+    ],
+    "correct": 1,
+    "page": 20
+  },
+  {
+    "id": 156,
+    "category": "Attualità",
+    "question": "Quale città turca è stata sede della COP31 della Convenzione ONU sui cambiamenti climatici nel novembre 2026?",
+    "options": [
+      "Smirne",
+      "Istanbul",
+      "Ankara",
+      "Antalya"
+    ],
+    "correct": 3,
+    "page": 20
+  },
+  {
+    "id": 157,
+    "category": "Attualità",
+    "question": "Quale animale rappresentano Tina e Milo, le mascotte dei Giochi olimpici e paralimpici invernali Milano Cortina 2026?",
+    "options": [
+      "La lince",
+      "La marmotta",
+      "La volpe",
+      "L’ermellino"
+    ],
+    "correct": 3,
+    "page": 20
+  },
+  {
+    "id": 158,
+    "category": "Attualità",
+    "question": "Qual era il tema ufficiale di Expo 2025 Osaka Kansai?",
+    "options": [
+      "Better City, Better Life",
+      "Designing Future Society for Our Lives",
+      "Connecting Minds, Creating the Future",
+      "Feeding the Planet, Energy for Life"
+    ],
+    "correct": 1,
+    "page": 20
+  },
+  {
+    "id": 159,
+    "category": "Attualità",
+    "question": "Quale terna di satelliti di Giove costituisce il principale obiettivo della missione europea Juice, lanciata nel 2023?",
+    "options": [
+      "Io, Europa e Amaltea",
+      "Titano, Encelado e Rea",
+      "Ganimede, Callisto ed Europa",
+      "Io, Ganimede e Callisto"
+    ],
+    "correct": 2,
+    "page": 20
+  },
+  {
+    "id": 160,
+    "category": "Attualità",
+    "question": "In quale provincia canadese si trova Kananaskis, sede del vertice del G7 del giugno 2025?",
+    "options": [
+      "Alberta",
+      "Columbia Britannica",
+      "Québec",
+      "Ontario"
+    ],
+    "correct": 0,
+    "page": 20
+  },
+  {
+    "id": 161,
+    "category": "Attualità",
+    "question": "In quale lista o programma UNESCO è stata inserita nel 2023 la pratica del canto lirico in Italia?",
+    "options": [
+      "Iscrizione nel Registro delle buone pratiche di salvaguardia",
+      "Designazione nel programma Memoria del mondo come patrimonio documentario",
+      "Iscrizione nella Lista rappresentativa del patrimonio culturale immateriale dell’umanità",
+      "Iscrizione nella Lista del patrimonio mondiale come sito culturale"
+    ],
+    "correct": 2,
+    "page": 20
+  },
+  {
+    "id": 162,
+    "category": "Attualità",
+    "question": "Quale scrittore ungherese ha ricevuto il Nobel per la letteratura nel 2025?",
+    "options": [
+      "László Krasznahorkai",
+      "Imre Kertész",
+      "Attila Bartis",
+      "Péter Nádas"
+    ],
+    "correct": 0,
+    "page": 20
+  },
+  {
+    "id": 163,
+    "category": "Attualità",
+    "question": "Quali componenti atmosferiche studia in modo specifico la missione satellitare EarthCARE, lanciata nel 2024, in relazione al bilancio radiativo terrestre?",
+    "options": [
+      "Ozono stratosferico e ionosfera",
+      "Nubi e aerosol",
+      "Vapore acqueo e metano nella sola stratosfera",
+      "Ghiacci marini e manto nevoso"
+    ],
+    "correct": 1,
+    "page": 21
+  },
+  {
+    "id": 164,
+    "category": "Attualità",
+    "question": "Quale problema scientifico è al centro della missione Euclid, lanciata dall’ESA nel 2023?",
+    "options": [
+      "Il ruolo della materia oscura e dell’energia oscura nell’evoluzione dell’universo",
+      "L’origine delle eruzioni e del vento solare",
+      "La ricerca di onde gravitazionali primordiali",
+      "La composizione delle atmosfere dei pianeti rocciosi del Sistema solare"
+    ],
+    "correct": 0,
+    "page": 21
+  },
+  {
+    "id": 165,
+    "category": "Attualità",
+    "question": "Quale tema di ricerca accomuna Daron Acemoglu, Simon Johnson e James A. Robinson, premiati con il Nobel per l’economia nel 2024?",
+    "options": [
+      "Gli effetti del salario minimo sull’occupazione",
+      "La funzione delle banche durante le crisi finanziarie",
+      "L’uso degli esperimenti sul campo per alleviare la povertà",
+      "La formazione delle istituzioni e i loro effetti sulla prosperità"
+    ],
+    "correct": 3,
+    "page": 21
+  },
+  {
+    "id": 166,
+    "category": "Attualità",
+    "question": "Quale coppia associa correttamente le Capitali mondiali del libro UNESCO per il 2025 e il 2026, nell’ordine?",
+    "options": [
+      "Rio de Janeiro e Rabat",
+      "Strasburgo e Rio de Janeiro",
+      "Accra e Rio de Janeiro",
+      "Rabat e Strasburgo"
+    ],
+    "correct": 0,
+    "page": 21
+  },
+  {
+    "id": 167,
+    "category": "Attualità",
+    "question": "Quale asteroide ha fornito il campione riportato sulla Terra nel 2023 dalla missione OSIRIS-REx?",
+    "options": [
+      "Dimorphos",
+      "Ryugu",
+      "Bennu",
+      "Itokawa"
+    ],
+    "correct": 2,
+    "page": 21
+  },
+  {
+    "id": 168,
+    "category": "Attualità",
+    "question": "Quale struttura ha ospitato la cerimonia di chiusura dei Giochi olimpici invernali Milano Cortina 2026?",
+    "options": [
+      "Il Forum di Assago",
+      "Lo Stadio olimpico del ghiaccio di Cortina d’Ampezzo",
+      "L’Arena di Verona",
+      "Lo stadio San Siro di Milano"
+    ],
+    "correct": 2,
+    "page": 21
+  },
+  {
+    "id": 169,
+    "category": "Attualità",
+    "question": "Quale sede ha ospitato il biathlon ai Giochi olimpici invernali di Milano Cortina 2026?",
+    "options": [
+      "Livigno",
+      "Predazzo",
+      "Anterselva",
+      "Bormio"
+    ],
+    "correct": 2,
+    "page": 21
+  },
+  {
+    "id": 170,
+    "category": "Attualità",
+    "question": "Quale obiettivo dell’Agenda ONU 2030 riguarda specificamente oceani, mari e risorse marine?",
+    "options": [
+      "L’obiettivo 6",
+      "L’obiettivo 13",
+      "L’obiettivo 14",
+      "L’obiettivo 15"
+    ],
+    "correct": 2,
+    "page": 21
+  },
+  {
+    "id": 171,
+    "category": "Attualità",
+    "question": "Quale figura politica venezuelana ha ricevuto il Nobel per la pace nel 2025?",
+    "options": [
+      "María Corina Machado",
+      "Delsa Solórzano",
+      "Leopoldo López",
+      "Delcy Rodríguez"
+    ],
+    "correct": 0,
+    "page": 22
+  },
+  {
+    "id": 172,
+    "category": "Attualità",
+    "question": "Quale città norvegese fece parte delle Capitali europee della cultura del 2024?",
+    "options": [
+      "Bodø",
+      "Trondheim",
+      "Tromsø",
+      "Bergen"
+    ],
+    "correct": 0,
+    "page": 22
+  },
+  {
+    "id": 173,
+    "category": "Attualità",
+    "question": "Quale città è stata designata Capitale italiana della cultura per il 2027?",
+    "options": [
+      "Pordenone",
+      "L’Aquila",
+      "Alba",
+      "Pesaro"
+    ],
+    "correct": 0,
+    "page": 22
+  },
+  {
+    "id": 174,
+    "category": "Attualità",
+    "question": "In quale città si è tenuto nel dicembre 2025 il secondo vertice mondiale dell’OMS sulla medicina tradizionale?",
+    "options": [
+      "Nuova Delhi",
+      "Nairobi",
+      "Pechino",
+      "Ginevra"
+    ],
+    "correct": 0,
+    "page": 22
+  },
+  {
+    "id": 175,
+    "category": "Attualità",
+    "question": "Quale Paese ha adottato l’euro il 1º gennaio 2026, diventando il ventunesimo membro dell’area dell’euro?",
+    "options": [
+      "Repubblica Ceca",
+      "Croazia",
+      "Bulgaria",
+      "Romania"
+    ],
+    "correct": 2,
+    "page": 22
+  },
+  {
+    "id": 176,
+    "category": "Attualità",
+    "question": "Quale pianeta è il bersaglio scientifico della missione congiunta ESA–JAXA BepiColombo?",
+    "options": [
+      "Venere",
+      "Marte",
+      "Giove",
+      "Mercurio"
+    ],
+    "correct": 3,
+    "page": 22
+  },
+  {
+    "id": 177,
+    "category": "Attualità",
+    "question": "Quale documento è l’Allegato I del Patto per il futuro adottato dall’Assemblea generale dell’ONU nel 2024?",
+    "options": [
+      "La Dichiarazione universale dei diritti umani",
+      "Il Patto digitale globale",
+      "L’Agenda 2030 per lo sviluppo sostenibile",
+      "La Dichiarazione sulle generazioni future"
+    ],
+    "correct": 1,
+    "page": 22
+  },
+  {
+    "id": 178,
+    "category": "Attualità",
+    "question": "Quale città brasiliana ha ospitato il vertice dei leader del G20 del novembre 2024?",
+    "options": [
+      "Rio de Janeiro",
+      "Salvador",
+      "Brasília",
+      "San Paolo"
+    ],
+    "correct": 0,
+    "page": 22
+  },
+  {
+    "id": 179,
+    "category": "Attualità",
+    "question": "Che cosa impone il Digital Services Act ai fornitori di piattaforme online e motori di ricerca online di dimensioni molto grandi in materia di rischi sistemici?",
+    "options": [
+      "Di valutarli solo su richiesta degli utenti",
+      "Di sottoporli esclusivamente alle autorità nazionali con cadenza quinquennale",
+      "Di individuarli, analizzarli e valutarli periodicamente",
+      "Di valutarli soltanto dopo una sentenza definitiva"
+    ],
+    "correct": 2,
+    "page": 23
+  },
+  {
+    "id": 180,
+    "category": "Attualità",
+    "question": "Quale città è stata Capitale italiana della cultura nel 2026?",
+    "options": [
+      "Pordenone",
+      "Bergamo e Brescia",
+      "L’Aquila",
+      "Agrigento"
+    ],
+    "correct": 2,
+    "page": 23
+  },
+  {
+    "id": 181,
+    "category": "Attualità",
+    "question": "Quale dei seguenti temi è oggetto di un Anno internazionale ONU nel 2026?",
+    "options": [
+      "La scienza e la tecnologia quantistica",
+      "Le lingue indigene",
+      "I pascoli e i pastori",
+      "La conservazione dei ghiacciai"
+    ],
+    "correct": 2,
+    "page": 23
+  },
+  {
+    "id": 182,
+    "category": "Attualità",
+    "question": "In quale anno le Colline del Prosecco di Conegliano e Valdobbiadene sono state iscritte nella Lista del patrimonio mondiale UNESCO?",
+    "options": [
+      "2020",
+      "2021",
+      "2017",
+      "2019"
+    ],
+    "correct": 3,
+    "page": 23
+  },
+  {
+    "id": 183,
+    "category": "Attualità",
+    "question": "Quale tipo di osservazione è al centro della missione Sentinel-2, a cui si è aggiunto il satellite Sentinel-2C nel settembre 2024?",
+    "options": [
+      "La misurazione del livello del mare mediante altimetria radar",
+      "La misurazione del campo magnetico di Mercurio",
+      "L’acquisizione di immagini ottiche ad alta risoluzione della superficie terrestre",
+      "Il monitoraggio delle onde gravitazionali nello spazio"
+    ],
+    "correct": 2,
+    "page": 23
+  },
+  {
+    "id": 184,
+    "category": "Attualità",
+    "question": "Quale città ha ottenuto la designazione per l’Esposizione specializzata del 2027?",
+    "options": [
+      "Riad",
+      "Osaka",
+      "Belgrado",
+      "Minneapolis"
+    ],
+    "correct": 2,
+    "page": 23
+  },
+  {
+    "id": 185,
+    "category": "Attualità",
+    "question": "Quale coppia di città ha ottenuto il premio Foglia verde europea per il 2026?",
+    "options": [
+      "Guimarães e Vilnius",
+      "Lahti e Gabrovo",
+      "Valencia e Tallinn",
+      "Águeda e Vaasa"
+    ],
+    "correct": 3,
+    "page": 23
+  },
+  {
+    "id": 186,
+    "category": "Attualità",
+    "question": "Quale istituzione ha concluso nell’ottobre 2025 la fase di preparazione del progetto per l’euro digitale?",
+    "options": [
+      "La Banca centrale europea",
+      "Il Consiglio europeo",
+      "La Corte dei conti europea",
+      "La Banca europea per gli investimenti"
+    ],
+    "correct": 0,
+    "page": 23
+  },
+  {
+    "id": 187,
+    "category": "Attualità",
+    "question": "Quale tema affronta la dichiarazione contenuta nell’Allegato II del Patto per il futuro adottato dall’ONU nel 2024?",
+    "options": [
+      "Gli interessi e le esigenze delle generazioni future",
+      "La governance dell’intelligenza artificiale",
+      "L’integrazione monetaria regionale",
+      "La riforma delle quote del Fondo monetario internazionale"
+    ],
+    "correct": 0,
+    "page": 24
+  },
+  {
+    "id": 188,
+    "category": "Attualità",
+    "question": "Quale città, tra le seguenti, è stata proclamata Capitale italiana del libro 2026 dal Ministero della cultura?",
+    "options": [
+      "Ascoli Piceno",
+      "Pistoia",
+      "Cuneo",
+      "Sorrento"
+    ],
+    "correct": 1,
+    "page": 24
+  },
+  {
+    "id": 189,
+    "category": "Attualità",
+    "question": "Quale pratica italiana è stata iscritta dall’UNESCO nel 2025 con un titolo che richiama sostenibilità e diversità bioculturale?",
+    "options": [
+      "La cucina italiana",
+      "L’arte del pizzaiuolo napoletano",
+      "La transumanza",
+      "La dieta mediterranea"
+    ],
+    "correct": 0,
+    "page": 24
+  },
+  {
+    "id": 190,
+    "category": "Attualità",
+    "question": "Quale antica via romana collegava Roma a Brindisi ed è stata iscritta nel 2024 nella Lista del patrimonio mondiale UNESCO, insieme a tratti delle sue varianti storiche?",
+    "options": [
+      "La Via Appia",
+      "La Via Aurelia",
+      "La Via Flaminia",
+      "La Via Emilia"
+    ],
+    "correct": 0,
+    "page": 24
+  },
+  {
+    "id": 191,
+    "category": "Attualità",
+    "question": "Quale ambito caratterizzava il contributo di Giorgio Parisi al Nobel per la fisica 2021?",
+    "options": [
+      "Il progetto degli strumenti per osservare le onde gravitazionali",
+      "La rilevazione di esopianeti con il metodo dei transiti",
+      "La scoperta del bosone di Higgs",
+      "Il ruolo del disordine e delle fluttuazioni nei sistemi fisici complessi"
+    ],
+    "correct": 3,
+    "page": 24
+  },
+  {
+    "id": 192,
+    "category": "Attualità",
+    "question": "Quanti seggi erano in palio complessivamente alle elezioni del Parlamento europeo del giugno 2024?",
+    "options": [
+      "720",
+      "751",
+      "705",
+      "736"
+    ],
+    "correct": 0,
+    "page": 24
+  },
+  {
+    "id": 193,
+    "category": "Attualità",
+    "question": "In quale conferenza delle Nazioni Unite sul clima si è concluso il primo bilancio globale dei progressi nell’attuazione dell’Accordo di Parigi?",
+    "options": [
+      "COP26 a Glasgow",
+      "COP29 a Baku",
+      "COP28 a Dubai",
+      "COP27 a Sharm el-Sheikh"
+    ],
+    "correct": 2,
+    "page": 24
+  },
+  {
+    "id": 194,
+    "category": "Attualità",
+    "question": "Per quale contributo scientifico Susumu Kitagawa, Richard Robson e Omar M. Yaghi hanno ottenuto il Nobel per la chimica nel 2025?",
+    "options": [
+      "Lo sviluppo delle strutture metallo-organiche",
+      "La scoperta e la sintesi dei punti quantici",
+      "Lo sviluppo della cristallografia a raggi X delle proteine",
+      "Lo sviluppo della chimica click e bioortogonale"
+    ],
+    "correct": 0,
+    "page": 24
+  },
+  {
+    "id": 195,
+    "category": "Attualità",
+    "question": "Da quale base spaziale è partito il primo volo di Ariane 6 nel luglio 2024?",
+    "options": [
+      "Dal Centro spaziale di Tanegashima, in Giappone",
+      "Dal Centro spaziale della Guyana, presso Kourou",
+      "Dal Kennedy Space Center, in Florida",
+      "Dal cosmodromo di Bajkonur, in Kazakistan"
+    ],
+    "correct": 1,
+    "page": 25
+  },
+  {
+    "id": 196,
+    "category": "Attualità",
+    "question": "Quale Anno internazionale ha proclamato l’Assemblea generale delle Nazioni Unite per il 2025 con la risoluzione A/RES/77/158?",
+    "options": [
+      "L’Anno internazionale dei camelidi",
+      "L’Anno internazionale dello sviluppo sostenibile delle montagne",
+      "L’Anno internazionale delle scienze di base per lo sviluppo sostenibile",
+      "L’Anno internazionale della conservazione dei ghiacciai"
+    ],
+    "correct": 3,
+    "page": 25
+  },
+  {
+    "id": 197,
+    "category": "Attualità",
+    "question": "Quanti seggi spettavano all’Italia alle elezioni europee del giugno 2024?",
+    "options": [
+      "76",
+      "73",
+      "81",
+      "72"
+    ],
+    "correct": 0,
+    "page": 25
+  },
+  {
+    "id": 198,
+    "category": "Attualità",
+    "question": "Quale sequenza ordina cronologicamente l’adozione dell’euro nei tre Stati baltici, dal primo all’ultimo?",
+    "options": [
+      "Estonia, Lettonia, Lituania",
+      "Lettonia, Estonia, Lituania",
+      "Estonia, Lituania, Lettonia",
+      "Lituania, Lettonia, Estonia"
+    ],
+    "correct": 0,
+    "page": 25
+  },
+  {
+    "id": 199,
+    "category": "Attualità",
+    "question": "Quale obiettivo per l’aumento della temperatura media globale, rispetto ai livelli preindustriali, stabilisce l’Accordo di Parigi?",
+    "options": [
+      "Restare al di sotto di 3 °C e puntare a non superare 2,5 °C",
+      "Ridurre del 50% le emissioni globali entro il 2030, senza un obiettivo di temperatura",
+      "Limitare l’aumento a 2 °C senza alcun richiamo a un obiettivo più ambizioso",
+      "Restare ben al di sotto dei 2 °C e proseguire gli sforzi per limitare l’aumento a 1,5 °C"
+    ],
+    "correct": 3,
+    "page": 25
+  },
+  {
+    "id": 200,
+    "category": "Attualità",
+    "question": "Quale pratica è vietata dall’articolo 5, paragrafo 1, lettera c), del regolamento europeo sull’intelligenza artificiale (AI Act)?",
+    "options": [
+      "La traduzione automatica di documenti commerciali",
+      "La classificazione automatica della posta elettronica indesiderata",
+      "Il rilevamento di difetti in prodotti industriali mediante immagini",
+      "Il punteggio sociale che determina trattamenti sfavorevoli ingiustificati o estranei al contesto"
+    ],
+    "correct": 3,
+    "page": 25
+  },
+  {
+    "id": 201,
+    "category": "Attualità",
+    "question": "Per quali due Paesi si sono formalmente aperti i negoziati di adesione all’UE il 25 giugno 2024?",
+    "options": [
+      "Ucraina e Moldova",
+      "Moldova e Montenegro",
+      "Georgia e Moldova",
+      "Ucraina e Georgia"
+    ],
+    "correct": 0,
+    "page": 25
+  },
+  {
+    "id": 202,
+    "category": "Attualità",
+    "question": "In quale anno l’organizzazione giapponese Nihon Hidankyo ha ottenuto il Nobel per la pace?",
+    "options": [
+      "2025",
+      "2024",
+      "2026",
+      "2023"
+    ],
+    "correct": 1,
+    "page": 25
+  },
+  {
+    "id": 203,
+    "category": "Attualità",
+    "question": "Quali Stati condividono il sito UNESCO delle opere di difesa veneziane tra il XVI e il XVII secolo, iscritto nel 2017?",
+    "options": [
+      "Italia, Slovenia e Croazia",
+      "Italia, Croazia e Montenegro",
+      "Italia, Grecia e Croazia",
+      "Italia, Albania e Montenegro"
+    ],
+    "correct": 1,
+    "page": 26
+  },
+  {
+    "id": 204,
+    "category": "Attualità",
+    "question": "Quale descrizione corrisponde al volo della missione Artemis II dell’aprile 2026?",
+    "options": [
+      "Volo circumlunare con equipaggio e ritorno sulla Terra",
+      "Test senza equipaggio limitato all’orbita terrestre bassa",
+      "Attracco con equipaggio a una stazione in orbita lunare",
+      "Allunaggio con equipaggio e permanenza sulla superficie lunare"
+    ],
+    "correct": 0,
+    "page": 26
+  },
+  {
+    "id": 205,
+    "category": "Attualità",
+    "question": "Quale organo dell’OMS ha adottato l’Accordo sulle pandemie il 20 maggio 2025?",
+    "options": [
+      "Il Consiglio esecutivo dell’OMS",
+      "La Conferenza delle Parti della Convenzione quadro sul controllo del tabacco",
+      "Il Segretariato dell’OMS",
+      "L’Assemblea mondiale della sanità"
+    ],
+    "correct": 3,
+    "page": 26
+  },
+  {
+    "id": 206,
+    "category": "Attualità",
+    "question": "In quale anno si è svolto il vertice NATO dell’Aia?",
+    "options": [
+      "2025",
+      "2023",
+      "2024",
+      "2026"
+    ],
+    "correct": 0,
+    "page": 26
+  },
+  {
+    "id": 207,
+    "category": "Attualità",
+    "question": "Quale altra agenzia spaziale ha collaborato con l’ESA allo sviluppo del satellite EarthCARE?",
+    "options": [
+      "Agenzia spaziale italiana",
+      "JAXA",
+      "NASA",
+      "Agenzia spaziale canadese"
+    ],
+    "correct": 1,
+    "page": 26
+  },
+  {
+    "id": 208,
+    "category": "Attualità",
+    "question": "Per quali studi Anne L’Huillier, Pierre Agostini e Ferenc Krausz hanno ricevuto il Nobel per la fisica nel 2023?",
+    "options": [
+      "Scoperta delle oscillazioni dei neutrini",
+      "Sviluppo della microscopia a fluorescenza a superrisoluzione",
+      "Sviluppo di rivelatori per le onde gravitazionali",
+      "Metodi per generare impulsi luminosi dell’ordine degli attosecondi"
+    ],
+    "correct": 3,
+    "page": 26
+  },
+  {
+    "id": 209,
+    "category": "Attualità",
+    "question": "Per quale Comune il progetto «Portami il Futuro» ha ottenuto il titolo di Capitale italiana dell’arte contemporanea 2026?",
+    "options": [
+      "Carrara",
+      "Pescara",
+      "Gibellina",
+      "Matera"
+    ],
+    "correct": 2,
+    "page": 26
+  },
+  {
+    "id": 210,
+    "category": "Attualità",
+    "question": "Nell’Agenda ONU 2030, quale obiettivo è dedicato a città e comunità sostenibili?",
+    "options": [
+      "L’obiettivo 11",
+      "L’obiettivo 7",
+      "L’obiettivo 9",
+      "L’obiettivo 13"
+    ],
+    "correct": 0,
+    "page": 26
+  },
+  {
+    "id": 211,
+    "category": "Attualità",
+    "question": "In quale città si è svolto il vertice NATO del luglio 2026?",
+    "options": [
+      "Vilnius",
+      "Bruxelles",
+      "Ankara",
+      "L’Aia"
+    ],
+    "correct": 2,
+    "page": 26
+  },
+  {
+    "id": 212,
+    "category": "Attualità",
+    "question": "Quale fenomeno riproducono in orbita i due satelliti della missione europea Proba-3, lanciata nel 2024, per osservare la corona solare?",
+    "options": [
+      "Un transito artificiale di Venere",
+      "Un brillamento solare artificiale",
+      "Un’eclissi solare artificiale",
+      "Un’aurora polare artificiale"
+    ],
+    "correct": 2,
+    "page": 27
+  },
+  {
+    "id": 213,
+    "category": "Attualità",
+    "question": "Quale strumento istituito dall’UE nel 2023 sostiene, fra gli altri, famiglie e microimprese vulnerabili agli effetti dell’estensione del prezzo del carbonio agli edifici e al trasporto stradale?",
+    "options": [
+      "Il Fondo per la modernizzazione",
+      "Il meccanismo di adeguamento del carbonio alle frontiere (CBAM)",
+      "Il Fondo sociale per il clima",
+      "Il Fondo europeo di sviluppo regionale"
+    ],
+    "correct": 2,
+    "page": 27
+  },
+  {
+    "id": 214,
+    "category": "Attualità",
+    "question": "Quale Stato membro dell’UE ha adottato l’euro il 1º gennaio 2023 usando un tasso irrevocabile di 7,53450 unità della propria moneta per euro?",
+    "options": [
+      "Slovacchia",
+      "Lituania",
+      "Lettonia",
+      "Croazia"
+    ],
+    "correct": 3,
+    "page": 27
+  },
+  {
+    "id": 215,
+    "category": "Attualità",
+    "question": "Quale coppia di città, una slovena e una tedesca, fu designata Capitale europea della cultura per il 2025?",
+    "options": [
+      "Maribor e Dresda",
+      "Gorizia e Chemnitz",
+      "Nova Gorica e Chemnitz",
+      "Lubiana e Lipsia"
+    ],
+    "correct": 2,
+    "page": 27
+  },
+  {
+    "id": 216,
+    "category": "Attualità",
+    "question": "Che cosa deve dimostrare uno Stato membro per ottenere i pagamenti successivi al prefinanziamento del Dispositivo dell’UE per la ripresa e la resilienza?",
+    "options": [
+      "Il conseguimento soddisfacente dei traguardi e degli obiettivi pertinenti",
+      "Una ripartizione in quote identiche fra Stati membri",
+      "La sola presentazione del piano nazionale",
+      "L’avvenuta spesa integrale del prefinanziamento"
+    ],
+    "correct": 0,
+    "page": 27
+  },
+  {
+    "id": 217,
+    "category": "Attualità",
+    "question": "In quale anno si è svolto il vertice NATO di Vilnius?",
+    "options": [
+      "2021",
+      "2024",
+      "2023",
+      "2022"
+    ],
+    "correct": 2,
+    "page": 27
+  },
+  {
+    "id": 218,
+    "category": "Attualità",
+    "question": "Quale astronauta dell’Agenzia spaziale canadese ha partecipato al volo circumlunare Artemis II dell’aprile 2026?",
+    "options": [
+      "Julie Payette",
+      "David Saint-Jacques",
+      "Chris Hadfield",
+      "Jeremy Hansen"
+    ],
+    "correct": 3,
+    "page": 27
+  },
+  {
+    "id": 219,
+    "category": "Attualità",
+    "question": "Quale città francese succedette ad Accra come Capitale mondiale del libro UNESCO nel 2024?",
+    "options": [
+      "Strasburgo",
+      "Marsiglia",
+      "Lione",
+      "Bordeaux"
+    ],
+    "correct": 0,
+    "page": 27
+  },
+  {
+    "id": 220,
+    "category": "Attualità",
+    "question": "Quale sport ha debuttato ai Giochi olimpici invernali di Milano Cortina 2026 con le gare nel comprensorio di Bormio?",
+    "options": [
+      "Lo snowboard cross",
+      "Il salto con gli sci",
+      "Lo sci alpinismo",
+      "Lo skeleton"
+    ],
+    "correct": 2,
+    "page": 28
+  },
+  {
+    "id": 221,
+    "category": "Attualità",
+    "question": "In quale anno Narges Mohammadi ha ottenuto il Nobel per la pace?",
+    "options": [
+      "2023",
+      "2024",
+      "2022",
+      "2021"
+    ],
+    "correct": 0,
+    "page": 28
+  },
+  {
+    "id": 222,
+    "category": "Attualità",
+    "question": "Quale città austriaca fu designata Capitale europea della cultura per il 2024 insieme al territorio del Salzkammergut?",
+    "options": [
+      "Salisburgo",
+      "Bad Ischl",
+      "Gmunden",
+      "Linz"
+    ],
+    "correct": 1,
+    "page": 28
+  },
+  {
+    "id": 223,
+    "category": "Attualità",
+    "question": "In quali Paesi si trovano, rispettivamente, le Capitali europee della cultura 2026 Oulu e Trenčín?",
+    "options": [
+      "Finlandia e Repubblica Ceca",
+      "Finlandia e Slovacchia",
+      "Norvegia e Slovacchia",
+      "Svezia e Slovenia"
+    ],
+    "correct": 1,
+    "page": 28
+  },
+  {
+    "id": 224,
+    "category": "Attualità",
+    "question": "Quale disciplina ha visto debuttare la gara di doppio misto ai Giochi paralimpici invernali di Milano Cortina 2026?",
+    "options": [
+      "Il para snowboard",
+      "Il para hockey su ghiaccio",
+      "Il para biathlon",
+      "Il curling in carrozzina"
+    ],
+    "correct": 3,
+    "page": 28
+  },
+  {
+    "id": 225,
+    "category": "Attualità",
+    "question": "Quali studiosi hanno condiviso con Joel Mokyr il premio della Banca di Svezia per le scienze economiche in memoria di Alfred Nobel nel 2025?",
+    "options": [
+      "Ben Bernanke e Douglas Diamond",
+      "Daron Acemoglu e Simon Johnson",
+      "Claudia Goldin ed Esther Duflo",
+      "Philippe Aghion e Peter Howitt"
+    ],
+    "correct": 3,
+    "page": 28
+  },
+  {
+    "id": 226,
+    "category": "Attualità",
+    "question": "Con quale lanciatore decollò la missione lunare senza equipaggio Artemis I?",
+    "options": [
+      "Ariane 6",
+      "Space Launch System",
+      "Atlas V",
+      "Falcon Heavy"
+    ],
+    "correct": 1,
+    "page": 28
+  },
+  {
+    "id": 227,
+    "category": "Attualità",
+    "question": "Quale dei seguenti siti è stato iscritto nella Lista del patrimonio mondiale UNESCO nel 2025 come testimonianza della tradizione funeraria preistorica della Sardegna?",
+    "options": [
+      "I nuraghi di Barumini",
+      "Le domus de janas",
+      "Le necropoli etrusche di Cerveteri e Tarquinia",
+      "I paesaggi vitivinicoli di Langhe-Roero e Monferrato"
+    ],
+    "correct": 1,
+    "page": 28
+  },
+  {
+    "id": 228,
+    "category": "Attualità",
+    "question": "In quali Paesi si trovano, rispettivamente, Évora e Liepāja, designate Capitali europee della cultura per il 2027?",
+    "options": [
+      "Portogallo ed Estonia",
+      "Spagna e Lettonia",
+      "Spagna e Lituania",
+      "Portogallo e Lettonia"
+    ],
+    "correct": 3,
+    "page": 29
+  },
+  {
+    "id": 229,
+    "category": "Attualità",
+    "question": "Quale città ha ospitato il vertice dei leader del G20 nel novembre 2025, il primo di tale livello nel continente africano?",
+    "options": [
+      "Nairobi",
+      "Lagos",
+      "Johannesburg",
+      "Città del Capo"
+    ],
+    "correct": 2,
+    "page": 29
+  },
+  {
+    "id": 230,
+    "category": "Attualità",
+    "question": "Quale motto è stato scelto per il Giubileo ordinario del 2025?",
+    "options": [
+      "Misericordiosi come il Padre",
+      "Aprite le porte a Cristo",
+      "Cristo ieri, oggi e sempre",
+      "Pellegrini di speranza"
+    ],
+    "correct": 3,
+    "page": 29
+  },
+  {
+    "id": 231,
+    "category": "Attualità",
+    "question": "In quale anno è iniziato il Decennio ONU delle scienze oceaniche per lo sviluppo sostenibile?",
+    "options": [
+      "2025",
+      "2022",
+      "2020",
+      "2021"
+    ],
+    "correct": 3,
+    "page": 29
+  },
+  {
+    "id": 232,
+    "category": "Attualità",
+    "question": "Quale meccanismo dell’UE, la cui fase definitiva è iniziata nel 2026, è rivolto alle emissioni incorporate in determinate merci importate?",
+    "options": [
+      "Il Fondo sociale per il clima",
+      "Il meccanismo di adeguamento del carbonio alle frontiere (CBAM)",
+      "Il sistema di scambio di quote di emissione per il solo trasporto aereo",
+      "Il meccanismo unionale di protezione civile"
+    ],
+    "correct": 1,
+    "page": 29
+  },
+  {
+    "id": 233,
+    "category": "Attualità",
+    "question": "Quale tema ha scelto l’Organizzazione marittima internazionale per la Giornata marittima mondiale 2025?",
+    "options": [
+      "Safer Shipping for a Sustainable Future",
+      "Our Ocean, Our Obligation, Our Opportunity",
+      "Clean Ports and the Future of Maritime Trade",
+      "Innovation for Greener Maritime Transport"
+    ],
+    "correct": 1,
+    "page": 29
+  },
+  {
+    "id": 234,
+    "category": "Attualità",
+    "question": "In quale anno si è svolta a Baku la COP29 della Convenzione ONU sui cambiamenti climatici?",
+    "options": [
+      "2024",
+      "2025",
+      "2023",
+      "2026"
+    ],
+    "correct": 0,
+    "page": 29
+  },
+  {
+    "id": 235,
+    "category": "Attualità",
+    "question": "Quale Paese ha ospitato la COP30 della Convenzione ONU sui cambiamenti climatici, tenutasi nel novembre 2025?",
+    "options": [
+      "Colombia",
+      "Azerbaigian",
+      "Emirati Arabi Uniti",
+      "Brasile"
+    ],
+    "correct": 3,
+    "page": 29
+  },
+  {
+    "id": 236,
+    "category": "Attualità",
+    "question": "Qual è la quota minima delle risorse del piano nazionale che il regolamento istitutivo del Dispositivo per la ripresa e la resilienza richiede per gli obiettivi climatici?",
+    "options": [
+      "20%",
+      "25%",
+      "50%",
+      "37%"
+    ],
+    "correct": 3,
+    "page": 30
+  },
+  {
+    "id": 237,
+    "category": "Attualità",
+    "question": "In quale ordine, dalla prima all’ultima adesione, Finlandia, Macedonia del Nord, Montenegro e Svezia sono entrati nella NATO?",
+    "options": [
+      "Montenegro, Macedonia del Nord, Finlandia, Svezia",
+      "Macedonia del Nord, Montenegro, Svezia, Finlandia",
+      "Montenegro, Finlandia, Macedonia del Nord, Svezia",
+      "Finlandia, Svezia, Montenegro, Macedonia del Nord"
+    ],
+    "correct": 0,
+    "page": 30
+  },
+  {
+    "id": 238,
+    "category": "Attualità",
+    "question": "Da quale Paese è partita la missione europea Proba-3 il 5 dicembre 2024?",
+    "options": [
+      "Stati Uniti",
+      "India",
+      "Guyana francese",
+      "Giappone"
+    ],
+    "correct": 1,
+    "page": 30
+  },
+  {
+    "id": 239,
+    "category": "Attualità",
+    "question": "In quale anno Katalin Karikó e Drew Weissman hanno ottenuto il Nobel per la fisiologia o la medicina?",
+    "options": [
+      "2024",
+      "2021",
+      "2023",
+      "2022"
+    ],
+    "correct": 2,
+    "page": 30
+  },
+  {
+    "id": 240,
+    "category": "Attualità",
+    "question": "Nel testo originario dell’AI Act pubblicato nel luglio 2024, quale obiettivo fissava l’articolo 4 per il personale di chi fornisce o utilizza professionalmente sistemi di intelligenza artificiale?",
+    "options": [
+      "Iscrivere ogni dipendente a un registro pubblico europeo",
+      "Assicurare un livello sufficiente di alfabetizzazione in materia di IA al personale interessato",
+      "Nominare in ogni ente un responsabile della protezione dei dati",
+      "Rendere disponibile al pubblico ogni dato trattato dai sistemi in uso"
+    ],
+    "correct": 1,
+    "page": 30
+  },
+  {
+    "id": 241,
+    "category": "Attualità",
+    "question": "Che cosa studia la missione NASA Europa Clipper, lanciata nel 2024?",
+    "options": [
+      "L’atmosfera di Venere",
+      "L’abitabilità potenziale della luna Europa di Giove",
+      "Gli anelli di Saturno",
+      "La composizione dei crateri di Callisto"
+    ],
+    "correct": 1,
+    "page": 30
+  },
+  {
+    "id": 242,
+    "category": "Attualità",
+    "question": "In quale località francese si è svolto il vertice del G7 del giugno 2026?",
+    "options": [
+      "Deauville",
+      "Chamonix",
+      "Évian-les-Bains",
+      "Biarritz"
+    ],
+    "correct": 2,
+    "page": 30
+  },
+  {
+    "id": 243,
+    "category": "Attualità",
+    "question": "Ai sensi di quale articolo della Costituzione dell’OMS è stato adottato l’Accordo sulle pandemie del 2025?",
+    "options": [
+      "Articolo 23",
+      "Articolo 19",
+      "Articolo 21",
+      "Articolo 1"
+    ],
+    "correct": 1,
+    "page": 30
+  },
+  {
+    "id": 244,
+    "category": "Attualità",
+    "question": "Quale città portoghese ha ottenuto il titolo di Capitale verde europea 2026?",
+    "options": [
+      "Braga",
+      "Guimarães",
+      "Porto",
+      "Coimbra"
+    ],
+    "correct": 1,
+    "page": 31
+  },
+  {
+    "id": 245,
+    "category": "Attualità",
+    "question": "Quale importo annuo minimo ha fissato la COP29 per il finanziamento climatico a favore dei Paesi in via di sviluppo entro il 2035, con i Paesi sviluppati alla guida?",
+    "options": [
+      "Almeno 100 miliardi di dollari",
+      "Almeno 300 miliardi di dollari",
+      "Almeno 500 miliardi di dollari",
+      "Almeno 1.300 miliardi di dollari"
+    ],
+    "correct": 1,
+    "page": 31
+  },
+  {
+    "id": 246,
+    "category": "Attualità",
+    "question": "Quale sito iscritto nel 2021 comprende cicli di affreschi del XIV secolo, fra cui quelli della Cappella degli Scrovegni?",
+    "options": [
+      "Vicenza e le ville del Palladio nel Veneto",
+      "Le ville e i giardini medicei in Toscana",
+      "Padova Urbs picta",
+      "I portici di Bologna"
+    ],
+    "correct": 2,
+    "page": 31
+  },
+  {
+    "id": 247,
+    "category": "Attualità",
+    "question": "Qual è la quota minima delle risorse del piano nazionale che il regolamento istitutivo del Dispositivo per la ripresa e la resilienza richiede per il contributo alla transizione digitale?",
+    "options": [
+      "30%",
+      "37%",
+      "20%",
+      "10%"
+    ],
+    "correct": 2,
+    "page": 31
+  },
+  {
+    "id": 248,
+    "category": "Attualità",
+    "question": "Quale coppia di Paesi ha visto eliminare i controlli alle frontiere terrestri interne dello spazio Schengen dal 1º gennaio 2025?",
+    "options": [
+      "Bulgaria e Romania",
+      "Croazia e Slovenia",
+      "Romania e Croazia",
+      "Cipro e Malta"
+    ],
+    "correct": 0,
+    "page": 31
+  },
+  {
+    "id": 249,
+    "category": "Attualità",
+    "question": "Quali Stati hanno copresieduto la Conferenza ONU sugli oceani tenutasi nel giugno 2025?",
+    "options": [
+      "Costa Rica e Francia",
+      "Figi e Svezia",
+      "Portogallo e Francia",
+      "Portogallo e Kenya"
+    ],
+    "correct": 0,
+    "page": 31
+  },
+  {
+    "id": 250,
+    "category": "Attualità",
+    "question": "Quale Paese ha espresso il presidente dei negoziati della COP31 del 2026, nell’ambito del partenariato con la Turchia?",
+    "options": [
+      "Nuova Zelanda",
+      "Turchia",
+      "Brasile",
+      "Australia"
+    ],
+    "correct": 3,
+    "page": 31
+  },
+  {
+    "id": 251,
+    "category": "Logica",
+    "question": "Se una pratica è completa, viene protocollata in giornata. La pratica n. 48 non è stata protocollata in giornata. Che cosa si può concludere con certezza?",
+    "options": [
+      "La pratica n. 48 è completa.",
+      "La pratica n. 48 sarà protocollata il giorno successivo.",
+      "La pratica n. 48 non è completa.",
+      "Non si può concludere nulla sulla pratica n. 48."
+    ],
+    "correct": 2,
+    "page": 32
+  },
+  {
+    "id": 252,
+    "category": "Logica",
+    "question": "Se piove, la visita guidata si svolge al chiuso. Oggi la visita guidata si è svolta al chiuso. Che cosa si può concludere con certezza?",
+    "options": [
+      "La visita si svolge sempre al chiuso.",
+      "Oggi non ha piovuto.",
+      "Oggi ha piovuto.",
+      "Non si può stabilire se oggi abbia piovuto."
+    ],
+    "correct": 3,
+    "page": 32
+  },
+  {
+    "id": 253,
+    "category": "Logica",
+    "question": "Quale affermazione è logicamente equivalente a «Se un documento è riservato, non è pubblicato sul sito»?",
+    "options": [
+      "Alcuni documenti riservati sono pubblicati sul sito.",
+      "Se un documento non è pubblicato sul sito, è riservato.",
+      "Se un documento non è riservato, è pubblicato sul sito.",
+      "Se un documento è pubblicato sul sito, non è riservato."
+    ],
+    "correct": 3,
+    "page": 32
+  },
+  {
+    "id": 254,
+    "category": "Logica",
+    "question": "«Si accede all’archivio di deposito solo se si possiede il badge». Quale affermazione è sicuramente vera?",
+    "options": [
+      "Chi non è entrato nell’archivio non possiede il badge.",
+      "Chi è entrato nell’archivio di deposito possiede il badge.",
+      "Chi possiede il badge entra nell’archivio di deposito.",
+      "Possedere il badge è sufficiente per accedere all’archivio."
+    ],
+    "correct": 1,
+    "page": 32
+  },
+  {
+    "id": 255,
+    "category": "Logica",
+    "question": "«La riunione si terrà, a meno che il direttore sia assente». Il direttore è presente. Che cosa segue?",
+    "options": [
+      "La riunione si terrà solo se il direttore la convoca.",
+      "La riunione si terrà.",
+      "La riunione non si terrà.",
+      "Non si può stabilire se la riunione si terrà."
+    ],
+    "correct": 1,
+    "page": 32
+  },
+  {
+    "id": 256,
+    "category": "Logica",
+    "question": "Qual è la negazione dell’affermazione «Se Marco studia, supera l’esame»?",
+    "options": [
+      "Marco studia e non supera l’esame.",
+      "Se Marco non studia, non supera l’esame.",
+      "Marco non studia e supera l’esame.",
+      "Marco non studia e non supera l’esame."
+    ],
+    "correct": 0,
+    "page": 32
+  },
+  {
+    "id": 257,
+    "category": "Logica",
+    "question": "Se il fornitore consegna in ritardo, si applica la penale. Se si applica la penale, il pagamento viene ridotto. Il pagamento non è stato ridotto. Che cosa segue necessariamente?",
+    "options": [
+      "Il fornitore non ha consegnato in ritardo.",
+      "La penale è stata applicata.",
+      "Il fornitore ha consegnato in ritardo.",
+      "Non si può dire nulla sulla consegna."
+    ],
+    "correct": 0,
+    "page": 32
+  },
+  {
+    "id": 258,
+    "category": "Logica",
+    "question": "È falso che «l’ufficio è aperto e il servizio è sospeso». Si sa che l’ufficio è aperto. Che cosa segue?",
+    "options": [
+      "L’ufficio sarà chiuso a breve.",
+      "Il servizio non è sospeso.",
+      "Il servizio è sospeso.",
+      "Non si può stabilire se il servizio sia sospeso."
+    ],
+    "correct": 1,
+    "page": 32
+  },
+  {
+    "id": 259,
+    "category": "Logica",
+    "question": "Dall’affermazione «Tutti i verbali firmati sono archiviati», quale delle seguenti conclusioni NON si può dedurre?",
+    "options": [
+      "Tutti i verbali archiviati sono firmati.",
+      "Un verbale firmato è archiviato.",
+      "Nessun verbale firmato è privo di archiviazione.",
+      "Se un verbale non è archiviato, non è firmato."
+    ],
+    "correct": 0,
+    "page": 33
+  },
+  {
+    "id": 260,
+    "category": "Logica",
+    "question": "Una domanda è accolta se e solo se è completa ed è stata presentata nei termini. La domanda di Rossi è stata respinta, pur essendo completa. Che cosa segue?",
+    "options": [
+      "La domanda è stata presentata nei termini.",
+      "La domanda non è stata presentata nei termini.",
+      "La domanda era incompleta.",
+      "Non si può stabilire perché sia stata respinta."
+    ],
+    "correct": 1,
+    "page": 33
+  },
+  {
+    "id": 261,
+    "category": "Logica",
+    "question": "Il diploma è condizione necessaria, ma non sufficiente, per partecipare alla selezione. Quale affermazione è sicuramente vera?",
+    "options": [
+      "Chi non partecipa alla selezione non possiede il diploma.",
+      "Il diploma è l’unico requisito richiesto.",
+      "Chi partecipa alla selezione possiede il diploma.",
+      "Chi possiede il diploma partecipa alla selezione."
+    ],
+    "correct": 2,
+    "page": 33
+  },
+  {
+    "id": 262,
+    "category": "Logica",
+    "question": "Pagare con bonifico è condizione sufficiente per ottenere la ricevuta. Quale affermazione è sicuramente vera?",
+    "options": [
+      "Tutti ottengono la ricevuta, qualunque sia il metodo di pagamento.",
+      "Chi ha ottenuto la ricevuta ha pagato con bonifico.",
+      "Chi non ha ottenuto la ricevuta non ha pagato con bonifico.",
+      "Alcuni di coloro che hanno pagato con bonifico non hanno ottenuto la ricevuta."
+    ],
+    "correct": 2,
+    "page": 33
+  },
+  {
+    "id": 263,
+    "category": "Logica",
+    "question": "Si ottiene il premio se e solo se si raggiungono gli obiettivi. Laura non ha ottenuto il premio. Che cosa segue?",
+    "options": [
+      "Laura non ha raggiunto gli obiettivi.",
+      "Laura ha raggiunto gli obiettivi.",
+      "Laura ha raggiunto solo una parte degli obiettivi.",
+      "Non si può stabilire se Laura abbia raggiunto gli obiettivi."
+    ],
+    "correct": 0,
+    "page": 33
+  },
+  {
+    "id": 264,
+    "category": "Logica",
+    "question": "Quale affermazione equivale a «Non si entra senza prenotazione»?",
+    "options": [
+      "Se si è prenotato, si entra.",
+      "La prenotazione è facoltativa per chi entra.",
+      "Chi non entra ha comunque prenotato.",
+      "Se si entra, si è prenotato."
+    ],
+    "correct": 3,
+    "page": 33
+  },
+  {
+    "id": 265,
+    "category": "Logica",
+    "question": "Si sa che «se un’opera è in prestito, non è esposta» e che «tutte le opere della sala 4 sono esposte». Che cosa segue?",
+    "options": [
+      "Nessuna opera della sala 4 è in prestito.",
+      "Alcune opere della sala 4 sono in prestito.",
+      "Tutte le opere non esposte sono in prestito.",
+      "Le opere in prestito provengono dalla sala 4."
+    ],
+    "correct": 0,
+    "page": 33
+  },
+  {
+    "id": 266,
+    "category": "Logica",
+    "question": "Quale fatto smentisce l’affermazione «Chi arriva in ritardo non viene ammesso»?",
+    "options": [
+      "Un candidato puntuale non è stato ammesso.",
+      "Un candidato arrivato in ritardo è stato ammesso.",
+      "Nessun candidato è arrivato in ritardo.",
+      "Un candidato puntuale è stato ammesso."
+    ],
+    "correct": 1,
+    "page": 33
+  },
+  {
+    "id": 267,
+    "category": "Logica",
+    "question": "Se il report è pronto, Bea lo invia. Se Bea non invia il report, il direttore la sollecita. Bea non ha inviato il report. Che cosa segue certamente?",
+    "options": [
+      "Il report è pronto ma il direttore non sollecita Bea.",
+      "Il report non è pronto e il direttore non sollecita Bea.",
+      "Il report è pronto e il direttore sollecita Bea.",
+      "Il report non è pronto e il direttore sollecita Bea."
+    ],
+    "correct": 3,
+    "page": 34
+  },
+  {
+    "id": 268,
+    "category": "Logica",
+    "question": "Se l’impianto è in manutenzione, la sala resta chiusa. Se la sala resta chiusa, l’evento si sposta in giardino. L’evento non si è spostato in giardino. Quale conclusione è corretta?",
+    "options": [
+      "L’impianto non è in manutenzione.",
+      "L’impianto è in manutenzione.",
+      "L’evento è stato annullato.",
+      "La sala è rimasta chiusa."
+    ],
+    "correct": 0,
+    "page": 34
+  },
+  {
+    "id": 269,
+    "category": "Logica",
+    "question": "Qual è la negazione di «Nessun candidato è arrivato in ritardo»?",
+    "options": [
+      "Tutti i candidati sono arrivati in ritardo.",
+      "Nessun candidato è arrivato in orario.",
+      "Almeno un candidato è arrivato in ritardo.",
+      "Alcuni candidati sono arrivati in orario."
+    ],
+    "correct": 2,
+    "page": 34
+  },
+  {
+    "id": 270,
+    "category": "Logica",
+    "question": "Qual è la negazione di «Tutti i dipendenti hanno ricevuto la circolare»?",
+    "options": [
+      "Alcuni dipendenti hanno ricevuto la circolare.",
+      "Nessun dipendente ha ricevuto la circolare.",
+      "Solo i dirigenti hanno ricevuto la circolare.",
+      "Almeno un dipendente non ha ricevuto la circolare."
+    ],
+    "correct": 3,
+    "page": 34
+  },
+  {
+    "id": 271,
+    "category": "Logica",
+    "question": "Qual è la negazione di «Almeno uno sportello è aperto»?",
+    "options": [
+      "Un solo sportello è aperto.",
+      "Almeno uno sportello è chiuso.",
+      "Tutti gli sportelli sono chiusi.",
+      "Non tutti gli sportelli sono aperti."
+    ],
+    "correct": 2,
+    "page": 34
+  },
+  {
+    "id": 272,
+    "category": "Logica",
+    "question": "Qual è la negazione di «Ogni giorno qualcuno consulta l’archivio»?",
+    "options": [
+      "Qualcuno non consulta mai l’archivio.",
+      "C’è almeno un giorno in cui qualcuno non consulta l’archivio.",
+      "C’è almeno un giorno in cui nessuno consulta l’archivio.",
+      "Ogni giorno nessuno consulta l’archivio."
+    ],
+    "correct": 2,
+    "page": 34
+  },
+  {
+    "id": 273,
+    "category": "Logica",
+    "question": "Qual è la negazione di «Marco è puntuale e preciso»?",
+    "options": [
+      "Marco non è puntuale e non è preciso.",
+      "Marco è puntuale ma non è preciso.",
+      "Marco è preciso ma non è puntuale.",
+      "Marco non è puntuale oppure non è preciso."
+    ],
+    "correct": 3,
+    "page": 34
+  },
+  {
+    "id": 274,
+    "category": "Logica",
+    "question": "Qual è la negazione di «Lucia parla inglese o francese»?",
+    "options": [
+      "Lucia parla sia inglese sia francese.",
+      "Lucia non parla né inglese né francese.",
+      "Lucia non parla inglese oppure non parla francese.",
+      "Lucia parla una sola delle due lingue."
+    ],
+    "correct": 1,
+    "page": 34
+  },
+  {
+    "id": 275,
+    "category": "Logica",
+    "question": "Quale affermazione equivale a «Non è vero che nessun fascicolo è incompleto»?",
+    "options": [
+      "Nessun fascicolo è completo.",
+      "Tutti i fascicoli sono completi.",
+      "Almeno un fascicolo è incompleto.",
+      "Tutti i fascicoli sono incompleti."
+    ],
+    "correct": 2,
+    "page": 34
+  },
+  {
+    "id": 276,
+    "category": "Logica",
+    "question": "Quale affermazione equivale a «Non tutti i musei sono aperti il lunedì»?",
+    "options": [
+      "Almeno un museo è aperto il lunedì.",
+      "Nessun museo è aperto il lunedì.",
+      "Almeno due musei sono chiusi il lunedì.",
+      "Almeno un museo è chiuso il lunedì."
+    ],
+    "correct": 3,
+    "page": 35
+  },
+  {
+    "id": 277,
+    "category": "Logica",
+    "question": "Qual è la negazione di «Ogni ufficio ha almeno un referente»?",
+    "options": [
+      "Esiste un referente senza ufficio.",
+      "Esiste un ufficio privo di referenti.",
+      "Ogni ufficio ha più di un referente.",
+      "Nessun ufficio ha un referente."
+    ],
+    "correct": 1,
+    "page": 35
+  },
+  {
+    "id": 278,
+    "category": "Logica",
+    "question": "Qual è la negazione di «Qualche visitatore ha pagato il biglietto intero»?",
+    "options": [
+      "Tutti i visitatori hanno pagato il biglietto ridotto.",
+      "Qualche visitatore non ha pagato il biglietto intero.",
+      "Nessun visitatore ha pagato il biglietto intero.",
+      "Tutti i visitatori hanno pagato il biglietto intero."
+    ],
+    "correct": 2,
+    "page": 35
+  },
+  {
+    "id": 279,
+    "category": "Logica",
+    "question": "Tutti i dirigenti hanno seguito il corso sulla privacy. Alcuni consulenti sono dirigenti. Quale conclusione è certa?",
+    "options": [
+      "Alcuni consulenti hanno seguito il corso sulla privacy.",
+      "Alcuni dirigenti non sono consulenti.",
+      "Tutti i consulenti hanno seguito il corso sulla privacy.",
+      "Nessun consulente ha seguito il corso sulla privacy."
+    ],
+    "correct": 0,
+    "page": 35
+  },
+  {
+    "id": 280,
+    "category": "Logica",
+    "question": "Nessun documento riservato è consultabile online. Tutti i verbali del consiglio sono riservati. Quale conclusione è certa?",
+    "options": [
+      "Nessun verbale del consiglio è consultabile online.",
+      "I verbali del consiglio sono gli unici documenti riservati.",
+      "Tutti i documenti non consultabili online sono verbali.",
+      "Alcuni verbali del consiglio sono consultabili online."
+    ],
+    "correct": 0,
+    "page": 35
+  },
+  {
+    "id": 281,
+    "category": "Logica",
+    "question": "Tutti gli addetti allo sportello hanno il badge blu. Nessun consulente ha il badge blu. Quale conclusione è certa?",
+    "options": [
+      "Alcuni consulenti sono addetti allo sportello.",
+      "Tutti quelli con il badge blu sono addetti allo sportello.",
+      "Nessun consulente è addetto allo sportello.",
+      "Alcuni addetti allo sportello non hanno il badge blu."
+    ],
+    "correct": 2,
+    "page": 35
+  },
+  {
+    "id": 282,
+    "category": "Logica",
+    "question": "Tutti i volontari sono iscritti all’associazione. Alcuni iscritti all’associazione sono medici. Quale conclusione è certa?",
+    "options": [
+      "Alcuni medici sono volontari.",
+      "Nessun volontario è medico.",
+      "Tutti gli iscritti all’associazione sono volontari.",
+      "Nessuna delle altre conclusioni è certa"
+    ],
+    "correct": 3,
+    "page": 35
+  },
+  {
+    "id": 283,
+    "category": "Logica",
+    "question": "Alcuni progetti non sono finanziati. Tutti i progetti sono approvati dalla direzione. Quale conclusione è certa?",
+    "options": [
+      "Nessun atto approvato dalla direzione è finanziato.",
+      "Alcuni progetti approvati dalla direzione non sono finanziati.",
+      "Tutti gli atti approvati dalla direzione sono progetti.",
+      "Alcuni progetti finanziati non sono approvati."
+    ],
+    "correct": 1,
+    "page": 35
+  },
+  {
+    "id": 284,
+    "category": "Logica",
+    "question": "Tutti i fascicoli del 2024 sono digitalizzati. Tutti i fascicoli digitalizzati sono indicizzati. Alcuni fascicoli dell’ufficio legale non sono indicizzati. Quale conclusione è certa?",
+    "options": [
+      "Alcuni fascicoli dell’ufficio legale non sono del 2024.",
+      "Tutti i fascicoli indicizzati sono del 2024.",
+      "Alcuni fascicoli del 2024 non sono indicizzati.",
+      "Nessun fascicolo dell’ufficio legale è digitalizzato."
+    ],
+    "correct": 0,
+    "page": 36
+  },
+  {
+    "id": 285,
+    "category": "Logica",
+    "question": "Tutti i protocollisti sono impiegati. Alcuni impiegati lavorano part-time. Nessun lavoratore part-time è dirigente. Quale affermazione è sicuramente FALSA?",
+    "options": [
+      "Alcuni dirigenti lavorano part-time.",
+      "Alcuni protocollisti lavorano part-time.",
+      "Nessun protocollista è dirigente.",
+      "Alcuni impiegati non lavorano part-time."
+    ],
+    "correct": 0,
+    "page": 36
+  },
+  {
+    "id": 286,
+    "category": "Logica",
+    "question": "Nessun pesce è un mammifero. Alcuni animali acquatici sono mammiferi. Quale conclusione è certa?",
+    "options": [
+      "Alcuni pesci non sono animali acquatici.",
+      "Tutti i mammiferi sono animali acquatici.",
+      "Alcuni animali acquatici non sono pesci.",
+      "Nessun animale acquatico è un pesce."
+    ],
+    "correct": 2,
+    "page": 36
+  },
+  {
+    "id": 287,
+    "category": "Logica",
+    "question": "Tutti i libri antichi sono custoditi nella sala A. Alcuni libri della sala A sono restaurati. Nessun libro restaurato è concesso in prestito. Quale conclusione è certa?",
+    "options": [
+      "Tutti i libri della sala A sono antichi.",
+      "Alcuni libri della sala A non sono concessi in prestito.",
+      "Alcuni libri antichi sono restaurati.",
+      "Nessun libro antico è concesso in prestito."
+    ],
+    "correct": 1,
+    "page": 36
+  },
+  {
+    "id": 288,
+    "category": "Logica",
+    "question": "Ogni guida turistica parla inglese. Qualche guida turistica parla cinese. Quale conclusione è certa?",
+    "options": [
+      "Tutti quelli che parlano cinese parlano inglese.",
+      "Qualche guida turistica non parla inglese.",
+      "Chi parla inglese è una guida turistica.",
+      "Qualcuno che parla inglese parla anche cinese."
+    ],
+    "correct": 3,
+    "page": 36
+  },
+  {
+    "id": 289,
+    "category": "Logica",
+    "question": "Si sa che «alcuni impiegati non sono laureati». Quale conclusione è certa?",
+    "options": [
+      "Alcuni impiegati sono laureati.",
+      "Nessun impiegato è laureato.",
+      "Alcuni laureati non sono impiegati.",
+      "Non tutti gli impiegati sono laureati."
+    ],
+    "correct": 3,
+    "page": 36
+  },
+  {
+    "id": 290,
+    "category": "Logica",
+    "question": "«Solo i titolari di PEC possono ricevere la notifica telematica». Quale affermazione equivale a questa?",
+    "options": [
+      "Chi non riceve la notifica telematica non è titolare di PEC.",
+      "Tutti i titolari di PEC ricevono la notifica telematica.",
+      "Alcuni titolari di PEC non possono ricevere la notifica telematica.",
+      "Chi può ricevere la notifica telematica è titolare di PEC."
+    ],
+    "correct": 3,
+    "page": 36
+  },
+  {
+    "id": 291,
+    "category": "Logica",
+    "question": "Nei giorni in cui è allestita una mostra il museo apre alle 9. Oggi il museo apre alle 10. Che cosa segue?",
+    "options": [
+      "Oggi non è allestita alcuna mostra.",
+      "Oggi è allestita una mostra.",
+      "Il museo apre alle 9 solo nei giorni di mostra.",
+      "Domani il museo aprirà alle 9."
+    ],
+    "correct": 0,
+    "page": 36
+  },
+  {
+    "id": 292,
+    "category": "Logica",
+    "question": "Quale dei seguenti gruppi di affermazioni è contraddittorio?",
+    "options": [
+      "Nessun socio vota; Luca vota; Luca non è socio.",
+      "Alcuni soci votano; Luca è socio; Luca non vota.",
+      "Tutti i soci votano; Luca è socio; Luca non vota.",
+      "Tutti i soci votano; Luca vota; Luca non è socio."
+    ],
+    "correct": 2,
+    "page": 37
+  },
+  {
+    "id": 293,
+    "category": "Logica",
+    "question": "Ogni pratica urgente è assegnata a Rita oppure a Paolo, e mai a entrambi. La pratica 12 è urgente e non è assegnata a Rita. Che cosa segue?",
+    "options": [
+      "La pratica 12 è assegnata a entrambi.",
+      "La pratica 12 non è assegnata a nessuno.",
+      "La pratica 12 è assegnata a Paolo.",
+      "Non si può stabilire a chi sia assegnata."
+    ],
+    "correct": 2,
+    "page": 37
+  },
+  {
+    "id": 294,
+    "category": "Logica",
+    "question": "Tutti i musei civici aderiscono al circuito. Nessuna struttura del circuito applica la tariffa piena ai residenti. Il museo X applica la tariffa piena ai residenti. Che cosa segue?",
+    "options": [
+      "Nessun museo civico ha residenti tra i visitatori.",
+      "Il museo X non è un museo civico.",
+      "Il museo X aderisce al circuito.",
+      "Il museo X è un museo civico."
+    ],
+    "correct": 1,
+    "page": 37
+  },
+  {
+    "id": 295,
+    "category": "Logica",
+    "question": "Alcuni A sono B. Nessun B è C. Quale conclusione è certa?",
+    "options": [
+      "Alcuni A non sono C.",
+      "Alcuni C non sono A.",
+      "Nessun A è C.",
+      "Alcuni C sono A."
+    ],
+    "correct": 0,
+    "page": 37
+  },
+  {
+    "id": 296,
+    "category": "Logica",
+    "question": "Uno solo fra Andrea, Bianca e Carlo ha lasciato acceso il climatizzatore. Andrea dice: «È stata Bianca». Bianca dice: «Non sono stata io». Carlo dice: «Non sono stato io». Una sola delle tre affermazioni è vera. Chi ha lasciato acceso il climatizzatore?",
+    "options": [
+      "Andrea",
+      "Carlo",
+      "Bianca",
+      "Non è possibile stabilirlo"
+    ],
+    "correct": 1,
+    "page": 37
+  },
+  {
+    "id": 297,
+    "category": "Logica",
+    "question": "Uno solo fra Ada, Bruno, Cesare e Dora ha spostato il fascicolo. Ada: «È stato Bruno». Bruno: «È stata Dora». Cesare: «Non sono stato io». Dora: «Bruno mente». Si sa che una sola persona mente. Chi ha spostato il fascicolo?",
+    "options": [
+      "Bruno",
+      "Cesare",
+      "Dora",
+      "Ada"
+    ],
+    "correct": 0,
+    "page": 37
+  },
+  {
+    "id": 298,
+    "category": "Logica",
+    "question": "Su un’isola ci sono cavalieri, che dicono sempre il vero, e furfanti, che mentono sempre. A afferma: «Almeno uno di noi due è un furfante». Che cosa sono A e B?",
+    "options": [
+      "A è un furfante e B è un cavaliere",
+      "Sono entrambi cavalieri",
+      "Sono entrambi furfanti",
+      "A è un cavaliere e B è un furfante"
+    ],
+    "correct": 3,
+    "page": 37
+  },
+  {
+    "id": 299,
+    "category": "Logica",
+    "question": "Su un’isola ci sono cavalieri, che dicono sempre il vero, e furfanti, che mentono sempre. A dice: «B e io siamo dello stesso tipo». Che cosa si può dire con certezza?",
+    "options": [
+      "A è un cavaliere",
+      "A è un furfante",
+      "B è un furfante",
+      "B è un cavaliere"
+    ],
+    "correct": 3,
+    "page": 37
+  },
+  {
+    "id": 300,
+    "category": "Logica",
+    "question": "Su un’isola ci sono cavalieri, che dicono sempre il vero, e furfanti, che mentono sempre. A dice: «B è un furfante». B dice: «C è un furfante». C dice: «A e B sono entrambi furfanti». Chi è un cavaliere?",
+    "options": [
+      "Solo A",
+      "A e C",
+      "Solo B",
+      "Solo C"
+    ],
+    "correct": 2,
+    "page": 38
+  },
+  {
+    "id": 301,
+    "category": "Logica",
+    "question": "Uno solo fra Elio, Franca e Gino ha vinto il sorteggio. Elio: «Non ho vinto io». Franca: «Ha vinto Elio». Gino: «Non ha vinto Franca». Una sola delle tre affermazioni è vera. Chi ha vinto?",
+    "options": [
+      "Elio",
+      "Gino",
+      "Franca",
+      "Non è possibile stabilirlo"
+    ],
+    "correct": 2,
+    "page": 38
+  },
+  {
+    "id": 302,
+    "category": "Logica",
+    "question": "Delle tre scatole, una contiene solo penne, una solo matite e una sia penne sia matite. Le etichette sono «Penne», «Matite» e «Penne e matite», ma nessuna corrisponde al contenuto della scatola su cui è apposta. Dalla scatola etichettata «Penne e matite» si estrae una penna. Che cosa contiene la scatola etichettata «Matite»?",
+    "options": [
+      "Penne e matite",
+      "Solo matite",
+      "Solo penne",
+      "Non è possibile stabilirlo"
+    ],
+    "correct": 0,
+    "page": 38
+  },
+  {
+    "id": 303,
+    "category": "Logica",
+    "question": "Due guardiani custodiscono due porte: una conduce all’uscita, l’altra no. Uno dei due dice sempre il vero, l’altro mente sempre, ma non si sa chi sia chi. Quale domanda, rivolta a uno solo dei due, permette di trovare l’uscita con certezza?",
+    "options": [
+      "«L’altro guardiano mente?», e poi si sceglie la porta indicata",
+      "«Quale porta mi indicherebbe l’altro guardiano come uscita?», e poi si sceglie la porta opposta",
+      "«Quale porta conduce all’uscita?», e poi si sceglie quella indicata",
+      "«Tu dici la verità?», e poi si sceglie la porta a sinistra"
+    ],
+    "correct": 1,
+    "page": 38
+  },
+  {
+    "id": 304,
+    "category": "Logica",
+    "question": "Anna, Bruno, Carla, Dario ed Elisa sono seduti in fila, dalla posizione 1 alla 5. Carla occupa la posizione 3. Bruno è subito a destra di Anna. Dario è a un’estremità. Elisa è a destra di Carla e a sinistra di Dario. Chi occupa la posizione 1?",
+    "options": [
+      "Dario",
+      "Anna",
+      "Bruno",
+      "Elisa"
+    ],
+    "correct": 1,
+    "page": 38
+  },
+  {
+    "id": 305,
+    "category": "Logica",
+    "question": "Cinque fascicoli, P, Q, R, S e T, sono archiviati su un ripiano nelle posizioni da 1 a 5, da sinistra. Q è a sinistra di P. R è in posizione 5. S e T sono adiacenti. T è a sinistra di Q. S non è in posizione 1. Quale fascicolo occupa la posizione 3?",
+    "options": [
+      "S",
+      "T",
+      "P",
+      "Q"
+    ],
+    "correct": 3,
+    "page": 38
+  },
+  {
+    "id": 306,
+    "category": "Logica",
+    "question": "Quattro cartelle, gialla, rossa, verde e blu, sono impilate dalla 1 (in alto) alla 4 (in basso). La rossa non è né in cima né in fondo. La verde è subito sotto la blu. La gialla è più in basso della rossa. In quale posizione si trova la gialla?",
+    "options": [
+      "Posizione 1",
+      "Posizione 2",
+      "Posizione 3",
+      "Posizione 4"
+    ],
+    "correct": 3,
+    "page": 38
+  },
+  {
+    "id": 307,
+    "category": "Logica",
+    "question": "Franco, Giada, Ivo, Lia e Marta fanno ciascuno un turno di apertura, uno per giorno, dal lunedì al venerdì. Ivo è di turno due giorni dopo Giada. Marta non è di turno né il lunedì né il venerdì, e neppure il martedì. Franco è di turno prima di Lia, che a sua volta è di turno prima di Giada. Chi è di turno il mercoledì?",
+    "options": [
+      "Lia",
+      "Franco",
+      "Ivo",
+      "Giada"
+    ],
+    "correct": 3,
+    "page": 39
+  },
+  {
+    "id": 308,
+    "category": "Logica",
+    "question": "Sei relatori, Alba, Bea, Ciro, Dino, Ezio e Fede, intervengono uno alla volta. Alba apre e Dino chiude. Fede parla per secondo. Bea parla subito dopo Ciro. Ezio parla prima di Bea. In quale posizione interviene Ezio?",
+    "options": [
+      "5ª",
+      "4ª",
+      "2ª",
+      "3ª"
+    ],
+    "correct": 3,
+    "page": 39
+  },
+  {
+    "id": 309,
+    "category": "Logica",
+    "question": "Ines è più anziana di Luca. Nora è più giovane di Luca. Otto è più anziano di Ines. Chi è il secondo più anziano dei quattro?",
+    "options": [
+      "Otto",
+      "Nora",
+      "Luca",
+      "Ines"
+    ],
+    "correct": 3,
+    "page": 39
+  },
+  {
+    "id": 310,
+    "category": "Logica",
+    "question": "Cinque pratiche, A, B, C, D ed E, hanno importi tutti diversi. A supera B; D supera C; B supera D; E supera A. Quale pratica ha l’importo intermedio (terzo per grandezza)?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "correct": 2,
+    "page": 39
+  },
+  {
+    "id": 311,
+    "category": "Logica",
+    "question": "In quattro sale numerate da 1 a 4 si svolgono un concerto, un convegno, una mostra e un laboratorio, uno per sala. Il concerto non è nella sala 1. La mostra è nella sala con il numero immediatamente successivo a quella del laboratorio. Il convegno non è nella sala 4. Il concerto è in una sala con numero inferiore a quella del laboratorio. Che cosa si svolge nella sala 4?",
+    "options": [
+      "Il convegno",
+      "La mostra",
+      "Il concerto",
+      "Il laboratorio"
+    ],
+    "correct": 1,
+    "page": 39
+  },
+  {
+    "id": 312,
+    "category": "Logica",
+    "question": "Quattro squadre ottengono punteggi tutti diversi. Rossi supera Bianchi ma non Verdi. Neri ottiene meno di Bianchi. Chi si classifica secondo?",
+    "options": [
+      "Bianchi",
+      "Rossi",
+      "Neri",
+      "Verdi"
+    ],
+    "correct": 1,
+    "page": 39
+  },
+  {
+    "id": 313,
+    "category": "Logica",
+    "question": "Aldo, Bice, Cleo e Duilio siedono attorno a un tavolo quadrato, uno per lato. Bice non siede accanto ad Aldo. Cleo siede immediatamente alla sinistra di Aldo. Chi siede immediatamente alla destra di Aldo?",
+    "options": [
+      "Bice",
+      "Duilio",
+      "Cleo",
+      "Non è possibile stabilirlo"
+    ],
+    "correct": 1,
+    "page": 39
+  },
+  {
+    "id": 314,
+    "category": "Logica",
+    "question": "Cinque corridori arrivano al traguardo senza ex aequo. Marco arriva prima di Nadia ma dopo Olga. Piero arriva subito dopo Nadia. Quinto non arriva né primo né ultimo ed è subito prima di Marco. Chi arriva terzo?",
+    "options": [
+      "Olga",
+      "Quinto",
+      "Nadia",
+      "Marco"
+    ],
+    "correct": 3,
+    "page": 40
+  },
+  {
+    "id": 315,
+    "category": "Logica",
+    "question": "Elena, Fabio, Gaia e Igor abitano ai piani 1, 2, 3 e 4 di un palazzo, uno per piano. Fabio abita più in basso di Gaia. Elena abita al piano immediatamente sopra Gaia. Igor abita all’ultimo piano. A quale piano abita Gaia?",
+    "options": [
+      "Al piano 1",
+      "Al piano 2",
+      "Al piano 3",
+      "Al piano 4"
+    ],
+    "correct": 1,
+    "page": 40
+  },
+  {
+    "id": 316,
+    "category": "Logica",
+    "question": "Utilizzando l’alfabeto italiano di 21 lettere, quale lettera completa la serie A, C, E, G, I, …?",
+    "options": [
+      "L",
+      "M",
+      "N",
+      "O"
+    ],
+    "correct": 1,
+    "page": 40
+  },
+  {
+    "id": 317,
+    "category": "Logica",
+    "question": "Utilizzando l’alfabeto italiano di 21 lettere, quale lettera completa la serie B, C, E, H, N, …?",
+    "options": [
+      "R",
+      "S",
+      "U",
+      "T"
+    ],
+    "correct": 1,
+    "page": 40
+  },
+  {
+    "id": 318,
+    "category": "Logica",
+    "question": "Utilizzando l’alfabeto italiano di 21 lettere, quale lettera completa la serie Z, U, S, Q, O, …?",
+    "options": [
+      "M",
+      "N",
+      "O",
+      "L"
+    ],
+    "correct": 0,
+    "page": 40
+  },
+  {
+    "id": 319,
+    "category": "Logica",
+    "question": "Utilizzando l’alfabeto italiano di 21 lettere, quale lettera completa la serie C, F, E, H, G, …?",
+    "options": [
+      "L",
+      "N",
+      "M",
+      "I"
+    ],
+    "correct": 0,
+    "page": 40
+  },
+  {
+    "id": 320,
+    "category": "Logica",
+    "question": "Utilizzando l’alfabeto italiano di 21 lettere, quale lettera completa la serie D, E, F, H, L, O, …?",
+    "options": [
+      "S",
+      "R",
+      "Q",
+      "U"
+    ],
+    "correct": 1,
+    "page": 40
+  },
+  {
+    "id": 321,
+    "category": "Logica",
+    "question": "Utilizzando l’alfabeto italiano di 21 lettere, quale lettera completa la serie A, E, H, L, …?",
+    "options": [
+      "M",
+      "N",
+      "L",
+      "P"
+    ],
+    "correct": 0,
+    "page": 40
+  },
+  {
+    "id": 322,
+    "category": "Logica",
+    "question": "Utilizzando l’alfabeto italiano di 21 lettere, quale coppia di lettere completa la serie AZ, BV, CU, DT, …?",
+    "options": [
+      "FS",
+      "ES",
+      "ET",
+      "ER"
+    ],
+    "correct": 1,
+    "page": 41
+  },
+  {
+    "id": 323,
+    "category": "Logica",
+    "question": "Utilizzando l’alfabeto italiano di 21 lettere, quale gruppo completa la serie ABC, BDF, CFI, DHN, …?",
+    "options": [
+      "ELP",
+      "EIO",
+      "EMQ",
+      "ELQ"
+    ],
+    "correct": 3,
+    "page": 41
+  },
+  {
+    "id": 324,
+    "category": "Logica",
+    "question": "In un codice segreto, la parola CASA si scrive DBTB. Applicando la stessa regola, come si scrive PORTA?",
+    "options": [
+      "BUSPQ",
+      "ONQSZ",
+      "RQTVC",
+      "QPSUB"
+    ],
+    "correct": 3,
+    "page": 41
+  },
+  {
+    "id": 325,
+    "category": "Logica",
+    "question": "Un codice usa l’alfabeto italiano di 21 lettere in ordine ciclico, con la A subito dopo la Z. In questo codice ROMA si scrive TQOC. Applicando la stessa regola, come si scrive LAZIO?",
+    "options": [
+      "MBALP",
+      "NCBMQ",
+      "HVUGM",
+      "ODCNR"
+    ],
+    "correct": 1,
+    "page": 41
+  },
+  {
+    "id": 326,
+    "category": "Logica",
+    "question": "Un codice usa l’alfabeto italiano di 21 lettere. In questo codice BENE si scrive VSLS. Applicando la stessa regola, come si scrive MALE?",
+    "options": [
+      "NBMF",
+      "SNZM",
+      "MZNS",
+      "LVMR"
+    ],
+    "correct": 2,
+    "page": 41
+  },
+  {
+    "id": 327,
+    "category": "Logica",
+    "question": "In un codice, CARTA si scrive BUSBD: le lettere sono scritte in ordine inverso e ciascuna è sostituita dalla successiva nell’alfabeto italiano. Come si scrive PENNA?",
+    "options": [
+      "BOOFQ",
+      "QFOOB",
+      "ANNEP",
+      "ZMMDO"
+    ],
+    "correct": 0,
+    "page": 41
+  },
+  {
+    "id": 328,
+    "category": "Logica",
+    "question": "Un codice usa l’alfabeto italiano di 21 lettere in ordine ciclico, con la Z subito prima della A. In questo codice NOTA si scrive ONUZ. Applicando la stessa regola, come si scrive VELA?",
+    "options": [
+      "ZDMZ",
+      "ZMDZ",
+      "UFIB",
+      "ZFMB"
+    ],
+    "correct": 0,
+    "page": 41
+  },
+  {
+    "id": 329,
+    "category": "Logica",
+    "question": "In un codice ogni lettera è sostituita dalla sua posizione nell’alfabeto italiano di 21 lettere: ad esempio, CANE diventa 3-1-12-5. Come si scrive SALA?",
+    "options": [
+      "19-1-12-1",
+      "17-1-10-1",
+      "17-1-11-1",
+      "18-1-10-1"
+    ],
+    "correct": 1,
+    "page": 41
+  },
+  {
+    "id": 330,
+    "category": "Logica",
+    "question": "Se 3 # 4 = 25 e 5 # 12 = 169, quanto vale 6 # 8?",
+    "options": [
+      "14",
+      "196",
+      "100",
+      "48"
+    ],
+    "correct": 2,
+    "page": 42
+  },
+  {
+    "id": 331,
+    "category": "Logica",
+    "question": "Se 2 ★ 3 = 13, 4 ★ 1 = 17 e 3 ★ 3 = 18, quanto vale 5 ★ 2?",
+    "options": [
+      "29",
+      "25",
+      "21",
+      "27"
+    ],
+    "correct": 0,
+    "page": 42
+  },
+  {
+    "id": 332,
+    "category": "Logica",
+    "question": "Effimero sta a duraturo come prolisso sta a:",
+    "options": [
+      "chiaro",
+      "verboso",
+      "conciso",
+      "lento"
+    ],
+    "correct": 2,
+    "page": 42
+  },
+  {
+    "id": 333,
+    "category": "Logica",
+    "question": "Medico sta a diagnosi come giudice sta a:",
+    "options": [
+      "sentenza",
+      "codice",
+      "tribunale",
+      "avvocato"
+    ],
+    "correct": 0,
+    "page": 42
+  },
+  {
+    "id": 334,
+    "category": "Logica",
+    "question": "Termometro sta a temperatura come igrometro sta a:",
+    "options": [
+      "vento",
+      "umidità",
+      "pressione",
+      "altitudine"
+    ],
+    "correct": 1,
+    "page": 42
+  },
+  {
+    "id": 335,
+    "category": "Logica",
+    "question": "Anemometro sta a vento come sismografo sta a:",
+    "options": [
+      "maree",
+      "pressione",
+      "terremoti",
+      "fulmini"
+    ],
+    "correct": 2,
+    "page": 42
+  },
+  {
+    "id": 336,
+    "category": "Logica",
+    "question": "Penuria sta ad abbondanza come parsimonia sta a:",
+    "options": [
+      "prodigalità",
+      "avarizia",
+      "risparmio",
+      "povertà"
+    ],
+    "correct": 0,
+    "page": 42
+  },
+  {
+    "id": 337,
+    "category": "Logica",
+    "question": "Lupo sta a branco come ape sta a:",
+    "options": [
+      "stormo",
+      "mandria",
+      "alveare",
+      "sciame"
+    ],
+    "correct": 3,
+    "page": 42
+  },
+  {
+    "id": 338,
+    "category": "Logica",
+    "question": "Feudo sta a vassallo come diocesi sta a:",
+    "options": [
+      "abate",
+      "vescovo",
+      "papa",
+      "parroco"
+    ],
+    "correct": 1,
+    "page": 42
+  },
+  {
+    "id": 339,
+    "category": "Logica",
+    "question": "Violino sta ad archi come tromba sta a:",
+    "options": [
+      "percussioni",
+      "legni",
+      "tastiere",
+      "ottoni"
+    ],
+    "correct": 3,
+    "page": 43
+  },
+  {
+    "id": 340,
+    "category": "Logica",
+    "question": "Miope sta a vicino come presbite sta a:",
+    "options": [
+      "vicino",
+      "lontano",
+      "colori",
+      "buio"
+    ],
+    "correct": 1,
+    "page": 43
+  },
+  {
+    "id": 341,
+    "category": "Logica",
+    "question": "Settentrione sta a meridione come levante sta a:",
+    "options": [
+      "ponente",
+      "oriente",
+      "tramontana",
+      "mezzogiorno"
+    ],
+    "correct": 0,
+    "page": 43
+  },
+  {
+    "id": 342,
+    "category": "Logica",
+    "question": "Ostracismo sta a esclusione come filantropia sta a:",
+    "options": [
+      "beneficenza",
+      "misantropia",
+      "filosofia",
+      "avarizia"
+    ],
+    "correct": 0,
+    "page": 43
+  },
+  {
+    "id": 343,
+    "category": "Logica",
+    "question": "Loquace sta a taciturno come magnanimo sta a:",
+    "options": [
+      "meschino",
+      "timido",
+      "superbo",
+      "generoso"
+    ],
+    "correct": 0,
+    "page": 43
+  },
+  {
+    "id": 344,
+    "category": "Logica",
+    "question": "Cronometro sta a tempo come goniometro sta a:",
+    "options": [
+      "pesi",
+      "distanze",
+      "temperature",
+      "angoli"
+    ],
+    "correct": 3,
+    "page": 43
+  },
+  {
+    "id": 345,
+    "category": "Logica",
+    "question": "Cartografo sta a mappe come lessicografo sta a:",
+    "options": [
+      "lettere",
+      "dizionari",
+      "bilanci",
+      "spartiti"
+    ],
+    "correct": 1,
+    "page": 43
+  },
+  {
+    "id": 346,
+    "category": "Logica",
+    "question": "Antecedente sta a conseguente come premessa sta a:",
+    "options": [
+      "ipotesi",
+      "introduzione",
+      "conclusione",
+      "presupposto"
+    ],
+    "correct": 2,
+    "page": 43
+  },
+  {
+    "id": 347,
+    "category": "Logica",
+    "question": "Decagono sta a 10 come dodecagono sta a:",
+    "options": [
+      "11",
+      "12",
+      "14",
+      "20"
+    ],
+    "correct": 1,
+    "page": 43
+  },
+  {
+    "id": 348,
+    "category": "Logica",
+    "question": "Acqua sta a idraulico come corrente sta a:",
+    "options": [
+      "carpentiere",
+      "fabbro",
+      "meccanico",
+      "elettricista"
+    ],
+    "correct": 3,
+    "page": 44
+  },
+  {
+    "id": 349,
+    "category": "Logica",
+    "question": "Quale dei seguenti corpi celesti non appartiene al gruppo?",
+    "options": [
+      "Marte",
+      "Saturno",
+      "Ganimede",
+      "Venere"
+    ],
+    "correct": 2,
+    "page": 44
+  },
+  {
+    "id": 350,
+    "category": "Logica",
+    "question": "Quale termine non appartiene al gruppo?",
+    "options": [
+      "romanzo",
+      "ode",
+      "sonetto",
+      "canzone"
+    ],
+    "correct": 0,
+    "page": 44
+  },
+  {
+    "id": 351,
+    "category": "Logica",
+    "question": "Quale termine non appartiene al gruppo?",
+    "options": [
+      "femore",
+      "carotide",
+      "aorta",
+      "vena cava"
+    ],
+    "correct": 0,
+    "page": 44
+  },
+  {
+    "id": 352,
+    "category": "Logica",
+    "question": "Quale dei seguenti materiali non appartiene al gruppo?",
+    "options": [
+      "ottone",
+      "ferro",
+      "zinco",
+      "rame"
+    ],
+    "correct": 0,
+    "page": 44
+  },
+  {
+    "id": 353,
+    "category": "Logica",
+    "question": "Quale delle seguenti figure è piana?",
+    "options": [
+      "sfera",
+      "piramide",
+      "esagono",
+      "cubo"
+    ],
+    "correct": 2,
+    "page": 44
+  },
+  {
+    "id": 354,
+    "category": "Logica",
+    "question": "Quale oggetto non appartiene al gruppo?",
+    "options": [
+      "siringa",
+      "stetoscopio",
+      "bisturi",
+      "cazzuola"
+    ],
+    "correct": 3,
+    "page": 44
+  },
+  {
+    "id": 355,
+    "category": "Logica",
+    "question": "Quale fiume non appartiene al gruppo?",
+    "options": [
+      "Adige",
+      "Piave",
+      "Brenta",
+      "Tevere"
+    ],
+    "correct": 3,
+    "page": 44
+  },
+  {
+    "id": 356,
+    "category": "Logica",
+    "question": "Quale autore non appartiene al gruppo?",
+    "options": [
+      "Manzoni",
+      "Boccaccio",
+      "Dante",
+      "Petrarca"
+    ],
+    "correct": 0,
+    "page": 44
+  },
+  {
+    "id": 357,
+    "category": "Logica",
+    "question": "Quale delle seguenti figure ha un numero di lati diverso dalle altre?",
+    "options": [
+      "triangolo",
+      "quadrato",
+      "rombo",
+      "trapezio"
+    ],
+    "correct": 0,
+    "page": 45
+  },
+  {
+    "id": 358,
+    "category": "Logica",
+    "question": "Quale parola non appartiene al gruppo?",
+    "options": [
+      "prontamente",
+      "lentezza",
+      "rapidamente",
+      "velocemente"
+    ],
+    "correct": 1,
+    "page": 45
+  },
+  {
+    "id": 359,
+    "category": "Logica",
+    "question": "Quale città non appartiene al gruppo?",
+    "options": [
+      "Bari",
+      "Napoli",
+      "Pescara",
+      "Genova"
+    ],
+    "correct": 2,
+    "page": 45
+  },
+  {
+    "id": 360,
+    "category": "Logica",
+    "question": "Il figlio dell’unico fratello di mio padre è, per me:",
+    "options": [
+      "uno zio",
+      "un nipote",
+      "un cugino",
+      "un fratello"
+    ],
+    "correct": 2,
+    "page": 45
+  },
+  {
+    "id": 361,
+    "category": "Logica",
+    "question": "Luca è figlio di Marco. Marco è l’unico figlio di Anna. Che cosa è Anna per Luca?",
+    "options": [
+      "La madre",
+      "La nonna",
+      "La zia",
+      "La bisnonna"
+    ],
+    "correct": 1,
+    "page": 45
+  },
+  {
+    "id": 362,
+    "category": "Logica",
+    "question": "Mario, che non ha fratelli né sorelle, guarda una foto e dice: «Il padre di quest’uomo è il figlio di mio padre». Chi è l’uomo nella foto?",
+    "options": [
+      "Mario stesso",
+      "Il padre di Mario",
+      "Il figlio di Mario",
+      "Il nonno di Mario"
+    ],
+    "correct": 2,
+    "page": 45
+  },
+  {
+    "id": 363,
+    "category": "Logica",
+    "question": "Giulia è sorella di Sara. Sara è madre di Tommaso. Tommaso è sposato con Elena. Chi è Giulia per Elena?",
+    "options": [
+      "La cognata",
+      "La nonna del marito",
+      "La suocera",
+      "La zia del marito"
+    ],
+    "correct": 3,
+    "page": 45
+  },
+  {
+    "id": 364,
+    "category": "Logica",
+    "question": "A e B sono figli di C. D è il padre di C. Che cos’è A per D?",
+    "options": [
+      "Un nipote",
+      "Un pronipote",
+      "Un genero",
+      "Un figlio"
+    ],
+    "correct": 1,
+    "page": 45
+  },
+  {
+    "id": 365,
+    "category": "Logica",
+    "question": "La madre della moglie di mio fratello è:",
+    "options": [
+      "mia cognata",
+      "mia zia",
+      "la suocera di mio fratello",
+      "mia suocera"
+    ],
+    "correct": 2,
+    "page": 45
+  },
+  {
+    "id": 366,
+    "category": "Logica",
+    "question": "Il nonno paterno di Carla ha soltanto due figli maschi e nessuna figlia: Ugo e Pietro. Pietro non ha figli. Chi è il padre di Carla?",
+    "options": [
+      "Pietro",
+      "Il nonno stesso",
+      "Ugo",
+      "Non è possibile stabilirlo"
+    ],
+    "correct": 2,
+    "page": 46
+  },
+  {
+    "id": 367,
+    "category": "Logica",
+    "question": "Le comunicazioni ricevute dopo le 14:00 sono registrate il giorno lavorativo successivo. L’ufficio è chiuso di sabato e domenica. Una PEC arriva venerdì alle 15:20 e il lunedì successivo è lavorativo. Quando viene registrata?",
+    "options": [
+      "Sabato",
+      "Lunedì",
+      "Martedì",
+      "Venerdì"
+    ],
+    "correct": 1,
+    "page": 46
+  },
+  {
+    "id": 368,
+    "category": "Logica",
+    "question": "Le istanze si trattano a partire da quella con la scadenza più vicina; a parità di scadenza, prima quella arrivata prima. X: scadenza 12 marzo, arrivo 2 marzo. Y: scadenza 10 marzo, arrivo 5 marzo. Z: scadenza 12 marzo, arrivo 1° marzo. In quale ordine si trattano?",
+    "options": [
+      "Y, X, Z",
+      "Z, Y, X",
+      "Y, Z, X",
+      "Z, X, Y"
+    ],
+    "correct": 2,
+    "page": 46
+  },
+  {
+    "id": 369,
+    "category": "Logica",
+    "question": "In un sistema ipotetico, un documento è classificato come riservato se e solo se soddisfa due condizioni. La prima è che non sia già stato pubblicato. La seconda è che contenga dati personali, riguardi un contenzioso in corso o presenti entrambe le caratteristiche. Un documento contiene dati personali ed è già stato pubblicato. Come va classificato?",
+    "options": [
+      "Riservato solo se riguarda anche un contenzioso",
+      "Riservato",
+      "Non riservato",
+      "Non è possibile stabilirlo"
+    ],
+    "correct": 2,
+    "page": 46
+  },
+  {
+    "id": 370,
+    "category": "Logica",
+    "question": "Il rimborso spetta a chi ha almeno 3 anni di anzianità e non ha già ottenuto rimborsi nell’anno, oppure a chi è in trasferta all’estero. A chi spetta certamente il rimborso?",
+    "options": [
+      "Dario: 4 anni di anzianità, già rimborsato nell’anno, nessuna trasferta",
+      "Carla: 2 anni di anzianità, nessun rimborso nell’anno, in trasferta in Italia",
+      "Bruno: 5 anni di anzianità, già rimborsato nell’anno, in trasferta in Italia",
+      "Anna: 2 anni di anzianità, in trasferta all’estero"
+    ],
+    "correct": 3,
+    "page": 46
+  },
+  {
+    "id": 371,
+    "category": "Logica",
+    "question": "Il codice di un fascicolo è formato da: anno (2 cifre), sigla dell’ufficio (3 lettere), numero progressivo (4 cifre). Quale codice è valido?",
+    "options": [
+      "26HR0412",
+      "26HRS412",
+      "26HRS0412",
+      "2026HRS412"
+    ],
+    "correct": 2,
+    "page": 46
+  },
+  {
+    "id": 372,
+    "category": "Logica",
+    "question": "L’accesso del pubblico è consentito dalle 8:30 alle 13:00 e dalle 14:30 alle 17:00; il venerdì solo la mattina. Quale appuntamento può essere fissato?",
+    "options": [
+      "Lunedì alle 17:15",
+      "Mercoledì alle 13:30",
+      "Giovedì alle 16:30",
+      "Venerdì alle 15:00"
+    ],
+    "correct": 2,
+    "page": 46
+  },
+  {
+    "id": 373,
+    "category": "Logica",
+    "question": "Ogni fascicolo contiene al massimo 200 fogli; quando il limite è superato si aprono sottofascicoli, anch’essi da al massimo 200 fogli. Una pratica di 730 fogli quanti sottofascicoli richiede, oltre al fascicolo principale?",
+    "options": [
+      "4",
+      "5",
+      "2",
+      "3"
+    ],
+    "correct": 3,
+    "page": 47
+  },
+  {
+    "id": 374,
+    "category": "Logica",
+    "question": "Se una PEC non è firmata digitalmente si richiede un’integrazione; se è firmata ma l’allegato supera 30 MB si chiede un nuovo invio; negli altri casi si protocolla. Arriva una PEC firmata con un allegato di 12 MB. Che cosa si fa?",
+    "options": [
+      "Si protocolla",
+      "Si archivia senza protocollarla",
+      "Si richiede un’integrazione",
+      "Si chiede un nuovo invio"
+    ],
+    "correct": 0,
+    "page": 47
+  },
+  {
+    "id": 375,
+    "category": "Logica",
+    "question": "In una prova di 50 quesiti si assegna 1 punto per ogni risposta corretta e si tolgono 0,5 punti per ogni errata; la prova è superata con almeno 30 punti ed è nulla se si lascia anche un solo quesito in bianco. Quale candidato supera la prova?",
+    "options": [
+      "36 corrette e 14 errate",
+      "40 corrette e 10 errate",
+      "33 corrette e 17 errate",
+      "35 corrette, 12 errate e 3 in bianco"
+    ],
+    "correct": 1,
+    "page": 47
+  },
+  {
+    "id": 376,
+    "category": "Logica",
+    "question": "Il termine per rispondere è di 30 giorni e si conta a partire dal giorno successivo alla ricezione; se cade di sabato o di domenica è prorogato al lunedì successivo. Una richiesta è ricevuta venerdì 5 marzo 2027. Quando scade il termine?",
+    "options": [
+      "Martedì 6 aprile",
+      "Lunedì 5 aprile",
+      "Venerdì 2 aprile",
+      "Domenica 4 aprile"
+    ],
+    "correct": 1,
+    "page": 47
+  },
+  {
+    "id": 377,
+    "category": "Logica",
+    "question": "Se dopodomani sarà giovedì, che giorno era tre giorni fa?",
+    "options": [
+      "Venerdì",
+      "Domenica",
+      "Sabato",
+      "Lunedì"
+    ],
+    "correct": 2,
+    "page": 47
+  },
+  {
+    "id": 378,
+    "category": "Logica",
+    "question": "L’altro ieri era il giorno che precede il sabato. Che giorno sarà domani?",
+    "options": [
+      "Martedì",
+      "Domenica",
+      "Lunedì",
+      "Sabato"
+    ],
+    "correct": 2,
+    "page": 47
+  },
+  {
+    "id": 379,
+    "category": "Logica",
+    "question": "Il 10 di un mese cade di mercoledì. Che giorno della settimana è il 31 dello stesso mese?",
+    "options": [
+      "Giovedì",
+      "Venerdì",
+      "Martedì",
+      "Mercoledì"
+    ],
+    "correct": 3,
+    "page": 47
+  },
+  {
+    "id": 380,
+    "category": "Logica",
+    "question": "Quale dei seguenti anni è bisestile?",
+    "options": [
+      "1900",
+      "2100",
+      "2030",
+      "2028"
+    ],
+    "correct": 3,
+    "page": 47
+  },
+  {
+    "id": 381,
+    "category": "Logica",
+    "question": "Un prezzo aumenta del 20% e, in seguito, il nuovo prezzo diminuisce del 20%. Di quanto varia complessivamente rispetto al prezzo iniziale?",
+    "options": [
+      "Diminuisce del 4%",
+      "Diminuisce del 2%",
+      "Aumenta del 4%",
+      "Resta invariato"
+    ],
+    "correct": 0,
+    "page": 48
+  },
+  {
+    "id": 382,
+    "category": "Logica",
+    "question": "Il numero di visitatori cresce del 30% in un anno e cala del 10% l’anno successivo. Qual è la variazione complessiva nei due anni?",
+    "options": [
+      "+13%",
+      "+17%",
+      "+20%",
+      "+23%"
+    ],
+    "correct": 1,
+    "page": 48
+  },
+  {
+    "id": 383,
+    "category": "Logica",
+    "question": "Su un listino si applicano in successione uno sconto del 20% e uno ulteriore del 15%. A quale sconto unico equivalgono?",
+    "options": [
+      "33%",
+      "32%",
+      "35%",
+      "30%"
+    ],
+    "correct": 1,
+    "page": 48
+  },
+  {
+    "id": 384,
+    "category": "Logica",
+    "question": "Un fornitore concede uno sconto del 10% e, sul prezzo così ottenuto, un altro del 30%. A quale sconto unico equivale la combinazione?",
+    "options": [
+      "40%",
+      "33%",
+      "36%",
+      "37%"
+    ],
+    "correct": 3,
+    "page": 48
+  },
+  {
+    "id": 385,
+    "category": "Logica",
+    "question": "Una fattura riporta un totale di 366 euro, IVA al 22% inclusa. Qual è l’imponibile?",
+    "options": [
+      "290,00 €",
+      "300,00 €",
+      "344,00 €",
+      "285,48 €"
+    ],
+    "correct": 1,
+    "page": 48
+  },
+  {
+    "id": 386,
+    "category": "Logica",
+    "question": "Un servizio costa 154 euro, comprensivi di IVA al 10%. Qual è il prezzo al netto dell’IVA?",
+    "options": [
+      "140,00 €",
+      "138,60 €",
+      "144,00 €",
+      "139,10 €"
+    ],
+    "correct": 0,
+    "page": 48
+  },
+  {
+    "id": 387,
+    "category": "Logica",
+    "question": "Dopo uno sconto del 25% un articolo costa 63 euro. Qual era il prezzo prima dello sconto?",
+    "options": [
+      "88,00 €",
+      "81,00 €",
+      "78,75 €",
+      "84,00 €"
+    ],
+    "correct": 3,
+    "page": 48
+  },
+  {
+    "id": 388,
+    "category": "Logica",
+    "question": "Dopo un aumento del 15% un valore diventa 230. Qual era il valore iniziale?",
+    "options": [
+      "196",
+      "195,50",
+      "200",
+      "215"
+    ],
+    "correct": 2,
+    "page": 48
+  },
+  {
+    "id": 389,
+    "category": "Logica",
+    "question": "Una retribuzione mensile passa da 1.600 a 1.720 euro. Di quale percentuale è aumentata?",
+    "options": [
+      "7%",
+      "6,98%",
+      "7,5%",
+      "12%"
+    ],
+    "correct": 2,
+    "page": 49
+  },
+  {
+    "id": 390,
+    "category": "Logica",
+    "question": "La quota di pratiche digitali passa dal 40% al 50% del totale. Come si descrive correttamente la variazione?",
+    "options": [
+      "Aumento di 25 punti percentuali, pari a un incremento relativo del 10%",
+      "Aumento di 10 punti percentuali, pari a un incremento relativo del 10%",
+      "Aumento di 10 punti percentuali, pari a un incremento relativo del 20%",
+      "Aumento di 10 punti percentuali, pari a un incremento relativo del 25%"
+    ],
+    "correct": 3,
+    "page": 49
+  },
+  {
+    "id": 391,
+    "category": "Logica",
+    "question": "Su 200 candidati, il 60% supera la preselezione e, di questi, il 30% supera la prova scritta. Quanti candidati superano entrambe le prove?",
+    "options": [
+      "54",
+      "120",
+      "36",
+      "60"
+    ],
+    "correct": 2,
+    "page": 49
+  },
+  {
+    "id": 392,
+    "category": "Logica",
+    "question": "In un ufficio gli uomini sono il 45% del personale e le donne sono 66. Quante persone lavorano nell’ufficio?",
+    "options": [
+      "100",
+      "110",
+      "147",
+      "120"
+    ],
+    "correct": 3,
+    "page": 49
+  },
+  {
+    "id": 393,
+    "category": "Logica",
+    "question": "Dei 240 iscritti a un corso, i 3/5 sono donne e un quarto delle donne ha meno di 30 anni. Quante donne con meno di 30 anni sono iscritte?",
+    "options": [
+      "60",
+      "144",
+      "48",
+      "36"
+    ],
+    "correct": 3,
+    "page": 49
+  },
+  {
+    "id": 394,
+    "category": "Logica",
+    "question": "Un contributo di 4.500 euro è ripartito fra tre progetti in proporzione a 3, 5 e 7. Quanto riceve il progetto con la quota maggiore?",
+    "options": [
+      "1.800 €",
+      "1.500 €",
+      "2.250 €",
+      "2.100 €"
+    ],
+    "correct": 3,
+    "page": 49
+  },
+  {
+    "id": 395,
+    "category": "Logica",
+    "question": "Un premio di 1.800 euro va diviso fra tre uffici in parti inversamente proporzionali al numero di errori commessi: 2, 3 e 6. Quanto riceve l’ufficio con 3 errori?",
+    "options": [
+      "900 €",
+      "300 €",
+      "600 €",
+      "490,91 €"
+    ],
+    "correct": 2,
+    "page": 49
+  },
+  {
+    "id": 396,
+    "category": "Logica",
+    "question": "In un gruppo il rapporto fra maschi e femmine è 4:5 e le persone sono 36. Se si aggiungono 4 maschi, quale diventa il rapporto fra maschi e femmine?",
+    "options": [
+      "5:6",
+      "4:5",
+      "5:4",
+      "1:1"
+    ],
+    "correct": 3,
+    "page": 49
+  },
+  {
+    "id": 397,
+    "category": "Logica",
+    "question": "Il rapporto fra le età di due fratelli è 5:3 e la differenza fra le loro età è di 14 anni. Quanti anni ha il maggiore?",
+    "options": [
+      "30",
+      "35",
+      "25",
+      "40"
+    ],
+    "correct": 1,
+    "page": 50
+  },
+  {
+    "id": 398,
+    "category": "Logica",
+    "question": "Un gruppo di 12 persone ha un punteggio medio di 7 e un secondo gruppo di 8 persone ha un punteggio medio di 9. Qual è il punteggio medio delle 20 persone?",
+    "options": [
+      "7,5",
+      "7,8",
+      "8",
+      "8,2"
+    ],
+    "correct": 1,
+    "page": 50
+  },
+  {
+    "id": 399,
+    "category": "Logica",
+    "question": "La media dei punteggi di cinque prove è 76. Dopo la sesta prova la media sale a 78. Quale punteggio è stato ottenuto nella sesta prova?",
+    "options": [
+      "88",
+      "78",
+      "80",
+      "86"
+    ],
+    "correct": 0,
+    "page": 50
+  },
+  {
+    "id": 400,
+    "category": "Logica",
+    "question": "Quattro valori hanno media 15. Se si elimina il valore 9, qual è la media dei tre valori rimanenti?",
+    "options": [
+      "15,5",
+      "16",
+      "18",
+      "17"
+    ],
+    "correct": 3,
+    "page": 50
+  },
+  {
+    "id": 401,
+    "category": "Logica",
+    "question": "Otto valori hanno media 12. Se si aggiunge il valore 30, qual è la nuova media?",
+    "options": [
+      "21",
+      "13",
+      "14",
+      "15"
+    ],
+    "correct": 2,
+    "page": 50
+  },
+  {
+    "id": 402,
+    "category": "Logica",
+    "question": "Qual è la mediana dei valori 7, 3, 9, 4, 12 e 8?",
+    "options": [
+      "7,5",
+      "8",
+      "7",
+      "7,17"
+    ],
+    "correct": 0,
+    "page": 50
+  },
+  {
+    "id": 403,
+    "category": "Logica",
+    "question": "Nella serie 4, 7, 7, 9, 10, 11 qual è la differenza fra la media aritmetica e la moda?",
+    "options": [
+      "1,5",
+      "2",
+      "1",
+      "0"
+    ],
+    "correct": 2,
+    "page": 50
+  },
+  {
+    "id": 404,
+    "category": "Logica",
+    "question": "Un operatore completa un inventario in 6 ore, un secondo operatore in 3 ore. Lavorando insieme, allo stesso ritmo, quanto tempo impiegano?",
+    "options": [
+      "2 ore e 30 minuti",
+      "2 ore",
+      "4 ore e 30 minuti",
+      "3 ore"
+    ],
+    "correct": 1,
+    "page": 50
+  },
+  {
+    "id": 405,
+    "category": "Logica",
+    "question": "Un rubinetto riempie una vasca vuota in 6 ore; lo scarico, da solo, la svuota in 9 ore. Se si aprono entrambi con la vasca vuota, in quanto tempo si riempie?",
+    "options": [
+      "3 ore",
+      "18 ore",
+      "15 ore",
+      "12 ore"
+    ],
+    "correct": 1,
+    "page": 51
+  },
+  {
+    "id": 406,
+    "category": "Logica",
+    "question": "Un’auto percorre l’andata a 60 km/h e il ritorno, sulla stessa strada, a 40 km/h. Qual è la velocità media sull’intero percorso?",
+    "options": [
+      "48 km/h",
+      "45 km/h",
+      "50 km/h",
+      "52 km/h"
+    ],
+    "correct": 0,
+    "page": 51
+  },
+  {
+    "id": 407,
+    "category": "Logica",
+    "question": "Due treni distano 300 km e partono nello stesso istante l’uno verso l’altro, a 70 km/h e 80 km/h. Dopo quanto tempo si incontrano?",
+    "options": [
+      "1 ora e 50 minuti",
+      "3 ore e 45 minuti",
+      "2 ore",
+      "2 ore e 30 minuti"
+    ],
+    "correct": 2,
+    "page": 51
+  },
+  {
+    "id": 408,
+    "category": "Logica",
+    "question": "Un mezzo parte alle 9:00 a 60 km/h. Un secondo mezzo parte dallo stesso punto alle 10:00, sulla stessa strada, a 90 km/h. A che ora il secondo raggiunge il primo?",
+    "options": [
+      "13:00",
+      "11:00",
+      "11:30",
+      "12:00"
+    ],
+    "correct": 3,
+    "page": 51
+  },
+  {
+    "id": 409,
+    "category": "Logica",
+    "question": "Un pullman percorre 150 km in 2 ore, si ferma 30 minuti e poi percorre altri 100 km in 1 ora e 30 minuti. Qual è la velocità media complessiva, sosta inclusa?",
+    "options": [
+      "71,43 km/h",
+      "60 km/h",
+      "70 km/h",
+      "62,5 km/h"
+    ],
+    "correct": 3,
+    "page": 51
+  },
+  {
+    "id": 410,
+    "category": "Logica",
+    "question": "A quanti minuti corrispondono 0,35 ore?",
+    "options": [
+      "21 minuti",
+      "3,5 minuti",
+      "35 minuti",
+      "20 minuti"
+    ],
+    "correct": 0,
+    "page": 51
+  },
+  {
+    "id": 411,
+    "category": "Logica",
+    "question": "Qual è l’angolo minore formato dalle lancette di un orologio alle 3:30?",
+    "options": [
+      "60°",
+      "90°",
+      "75°",
+      "82,5°"
+    ],
+    "correct": 2,
+    "page": 51
+  },
+  {
+    "id": 412,
+    "category": "Logica",
+    "question": "Qual è l’angolo minore formato dalle lancette di un orologio alle 9:20?",
+    "options": [
+      "170°",
+      "150°",
+      "160°",
+      "180°"
+    ],
+    "correct": 2,
+    "page": 51
+  },
+  {
+    "id": 413,
+    "category": "Logica",
+    "question": "Da una fermata una linea parte ogni 12 minuti e un’altra ogni 18 minuti. Alle 8:00 partono insieme. A che ora ripartiranno di nuovo insieme per la prima volta?",
+    "options": [
+      "9:00",
+      "8:36",
+      "8:54",
+      "8:30"
+    ],
+    "correct": 1,
+    "page": 52
+  },
+  {
+    "id": 414,
+    "category": "Logica",
+    "question": "Tre navette partono rispettivamente ogni 8, 10 e 15 minuti. Alle 7:00 partono tutte insieme. A che ora ripartiranno di nuovo tutte insieme?",
+    "options": [
+      "7:33",
+      "7:40",
+      "8:00",
+      "9:00"
+    ],
+    "correct": 3,
+    "page": 52
+  },
+  {
+    "id": 415,
+    "category": "Logica",
+    "question": "Un orologio perde 3 minuti ogni ora. Viene regolato esattamente a mezzogiorno. Quale ora segnerà alle 18:00 effettive dello stesso giorno?",
+    "options": [
+      "17:42",
+      "17:52",
+      "18:18",
+      "17:45"
+    ],
+    "correct": 0,
+    "page": 52
+  },
+  {
+    "id": 416,
+    "category": "Logica",
+    "question": "Un volo parte da Roma alle 10:30 ora locale e dura 9 ore e 20 minuti. A destinazione l’ora locale è indietro di 6 ore rispetto a Roma. A che ora locale atterra?",
+    "options": [
+      "7:50",
+      "13:50",
+      "14:50",
+      "19:50"
+    ],
+    "correct": 1,
+    "page": 52
+  },
+  {
+    "id": 417,
+    "category": "Logica",
+    "question": "Un ufficio è aperto dalle 8:45 alle 17:15 con una pausa di 50 minuti, cinque giorni a settimana. Quante ore di apertura effettiva si contano in una settimana?",
+    "options": [
+      "37 ore e 20 minuti",
+      "38 ore e 50 minuti",
+      "38 ore e 20 minuti",
+      "42 ore e 30 minuti"
+    ],
+    "correct": 2,
+    "page": 52
+  },
+  {
+    "id": 418,
+    "category": "Logica",
+    "question": "Tre rotoli di nastro lunghi 84, 126 e 210 cm vanno tagliati in segmenti tutti uguali, i più lunghi possibile, senza scarti. Quanti segmenti si ottengono in tutto?",
+    "options": [
+      "7",
+      "10",
+      "12",
+      "30"
+    ],
+    "correct": 1,
+    "page": 52
+  },
+  {
+    "id": 419,
+    "category": "Logica",
+    "question": "Un pavimento rettangolare di 360 cm × 270 cm va coperto con piastrelle quadrate tutte uguali, le più grandi possibile, senza tagli. Quante piastrelle servono?",
+    "options": [
+      "12",
+      "9",
+      "16",
+      "24"
+    ],
+    "correct": 0,
+    "page": 52
+  },
+  {
+    "id": 420,
+    "category": "Logica",
+    "question": "Cinque fascicoli diversi vanno disposti in fila; due di essi devono stare uno accanto all’altro. In quanti modi si può fare?",
+    "options": [
+      "96",
+      "120",
+      "24",
+      "48"
+    ],
+    "correct": 3,
+    "page": 52
+  },
+  {
+    "id": 421,
+    "category": "Logica",
+    "question": "Sei persone si mettono in fila. In quanti modi possono disporsi se Anna non può occupare il primo posto?",
+    "options": [
+      "500",
+      "120",
+      "600",
+      "620"
+    ],
+    "correct": 2,
+    "page": 53
+  },
+  {
+    "id": 422,
+    "category": "Logica",
+    "question": "In quanti modi si può formare una commissione di 3 membri scegliendoli fra 8 persone?",
+    "options": [
+      "336",
+      "24",
+      "112",
+      "56"
+    ],
+    "correct": 3,
+    "page": 53
+  },
+  {
+    "id": 423,
+    "category": "Logica",
+    "question": "Fra 10 candidati si devono scegliere un presidente e un segretario, che devono essere persone diverse. Quante sono le scelte possibili?",
+    "options": [
+      "20",
+      "100",
+      "90",
+      "45"
+    ],
+    "correct": 2,
+    "page": 53
+  },
+  {
+    "id": 424,
+    "category": "Logica",
+    "question": "Si deve formare un gruppo di lavoro con 2 uomini scelti fra 5 e 2 donne scelte fra 4. Quanti gruppi diversi si possono formare?",
+    "options": [
+      "126",
+      "36",
+      "60",
+      "20"
+    ],
+    "correct": 2,
+    "page": 53
+  },
+  {
+    "id": 425,
+    "category": "Logica",
+    "question": "In una riunione di 12 persone ciascuna stringe la mano una sola volta a tutte le altre. Quante strette di mano avvengono in tutto?",
+    "options": [
+      "144",
+      "66",
+      "132",
+      "72"
+    ],
+    "correct": 1,
+    "page": 53
+  },
+  {
+    "id": 426,
+    "category": "Logica",
+    "question": "Con le lettere A, B, C, D ed E si formano codici di 3 lettere tutte diverse. Quanti codici diversi si possono ottenere?",
+    "options": [
+      "15",
+      "125",
+      "10",
+      "60"
+    ],
+    "correct": 3,
+    "page": 53
+  },
+  {
+    "id": 427,
+    "category": "Logica",
+    "question": "Quanti codici PIN di 4 cifre (da 0 a 9) si possono formare se tutte le cifre devono essere diverse?",
+    "options": [
+      "4.536",
+      "5.040",
+      "10.000",
+      "210"
+    ],
+    "correct": 1,
+    "page": 53
+  },
+  {
+    "id": 428,
+    "category": "Logica",
+    "question": "Quanti anagrammi, anche privi di significato, si possono formare con tutte le lettere della parola CARTA?",
+    "options": [
+      "120",
+      "60",
+      "24",
+      "30"
+    ],
+    "correct": 1,
+    "page": 53
+  },
+  {
+    "id": 429,
+    "category": "Logica",
+    "question": "Quante diagonali ha un ottagono convesso?",
+    "options": [
+      "20",
+      "28",
+      "40",
+      "16"
+    ],
+    "correct": 0,
+    "page": 54
+  },
+  {
+    "id": 430,
+    "category": "Logica",
+    "question": "Quanti numeri di tre cifre hanno tutte le cifre dispari?",
+    "options": [
+      "150",
+      "60",
+      "100",
+      "125"
+    ],
+    "correct": 3,
+    "page": 54
+  },
+  {
+    "id": 431,
+    "category": "Logica",
+    "question": "Quanti numeri naturali di tre cifre sono divisibili per 5?",
+    "options": [
+      "179",
+      "181",
+      "200",
+      "180"
+    ],
+    "correct": 3,
+    "page": 54
+  },
+  {
+    "id": 432,
+    "category": "Logica",
+    "question": "Per numerare le pagine di un volume da 1 a 150 si scrivono le cifre una alla volta. Quante cifre si scrivono in tutto?",
+    "options": [
+      "342",
+      "450",
+      "341",
+      "351"
+    ],
+    "correct": 0,
+    "page": 54
+  },
+  {
+    "id": 433,
+    "category": "Logica",
+    "question": "Quanti numeri interi da 1 a 100, estremi compresi, contengono almeno una volta la cifra 7?",
+    "options": [
+      "20",
+      "19",
+      "10",
+      "18"
+    ],
+    "correct": 1,
+    "page": 54
+  },
+  {
+    "id": 434,
+    "category": "Logica",
+    "question": "In quanti modi diversi si possono ottenere esattamente 2 euro con monete da 50 e da 20 centesimi? Si può usare anche un solo taglio e l’ordine delle monete è irrilevante.",
+    "options": [
+      "3",
+      "2",
+      "5",
+      "4"
+    ],
+    "correct": 0,
+    "page": 54
+  },
+  {
+    "id": 435,
+    "category": "Logica",
+    "question": "Si lanciano due dadi equilibrati a sei facce. Qual è la probabilità che la somma sia 7?",
+    "options": [
+      "7/36",
+      "1/11",
+      "1/6",
+      "1/12"
+    ],
+    "correct": 2,
+    "page": 54
+  },
+  {
+    "id": 436,
+    "category": "Logica",
+    "question": "Si lanciano due dadi equilibrati a sei facce. Qual è la probabilità che esca almeno un 6?",
+    "options": [
+      "1/6",
+      "1/3",
+      "11/36",
+      "5/18"
+    ],
+    "correct": 2,
+    "page": 54
+  },
+  {
+    "id": 437,
+    "category": "Logica",
+    "question": "Un’urna contiene 4 palline rosse e 6 blu. Se ne estraggono due, senza reinserire la prima. Qual è la probabilità che siano entrambe rosse?",
+    "options": [
+      "1/5",
+      "4/25",
+      "2/5",
+      "2/15"
+    ],
+    "correct": 3,
+    "page": 54
+  },
+  {
+    "id": 438,
+    "category": "Logica",
+    "question": "Un’urna contiene 4 palline rosse e 6 blu. Se ne estraggono due, senza reinserimento. Qual è la probabilità di ottenere una rossa e una blu, in qualunque ordine?",
+    "options": [
+      "4/15",
+      "12/25",
+      "1/2",
+      "8/15"
+    ],
+    "correct": 3,
+    "page": 55
+  },
+  {
+    "id": 439,
+    "category": "Logica",
+    "question": "Si lancia quattro volte una moneta equilibrata. Qual è la probabilità di ottenere almeno una testa?",
+    "options": [
+      "1/2",
+      "1/16",
+      "15/16",
+      "3/4"
+    ],
+    "correct": 2,
+    "page": 55
+  },
+  {
+    "id": 440,
+    "category": "Logica",
+    "question": "Si lancia tre volte una moneta equilibrata. Qual è la probabilità di ottenere esattamente due teste?",
+    "options": [
+      "3/8",
+      "2/3",
+      "1/2",
+      "1/4"
+    ],
+    "correct": 0,
+    "page": 55
+  },
+  {
+    "id": 441,
+    "category": "Logica",
+    "question": "Si estrae a caso un numero intero da 1 a 50. Qual è la probabilità che sia multiplo di 4 oppure di 6?",
+    "options": [
+      "2/5",
+      "1/4",
+      "8/25",
+      "9/25"
+    ],
+    "correct": 2,
+    "page": 55
+  },
+  {
+    "id": 442,
+    "category": "Logica",
+    "question": "Due eventi indipendenti hanno probabilità 0,3 e 0,5. Qual è la probabilità che se ne verifichi almeno uno?",
+    "options": [
+      "0,15",
+      "0,65",
+      "0,80",
+      "0,35"
+    ],
+    "correct": 1,
+    "page": 55
+  },
+  {
+    "id": 443,
+    "category": "Logica",
+    "question": "Nella progressione aritmetica 7, 12, 17, 22, … qual è il quarantesimo termine?",
+    "options": [
+      "207",
+      "202",
+      "197",
+      "200"
+    ],
+    "correct": 1,
+    "page": 55
+  },
+  {
+    "id": 444,
+    "category": "Logica",
+    "question": "Qual è la somma dei primi 50 numeri dispari?",
+    "options": [
+      "2.450",
+      "2.550",
+      "1.275",
+      "2.500"
+    ],
+    "correct": 3,
+    "page": 55
+  },
+  {
+    "id": 445,
+    "category": "Logica",
+    "question": "Nella progressione 3, 6, 12, 24, … qual è l’ottavo termine?",
+    "options": [
+      "768",
+      "192",
+      "384",
+      "48"
+    ],
+    "correct": 2,
+    "page": 55
+  },
+  {
+    "id": 446,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 2, 6, 12, 20, 30, …?",
+    "options": [
+      "36",
+      "40",
+      "42",
+      "44"
+    ],
+    "correct": 2,
+    "page": 56
+  },
+  {
+    "id": 447,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 3, 5, 9, 17, 33, …?",
+    "options": [
+      "65",
+      "49",
+      "64",
+      "66"
+    ],
+    "correct": 0,
+    "page": 56
+  },
+  {
+    "id": 448,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 2, 3, 5, 8, 13, 21, …?",
+    "options": [
+      "42",
+      "34",
+      "33",
+      "29"
+    ],
+    "correct": 1,
+    "page": 56
+  },
+  {
+    "id": 449,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 4, 8, 6, 12, 10, 20, …?",
+    "options": [
+      "18",
+      "22",
+      "40",
+      "16"
+    ],
+    "correct": 0,
+    "page": 56
+  },
+  {
+    "id": 450,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 1, 2, 6, 24, 120, …?",
+    "options": [
+      "144",
+      "720",
+      "600",
+      "240"
+    ],
+    "correct": 1,
+    "page": 56
+  },
+  {
+    "id": 451,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 100, 98, 94, 86, 70, …?",
+    "options": [
+      "36",
+      "40",
+      "38",
+      "54"
+    ],
+    "correct": 2,
+    "page": 56
+  },
+  {
+    "id": 452,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 5, 7, 11, 13, 17, 19, …?",
+    "options": [
+      "23",
+      "21",
+      "22",
+      "25"
+    ],
+    "correct": 0,
+    "page": 56
+  },
+  {
+    "id": 453,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 1, 3, 7, 15, 31, …?",
+    "options": [
+      "61",
+      "47",
+      "62",
+      "63"
+    ],
+    "correct": 3,
+    "page": 56
+  },
+  {
+    "id": 454,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 2, 5, 11, 23, 47, …?",
+    "options": [
+      "95",
+      "71",
+      "94",
+      "96"
+    ],
+    "correct": 0,
+    "page": 56
+  },
+  {
+    "id": 455,
+    "category": "Logica",
+    "question": "Quale numero completa la serie 81, 27, 9, 3, …?",
+    "options": [
+      "0",
+      "−3",
+      "1/3",
+      "1"
+    ],
+    "correct": 3,
+    "page": 57
+  },
+  {
+    "id": 456,
+    "category": "Logica",
+    "question": "Quale coppia completa la serie 1, 26, 2, 25, 3, 24, …?",
+    "options": [
+      "23, 4",
+      "4, 23",
+      "5, 23",
+      "4, 22"
+    ],
+    "correct": 1,
+    "page": 57
+  },
+  {
+    "id": 457,
+    "category": "Logica",
+    "question": "Un padre ha il triplo dell’età del figlio. Fra 12 anni avrà il doppio dell’età del figlio. Quanti anni ha ora il figlio?",
+    "options": [
+      "12 anni",
+      "10 anni",
+      "8 anni",
+      "14 anni"
+    ],
+    "correct": 0,
+    "page": 57
+  },
+  {
+    "id": 458,
+    "category": "Logica",
+    "question": "Anna ha 8 anni più di Bea. Fra 5 anni la somma delle loro età sarà 48. Quanti anni ha oggi Anna?",
+    "options": [
+      "24 anni",
+      "23 anni",
+      "28 anni",
+      "19 anni"
+    ],
+    "correct": 1,
+    "page": 57
+  },
+  {
+    "id": 459,
+    "category": "Logica",
+    "question": "Si vendono 30 biglietti, interi a 12 euro e ridotti a 7 euro, per un incasso di 290 euro. Quanti biglietti ridotti si sono venduti?",
+    "options": [
+      "10",
+      "14",
+      "16",
+      "12"
+    ],
+    "correct": 1,
+    "page": 57
+  },
+  {
+    "id": 460,
+    "category": "Logica",
+    "question": "In un allevamento ci sono galline e conigli: in tutto 35 teste e 94 zampe. Quanti sono i conigli?",
+    "options": [
+      "23",
+      "11",
+      "13",
+      "12"
+    ],
+    "correct": 3,
+    "page": 57
+  },
+  {
+    "id": 461,
+    "category": "Logica",
+    "question": "Due numeri hanno somma 50 e differenza 14. Qual è il loro prodotto?",
+    "options": [
+      "600",
+      "576",
+      "560",
+      "625"
+    ],
+    "correct": 1,
+    "page": 57
+  },
+  {
+    "id": 462,
+    "category": "Logica",
+    "question": "I 3/4 di un numero superano di 12 i 2/3 dello stesso numero. Qual è il numero?",
+    "options": [
+      "144",
+      "96",
+      "156",
+      "120"
+    ],
+    "correct": 0,
+    "page": 57
+  },
+  {
+    "id": 463,
+    "category": "Logica",
+    "question": "La somma di cinque numeri interi consecutivi è 215. Qual è il maggiore dei cinque?",
+    "options": [
+      "47",
+      "44",
+      "43",
+      "45"
+    ],
+    "correct": 3,
+    "page": 57
+  },
+  {
+    "id": 464,
+    "category": "Logica",
+    "question": "Una persona spende 1/4 dello stipendio per l’affitto e i 2/3 di ciò che resta per altre spese. Le rimangono 400 euro. A quanto ammonta lo stipendio?",
+    "options": [
+      "1.200 €",
+      "1.800 €",
+      "2.400 €",
+      "1.600 €"
+    ],
+    "correct": 3,
+    "page": 58
+  },
+  {
+    "id": 465,
+    "category": "Logica",
+    "question": "Un serbatoio riempito per i 3/5 contiene 240 litri. Qual è la sua capacità totale?",
+    "options": [
+      "400 litri",
+      "600 litri",
+      "384 litri",
+      "360 litri"
+    ],
+    "correct": 0,
+    "page": 58
+  },
+  {
+    "id": 466,
+    "category": "Logica",
+    "question": "Qual è il più piccolo numero intero maggiore di 1 che, diviso per 3, per 4 e per 5, dà sempre resto 1?",
+    "options": [
+      "31",
+      "61",
+      "60",
+      "121"
+    ],
+    "correct": 1,
+    "page": 58
+  },
+  {
+    "id": 467,
+    "category": "Logica",
+    "question": "Qual è il più piccolo numero maggiore di 100 che, diviso per 7, dà resto 3 e, diviso per 5, dà resto 2?",
+    "options": [
+      "117",
+      "127",
+      "157",
+      "122"
+    ],
+    "correct": 3,
+    "page": 58
+  },
+  {
+    "id": 468,
+    "category": "Logica",
+    "question": "Quanti numeri da 1 a 300 sono divisibili per 4 ma non per 6?",
+    "options": [
+      "75",
+      "50",
+      "25",
+      "62"
+    ],
+    "correct": 1,
+    "page": 58
+  },
+  {
+    "id": 469,
+    "category": "Logica",
+    "question": "Quanti numeri da 1 a 1.000 non sono divisibili né per 2 né per 5?",
+    "options": [
+      "450",
+      "400",
+      "300",
+      "500"
+    ],
+    "correct": 1,
+    "page": 58
+  },
+  {
+    "id": 470,
+    "category": "Logica",
+    "question": "Su 120 dipendenti, 70 conoscono l’inglese, 45 il francese e 20 nessuna delle due lingue. Quanti conoscono entrambe le lingue?",
+    "options": [
+      "15",
+      "5",
+      "25",
+      "35"
+    ],
+    "correct": 0,
+    "page": 58
+  },
+  {
+    "id": 471,
+    "category": "Logica",
+    "question": "Su 80 utenti, 50 usano la posta elettronica ordinaria, 40 la PEC e 18 entrambe. Quanti non usano nessuna delle due?",
+    "options": [
+      "28",
+      "8",
+      "10",
+      "0"
+    ],
+    "correct": 1,
+    "page": 58
+  },
+  {
+    "id": 472,
+    "category": "Logica",
+    "question": "Su una carta in scala 1:25.000 due punti distano 6,4 cm. Qual è la distanza reale?",
+    "options": [
+      "1,6 km",
+      "16 km",
+      "2,5 km",
+      "0,64 km"
+    ],
+    "correct": 0,
+    "page": 59
+  },
+  {
+    "id": 473,
+    "category": "Logica",
+    "question": "Su una carta una distanza reale di 3,6 km è rappresentata da 18 cm. Qual è la scala della carta?",
+    "options": [
+      "1:20.000",
+      "1:5.000",
+      "1:2.000",
+      "1:200.000"
+    ],
+    "correct": 0,
+    "page": 59
+  },
+  {
+    "id": 474,
+    "category": "Logica",
+    "question": "Se ciascun lato di un rettangolo aumenta del 10%, di quanto aumenta l’area?",
+    "options": [
+      "21%",
+      "11%",
+      "10%",
+      "20%"
+    ],
+    "correct": 0,
+    "page": 59
+  },
+  {
+    "id": 475,
+    "category": "Logica",
+    "question": "Se il lato di un quadrato diminuisce del 20%, di quanto diminuisce l’area?",
+    "options": [
+      "40%",
+      "36%",
+      "20%",
+      "4%"
+    ],
+    "correct": 1,
+    "page": 59
+  },
+  {
+    "id": 476,
+    "category": "Logica",
+    "question": "Se il raggio di un cerchio viene triplicato, quante volte diventa più grande l’area?",
+    "options": [
+      "3 volte",
+      "6 volte",
+      "9 volte",
+      "27 volte"
+    ],
+    "correct": 2,
+    "page": 59
+  },
+  {
+    "id": 477,
+    "category": "Logica",
+    "question": "Quale capitale produce 300 euro di interesse semplice in 18 mesi, al tasso annuo del 5%?",
+    "options": [
+      "4.000 €",
+      "6.000 €",
+      "3.600 €",
+      "4.500 €"
+    ],
+    "correct": 0,
+    "page": 59
+  },
+  {
+    "id": 478,
+    "category": "Logica",
+    "question": "Un capitale di 5.000 euro è investito al 10% annuo con interesse composto. Quale montante si ottiene dopo 2 anni?",
+    "options": [
+      "6.050 €",
+      "6.100 €",
+      "6.000 €",
+      "5.500 €"
+    ],
+    "correct": 0,
+    "page": 59
+  },
+  {
+    "id": 479,
+    "category": "Logica",
+    "question": "In quanti anni un capitale raddoppia se investito all’8% annuo di interesse semplice?",
+    "options": [
+      "10 anni",
+      "8 anni",
+      "12 anni",
+      "12,5 anni"
+    ],
+    "correct": 3,
+    "page": 59
+  },
+  {
+    "id": 480,
+    "category": "Logica",
+    "question": "Mescolando 40 litri di una soluzione al 30% con 60 litri della stessa sostanza al 10%, quale concentrazione si ottiene?",
+    "options": [
+      "18%",
+      "20%",
+      "16%",
+      "22%"
+    ],
+    "correct": 0,
+    "page": 59
+  },
+  {
+    "id": 481,
+    "category": "Logica",
+    "question": "Quanti litri d’acqua occorre aggiungere a 30 litri di una soluzione al 20% per portarla al 12%?",
+    "options": [
+      "15 litri",
+      "20 litri",
+      "25 litri",
+      "18 litri"
+    ],
+    "correct": 1,
+    "page": 60
+  },
+  {
+    "id": 482,
+    "category": "Logica",
+    "question": "Un bene acquistato a 80 euro è rivenduto a 100 euro. Quali sono, rispettivamente, il ricarico calcolato sul costo e il margine calcolato sul prezzo di vendita?",
+    "options": [
+      "25% e 25%",
+      "20% e 25%",
+      "25% e 20%",
+      "20% e 20%"
+    ],
+    "correct": 2,
+    "page": 60
+  },
+  {
+    "id": 483,
+    "category": "Logica",
+    "question": "Sei operai completano un lavoro in 15 giorni. Allo stesso ritmo, quanti giorni impiegherebbero 9 operai?",
+    "options": [
+      "12 giorni",
+      "22,5 giorni",
+      "10 giorni",
+      "9 giorni"
+    ],
+    "correct": 2,
+    "page": 60
+  },
+  {
+    "id": 484,
+    "category": "Logica",
+    "question": "Quattro stampanti uguali producono 600 pagine in 5 minuti. Quante pagine producono 6 stampanti in 8 minuti?",
+    "options": [
+      "960",
+      "1.200",
+      "1.440",
+      "1.800"
+    ],
+    "correct": 2,
+    "page": 60
+  },
+  {
+    "id": 485,
+    "category": "Logica",
+    "question": "Tre impiegati evadono 180 pratiche in 4 giorni. Allo stesso ritmo, quanti giorni servono a 2 impiegati per evadere 270 pratiche?",
+    "options": [
+      "6 giorni",
+      "8 giorni",
+      "9 giorni",
+      "4,5 giorni"
+    ],
+    "correct": 2,
+    "page": 60
+  },
+  {
+    "id": 486,
+    "category": "Logica",
+    "question": "Un dipendente è pagato 16 euro l’ora per le prime 36 ore settimanali e il 25% in più per ogni ora oltre le 36. Quanto percepisce per 41 ore?",
+    "options": [
+      "716 €",
+      "820 €",
+      "676 €",
+      "656 €"
+    ],
+    "correct": 2,
+    "page": 60
+  },
+  {
+    "id": 487,
+    "category": "Logica",
+    "question": "Una tariffa A prevede 20 euro fissi più 0,10 euro al minuto; una tariffa B solo 0,18 euro al minuto. Oltre quale durata mensile la tariffa A diventa più conveniente?",
+    "options": [
+      "Oltre 250 minuti",
+      "Oltre 300 minuti",
+      "Oltre 111 minuti",
+      "Oltre 200 minuti"
+    ],
+    "correct": 0,
+    "page": 60
+  },
+  {
+    "id": 488,
+    "category": "Logica",
+    "question": "Con 250 euro si acquistano articoli da 18 euro ciascuno, pagando in più una spedizione fissa di 12 euro. Quanti articoli si possono acquistare al massimo?",
+    "options": [
+      "14",
+      "15",
+      "12",
+      "13"
+    ],
+    "correct": 3,
+    "page": 60
+  },
+  {
+    "id": 489,
+    "category": "Logica",
+    "question": "Qual è il valore dell’espressione 2^10 × 4^3 : 8^4?",
+    "options": [
+      "2",
+      "16",
+      "8",
+      "32"
+    ],
+    "correct": 1,
+    "page": 61
+  },
+  {
+    "id": 490,
+    "category": "Logica",
+    "question": "Qual è il valore dell’espressione (3/4 − 2/3) : (1/6 + 1/12)?",
+    "options": [
+      "3",
+      "1/4",
+      "1/12",
+      "1/3"
+    ],
+    "correct": 3,
+    "page": 61
+  },
+  {
+    "id": 491,
+    "category": "Logica",
+    "question": "Qual è il valore dell’espressione 0,2 × 0,15 : 0,03?",
+    "options": [
+      "0,1",
+      "0,01",
+      "10",
+      "1"
+    ],
+    "correct": 3,
+    "page": 61
+  },
+  {
+    "id": 492,
+    "category": "Logica",
+    "question": "Qual è la radice quadrata di 0,0081?",
+    "options": [
+      "0,009",
+      "0,0405",
+      "0,09",
+      "0,9"
+    ],
+    "correct": 2,
+    "page": 61
+  },
+  {
+    "id": 493,
+    "category": "Logica",
+    "question": "Qual è l’ultima cifra di 7 elevato alla 2027?",
+    "options": [
+      "9",
+      "3",
+      "7",
+      "1"
+    ],
+    "correct": 1,
+    "page": 61
+  },
+  {
+    "id": 494,
+    "category": "Logica",
+    "question": "Qual è la distanza fra i punti (1, 2) e (7, 10) nel piano cartesiano?",
+    "options": [
+      "14",
+      "12",
+      "10",
+      "8"
+    ],
+    "correct": 2,
+    "page": 61
+  },
+  {
+    "id": 495,
+    "category": "Logica",
+    "question": "La somma degli angoli interni di un poligono convesso è 1.080°. Quanti lati ha il poligono?",
+    "options": [
+      "9",
+      "6",
+      "8",
+      "10"
+    ],
+    "correct": 2,
+    "page": 61
+  },
+  {
+    "id": 496,
+    "category": "Logica",
+    "question": "Oggi è martedì. Che giorno della settimana sarà fra 100 giorni?",
+    "options": [
+      "Giovedì",
+      "Venerdì",
+      "Mercoledì",
+      "Lunedì"
+    ],
+    "correct": 0,
+    "page": 61
+  },
+  {
+    "id": 497,
+    "category": "Logica",
+    "question": "In un anno non bisestile il 1° marzo è lunedì. Che giorno della settimana è il 1° giugno dello stesso anno?",
+    "options": [
+      "Lunedì",
+      "Mercoledì",
+      "Martedì",
+      "Giovedì"
+    ],
+    "correct": 2,
+    "page": 61
+  },
+  {
+    "id": 498,
+    "category": "Logica",
+    "question": "Un anno bisestile inizia di venerdì. Che giorno della settimana è il 29 febbraio?",
+    "options": [
+      "Lunedì",
+      "Sabato",
+      "Domenica",
+      "Martedì"
+    ],
+    "correct": 0,
+    "page": 62
+  },
+  {
+    "id": 499,
+    "category": "Logica",
+    "question": "In una prova di 50 quesiti si assegna 1 punto per ogni risposta corretta e si tolgono 0,5 punti per ogni risposta errata; non sono ammesse risposte in bianco. Un candidato ottiene 32 punti. Quante risposte corrette ha dato?",
+    "options": [
+      "36",
+      "40",
+      "32",
+      "38"
+    ],
+    "correct": 3,
+    "page": 62
+  },
+  {
+    "id": 500,
+    "category": "Logica",
+    "question": "In una prova di 50 quesiti a quattro opzioni si assegna 1 punto per ogni risposta corretta e si tolgono 0,5 punti per ogni errata. Rispondendo del tutto a caso, quale punteggio si ottiene in media per quesito?",
+    "options": [
+      "−0,125",
+      "0",
+      "−0,500",
+      "0,250"
+    ],
+    "correct": 0,
+    "page": 62
+  }
+]
